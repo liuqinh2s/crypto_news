@@ -1,0 +1,344 @@
+{
+  "date": "2026-11-29",
+  "hour": "23",
+  "total": 48,
+  "fetched_at": "2026-11-29T23:01:04.327948+08:00",
+  "news": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Here’s what happened in crypto today",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 29 Nov 2026 13:22:00 +0000"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto ATM kiosks face potential January deadline in Massachusetts: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8KQ5K66T2B82JT01V6NF7SC/atm-cash.jpg\" /></p><p>States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers.</p>",
+      "link": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 29 Nov 2026 13:18:00 +0000"
+    },
+    {
+      "source": "金色财经",
+      "title": "闪电网络LDK修复路由节点崩溃后资金损失漏洞",
+      "summary": "【闪电网络LDK修复路由节点崩溃后资金损失漏洞】金色财经报道，11月29日，CryptoSlate报道，比特币闪电网络开发套件（LDK）于11月23日合并修复补丁（拉取请求#5663），针对使用异步存储保存通道恢复数据的路由节点。Bitcoin Optech在11月27日简报中描述：路由节点在一条通道转发付款、在另一条通道收取对应资金；若节点在恢复数据写入完成前崩溃，重启后缺少收取入账资金所需信息；若此时已付出站款项，且入账资金在链上的索偿未在到期前确认，即产生损失。补丁将恢复更新在写入完成前保持待定状态，并写入通道监视器，供节点在通道关闭时恢复资金。截至11月29日，LDK仓库标签与Rust包历史未见确认包含该变更的正式版本，0.2.8、0.1.14及0.3.0-rc4均标注为11月11日，早于合并。运营商可检查构建所用Cargo锁文件确认是否包含#5663；自行提供存储的开发者须在完整通道监视器写入完成后上报。<p>原文链接: <a href=\"https://cryptoslate.com/bitcoin-lightning-fix-targets-funds-routing-n",
+      "link": "https://jinse.com.cn/lives/543367.html",
+      "published": "Sun, 29 Nov 2026 14:43:30 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "CoreWeave和Nebius面临被剔除纳斯达克100指数风险",
+      "summary": "【CoreWeave和Nebius面临被剔除纳斯达克100指数风险】金色财经报道，11月29日，英伟达支持的新兴云服务商CoreWeave和Nebius面临被剔除纳斯达克100指数的风险。",
+      "link": "https://jinse.com.cn/lives/543366.html",
+      "published": "Sun, 29 Nov 2026 14:28:08 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "币安区块链周聚焦AI基础设施与可验证数据",
+      "summary": "【币安区块链周聚焦AI基础设施与可验证数据】金色财经报道，CryptoBriefing报道，币安区块链周于11月28日至29日在曼谷诗丽吉王后国家会议中心举行，主题为“Evolve”，吸引110个国家逾4100名参会者。AI与区块链小组讨论可验证数据、去中心化基础设施如何支撑AI经济，发言方来自BNB Chain、Pyth Network、RedStone与Babylon；另一场环节由Hongxia Yang教授与币安Jeff Li讨论智能体AI对金融的影响。币安联合首席执行官Richard Teng与何一在主旨演讲中介绍AI驱动平台计划，公司称AI Pro工具已有逾12万用户。安全小组聚焦深度伪造与AI钓鱼，参与者包括币安首席信息安全官Jimmy Su及微软、Mandiant与AWS代表。币安另宣布12月1日起支持超1000只港股及ETF使用USDC交易。",
+      "link": "https://jinse.com.cn/lives/543365.html",
+      "published": "Sun, 29 Nov 2026 14:13:59 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "伊朗外长会见伊拉克国家安全顾问",
+      "summary": "【伊朗外长会见伊拉克国家安全顾问】金色财经报道，11月29日，伊朗外交部表示，正在伊朗访问、与伊朗官员举行磋商的伊拉克国家安全顾问阿卜杜于周日上午会见了伊朗外长阿拉格齐，双方举行会谈。阿卜杜在会谈中表示，两国之间拥有深厚且良好的关系，伊拉克决心进一步加强双边关系，维护两国睦邻友好。阿拉格齐在会谈中指出，维护两国边境安全是连接两国人民的重要纽带。他强调，两国有关部门应继续保持密切磋商，共同挫败破坏活动及危害安全的势力。阿拉格齐还表示，伊朗与伊拉克之间的贸易关系和边境往来，是两国长期以来保持密切且特殊联系的重要体现。双方还就加强协调、消除边境通行障碍，以及加快和简化相关技术设施更新与调整等问题交换了意见，以防止边境口岸运营及两国人员和货物流通受到干扰。",
+      "link": "https://jinse.com.cn/lives/543364.html",
+      "published": "Sun, 29 Nov 2026 14:04:20 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Saylor发帖展示比特币买入记录，或暗示Strategy将增持",
+      "summary": "【Saylor发帖展示比特币买入记录，或暗示Strategy将增持】金色财经报道，11月29日，Strategy联合创始人Michael Saylor在X平台发文称“这些点加起来了”，并发布一张比特币持仓追踪图，图例显示橙点代表Strategy的历史买入记录。该帖或暗示Strategy将增持比特币，具体交易信息以公司正式公告为准。图表显示，截至11月29日，Strategy持有851305枚比特币，约占比特币2100万枚总量上限的4%，为全球最大的企业级比特币持有方。<p>原文链接: <a href=\"https://x.com/saylor/status/2127032751249392051\">https://x.com/saylor/status/2127032751249392051</a></p>",
+      "link": "https://jinse.com.cn/lives/543363.html",
+      "published": "Sun, 29 Nov 2026 13:37:15 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "BTC突破60000美元",
+      "summary": "【BTC突破60000美元】金色财经报道，行情显示，BTC突破60000美元，现报60006.74美元，24小时涨幅达到1.47%，行情波动较大，请做好风险控制。",
+      "link": "https://jinse.com.cn/lives/543362.html",
+      "published": "Sun, 29 Nov 2026 13:26:25 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "中信证券：市场场内去杠杆已近尾声 全面转向非AI的条件还不成熟 静待AI在快速修正后的反弹",
+      "summary": "【中信证券：市场场内去杠杆已近尾声 全面转向非AI的条件还不成熟 静待AI在快速修正后的反弹】金色财经报道，11月29日，中信证券研报指出，本轮机构重仓股与成长宽基跌速创2000年以来最快，但对比2000年与2008年，调整的原因既非算力闲置也非全球需求消失，更多是前期涨幅以及资金面因素，到目前为止市场场内去杠杆已近尾声。接下来，不能因为深跌而线性外推AI景气终结，科技快速下跌本身加速了持仓再平衡。全面转向非AI的条件还不成熟，非AI海外需求仍在低谷，传统消费出口看油价，份额型出海左侧布局点看贸易规则落地（301调查以及欧盟新规）；政策通常在外需明显走弱后加力，托底窗口可能在明年二三季度。因此，市场可能还会经历一段无序轮动反弹。在这个阶段，我们构建了以“杠铃中段”行业为主的稳健回报型组合，作为打底配置，静待AI在快速修正后的反弹。",
+      "link": "https://jinse.com.cn/lives/543361.html",
+      "published": "Sun, 29 Nov 2026 13:18:46 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Strive CEO再次发图暗示或于下周披露BTC增持数据",
+      "summary": "【Strive CEO再次发图暗示或于下周披露BTC增持数据】金色财经报道，Strive 首席执行官 Matt Cole 在 X 平台发布该公司的比特币持仓数据图，并且配文“Will Bitcoin inevitably go to infinity?”，可能暗示或于下周披露 BTC 增持数据，此举可能效仿 Strategy 创始人 Michael Saylor。<p>原文链接: <a href=\"https://x.com/ColeMacro/status/2127025511838949538\">https://x.com/ColeMacro/status/2127025511838949538</a></p>",
+      "link": "https://jinse.com.cn/lives/543360.html",
+      "published": "Sun, 29 Nov 2026 13:11:21 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "谷歌DeepMind新掌门拆解Gemini 4逆袭：靠RSI加速迭代，布林每天在一线盯场",
+      "summary": "<p><a href=\"https://t.me/OneMillion_AI\" target=\"_blank\">动察 Beating</a> AI 快讯，9 月 Gemini 4 还没发布时，AI 社区曾疯传 Google DeepMind 跑通了「递归自我改进」（RSI），当时不少人只当成玄学炒作。11 月 29 日，DeepMind 新掌门 Koray Kavukcuoglu 接受《金融时报》专访，亲口把答案摊在了台面上：近两个月 Gemini 4 能力跃升、接连推出 Argon、Carbon、Hydrogen 和 Neon 四款模型，背后推手正是 RSI 的进展，也就是让 AI 参与升级自身。</p><p><br /></p><p>Koray 说：「并不是突然之间我们就变强了，六七个月前我们看清了该投什么、押对了注，如今每一笔都在慢慢兑现。」今年 4 月 Claude Mythos 预览版发布后，没有正式高管头衔的联合创始人谢尔盖·布林在内部大会催数百名 DeepMind 员工提速，要求核心人员「全押 Gemini」，重点力推的方向正是 RSI。去年 Koray 从伦敦搬到山景城",
+      "link": "https://www.theblockbeats.info/flash/379878",
+      "published": "Sun, 29 Nov 2026 14:24:46 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Michael Saylor再次发布比特币Tracker信息",
+      "summary": "<p>BlockBeats 消息，11 月 29 日，Strategy 创始人 Michael Saylor 再次发布比特币 Tracker 相关信息并配文，「The dots add up.」</p><p><br /></p><p>根据此前规律，橙色圆点代表 Strategy 的比特币买入记录，此举或暗示公司将增持 BTC。Strategy 通常在相关消息发布后的第二天披露比特币持仓变动信息。</p>",
+      "link": "https://www.theblockbeats.info/flash/379876",
+      "published": "Sun, 29 Nov 2026 13:56:20 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "GMGN娱乐打狗局圆满收官，0xKeyNG以99%的收益率夺冠",
+      "summary": "<p>BlockBeats 消息，11 月 29 日，<a href=\"https://t.me/gmgnaibot?start=i_m4TE56o8\" rel=\"noopener\" target=\"_blank\">GMGN</a> 娱乐打狗局实盘交易赛事正式落下帷幕。经过 6 位华语交易员的激烈角逐，0xKeyNG（@Key_798）凭借 1963.60 美元的盈利及 99% 的收益率夺得冠军。</p><p><br /></p><p>CryptoCharming 以 68% 的收益率获得亚军，神秘第六人 William 以 43.3% 的收益率获得季军。</p><p><br /></p><p>本次赛事采用现场实盘交易及全程直播的形式，为华语社区呈现了一场兼具竞技性与娱乐性的链上交易对决。</p>",
+      "link": "https://www.theblockbeats.info/flash/379875",
+      "published": "Sun, 29 Nov 2026 13:47:48 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "比特币短时急涨，滚仓交易员AguilaTrades险被爆仓，现已割肉空单转为做多",
+      "summary": "<p>BlockBeats 消息，11 月 29 日，据余烬监测，比特币刚才的反弹差点打到滚仓交易员 AguilaTrades 的空单清算价，AguilaTrades 为避免被清算割掉了开设的 1,500 枚 BTC 空单，实现亏损 94 万美元。</p><p><br /></p><p>然后其转而开多 1,250 枚 BTC (7479 万美元)，开多价格 59,830 美元，清算价 58,910 美元。</p>",
+      "link": "https://www.theblockbeats.info/flash/379874",
+      "published": "Sun, 29 Nov 2026 13:39:33 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "比特币短时突破6万美元，近1小时涨1.2%",
+      "summary": "<p>BlockBeats 消息，11 月 29 日，据 HTX 行情，比特币短时突破 6 万美元，现报价 59698.28 美元，近 1 小时涨 1.2%。</p>",
+      "link": "https://www.theblockbeats.info/flash/379873",
+      "published": "Sun, 29 Nov 2026 13:36:48 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Trump-backed crypto token plunges by more than 50 percent overnight - The Washington Post",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdU96THdybEJpRXJYeDZrZHpsOUMzSW1EQ19FdEFXdlIwZ0hkRFY5RHllM0ZHOEh1Zk1OQXdfNDNEZWZoSVJERUdvWGdqdFNuX2Z4Uzc3dUFJSVlZRm5kamYwUFEyWUo5VEhhWXk3Q1dCdl9qd2JLeDFZRG5xdzFPUkxFWjM5bS1SVTY4dU5JX2M0b2xkdkFVZTdPSHd1OE1ZYXZHTGFjNlp6Ni1GNEM5MTFMT3hpdk9LTkVJ?oc=5\" target=\"_blank\">Trump-backed crypto token plunges by more than 50 percent overnight</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Washington Post</font>",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdU96THdybEJpRXJYeDZrZHpsOUMzSW1EQ19FdEFXdlIwZ0hkRFY5RHllM0ZHOEh1Zk1OQXdfNDNEZWZoSVJERUdvWGdqdFNuX2Z4Uzc3dUFJSVlZRm5kamYwUFEyWUo5VEhhWXk3Q1dCdl9qd2JLeDFZRG5xdzFPUkxFWjM5bS1SVTY4dU5JX2M0b2xkdkFVZTdPSHd1OE1ZYXZHTGFjNlp6Ni1GNEM5MTFMT3hpdk9LTkVJ?oc=5",
+      "published": "Sun, 29 Nov 2026 14:10:14 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Ethereum Whale Exits 11,106 ETH Stake Amid Loss Questions - Bitcoin Foundation",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNlVKTHFVWnozbWNUekM0Sm9MVlpaM0QyV1ZoalRaNjEtQkp6cjRiM1NNNGpya09UeVhBbWFjYWlERmdiRjVwMjZRZVo1YnUyVVB5WU02eG8tQ09IQjdqbGhkU1VMcjNMWGJQdDFsTFJuRWNiRUtDcDNKRE1JN3ZseGJvcm1lZFczR3lybk9ET095VHVlVG9lZEhkMjd0aTJfaUQ2Q2I4NVJJNjlvNGE2cmhsLXA0bk9IaFow?oc=5\" target=\"_blank\">Ethereum Whale Exits 11,106 ETH Stake Amid Loss Questions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bitcoin Foundation</font>",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNlVKTHFVWnozbWNUekM0Sm9MVlpaM0QyV1ZoalRaNjEtQkp6cjRiM1NNNGpya09UeVhBbWFjYWlERmdiRjVwMjZRZVo1YnUyVVB5WU02eG8tQ09IQjdqbGhkU1VMcjNMWGJQdDFsTFJuRWNiRUtDcDNKRE1JN3ZseGJvcm1lZFczR3lybk9ET095VHVlVG9lZEhkMjd0aTJfaUQ2Q2I4NVJJNjlvNGE2cmhsLXA0bk9IaFow?oc=5",
+      "published": "Sun, 29 Nov 2026 13:10:14 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "BTC price range on Nov 29, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQSTZwMkRERmFITFIzbGRsNy1HbFhzYzF5OTVMWHMxVG1FTWRmTEY5cG02a1lKZkpQVHN2Zms5WVNlZUhnd1lTZ2xIRkhzdDlvWS11emVzM1VIS3pETWNXcEZOMUxpN0ZmNnZnQWlDdGQtYWFrcDM0c1BYcWJqOTdpOE5VNmpNQUxvSXN3MC1GcUVsa25JQmtFSjJ3ODlDOTVaZTBaTVA3WlpSMnFDRi1QeW1rZDVEQQ?oc=5\" target=\"_blank\">BTC price range on Nov 29, 2026 at 9am EST Crypto Prediction Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Robinhood</font>",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSTZwMkRERmFITFIzbGRsNy1HbFhzYzF5OTVMWHMxVG1FTWRmTEY5cG02a1lKZkpQVHN2Zms5WVNlZUhnd1lTZ2xIRkhzdDlvWS11emVzM1VIS3pETWNXcEZOMUxpN0ZmNnZnQWlDdGQtYWFrcDM0c1BYcWJqOTdpOE5VNmpNQUxvSXN3MC1GcUVsa25JQmtFSjJ3ODlDOTVaZTBaTVA3WlpSMnFDRi1QeW1rZDVEQQ?oc=5",
+      "published": "Sun, 29 Nov 2026 13:08:42 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "United States Bitcoin Reserve (USBR) Price, USRB Price, Live Charts, and Marketcap - Coinbase",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeVluUHY3VmtFc1g0QXdRM2V4TkFYSmVfRnVHWjVqbFFrNUtmSTRqRmNNRUxNR3dKN3ZCN3B5enFsT1NnUVFhQThkWmtESzQzOG1VVU9NNnptcXhNcTdybkRYekxzX3k4QWJuRTNfREpES1hzNTZxYTA3LUZac3gxRGJnNGZFQkxIMDZONUMyOThXdHZjcnBkUlZlcl9kamxFS2NBWGpGLUFpTkJLUU5CdkdsMjdNTzh1Z1Nz?oc=5\" target=\"_blank\">United States Bitcoin Reserve (USBR) Price, USRB Price, Live Charts, and Marketcap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coinbase</font>",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeVluUHY3VmtFc1g0QXdRM2V4TkFYSmVfRnVHWjVqbFFrNUtmSTRqRmNNRUxNR3dKN3ZCN3B5enFsT1NnUVFhQThkWmtESzQzOG1VVU9NNnptcXhNcTdybkRYekxzX3k4QWJuRTNfREpES1hzNTZxYTA3LUZac3gxRGJnNGZFQkxIMDZONUMyOThXdHZjcnBkUlZlcl9kamxFS2NBWGpGLUFpTkJLUU5CdkdsMjdNTzh1Z1Nz?oc=5",
+      "published": "Sun, 29 Nov 2026 14:52:03 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Massachusetts Weighs Statewide Crypto ATM Ban as Jan. 5 Clock Runs Down - BigGo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5MSGdqR0hsVWwyaG82ejctU21GTGh2aFN0a3p0ZUFQQUFTZTRIMnU2SWE3aHdZUEtOREt3OExJMmNNR1I4WDgtTV9WSW5ZbWx6RmxlWXdmSGlYYmVyQmxNLS1haEpaM0M3anl1YU1GQS1pRXc4LXc?oc=5\" target=\"_blank\">Massachusetts Weighs Statewide Crypto ATM Ban as Jan. 5 Clock Runs Down</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MSGdqR0hsVWwyaG82ejctU21GTGh2aFN0a3p0ZUFQQUFTZTRIMnU2SWE3aHdZUEtOREt3OExJMmNNR1I4WDgtTV9WSW5ZbWx6RmxlWXdmSGlYYmVyQmxNLS1haEpaM0M3anl1YU1GQS1pRXc4LXc?oc=5",
+      "published": "Sun, 29 Nov 2026 14:25:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Dormant Bitcoin Wallet Moves $3K After 16 Years - Bitcoin Foundation",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlRybFJIc0VuZF9RWkdJRXkzZHdiUHVxS0l2clA5dW95ek51bERXc0NZSkwyTkpOcTROQzVMM3EtbUpoZFFxV2dYVEtybWp3bkxhbmJ4amVfd3ZteWVfeU4tR1NLNWdKa09mLXJWdHNxM3BTVHBMWWJESUM5SDZtblRmVHcwT0NsQUZpYVF3SFc5aDlRdkVqMkNxaDRlWXBQd3hNYjhNX2JrdFhRUEd0ZjRjb3AxcXpZ?oc=5\" target=\"_blank\">Dormant Bitcoin Wallet Moves $3K After 16 Years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bitcoin Foundation</font>",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlRybFJIc0VuZF9RWkdJRXkzZHdiUHVxS0l2clA5dW95ek51bERXc0NZSkwyTkpOcTROQzVMM3EtbUpoZFFxV2dYVEtybWp3bkxhbmJ4amVfd3ZteWVfeU4tR1NLNWdKa09mLXJWdHNxM3BTVHBMWWJESUM5SDZtblRmVHcwT0NsQUZpYVF3SFc5aDlRdkVqMkNxaDRlWXBQd3hNYjhNX2JrdFhRUEd0ZjRjb3AxcXpZ?oc=5",
+      "published": "Sun, 29 Nov 2026 13:40:14 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "XRP price at Nov 29, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ250Smt3REo5OWZyTkR3S29JVEljNHpIM1pBSm43M200UHphem1TMFRvT255TUJJeUoyZ3NlYTQ4QTFOcjdZVnV1Qi0xYXJtUVF2Wl9ZeXhJSkVzeVR5QjNtcWR2Vk12d1Z6WHVMeUw5eVYxNWtqRW8tM1ZxazM2anV6RndDcFg1aklyeHdSYko1dFl4dGZrOV9nYkozTmVXMXVwVmVfZWJiWFRmOHc?oc=5\" target=\"_blank\">XRP price at Nov 29, 2026 at 9am EST Crypto Prediction Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Robinhood</font>",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ250Smt3REo5OWZyTkR3S29JVEljNHpIM1pBSm43M200UHphem1TMFRvT255TUJJeUoyZ3NlYTQ4QTFOcjdZVnV1Qi0xYXJtUVF2Wl9ZeXhJSkVzeVR5QjNtcWR2Vk12d1Z6WHVMeUw5eVYxNWtqRW8tM1ZxazM2anV6RndDcFg1aklyeHdSYko1dFl4dGZrOV9nYkozTmVXMXVwVmVfZWJiWFRmOHc?oc=5",
+      "published": "Sun, 29 Nov 2026 13:08:41 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report - TradingView",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa2YzNjFxZGNZcVhMMWd5YmlJYkVnYmFCUG90ak04WDYwaEpkX0VlTXZfREg4Y1dQRTNwbjYtQmlHdVBZUjJPTzBvV1B6Vjg0V25WVzBhdXlVNkZxa2huRUZRWHhmdFh3NThMc3N5M3VPMnhfRHJoU29DUlNnYXV6cU91M1U3Y0xlaWhPdkFyVXhfSHVDbnBUaEhPWGQ2RHRfUEpBVTJpYzY2Q2pWajR6bFNUMnBtaUhiWF9xSHNJVXhjNTJCMFhyZWQ2OXM2RlVoSnQw?oc=5\" target=\"_blank\">Crypto ATM kiosks face potential January deadline in Massachusetts: Report</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa2YzNjFxZGNZcVhMMWd5YmlJYkVnYmFCUG90ak04WDYwaEpkX0VlTXZfREg4Y1dQRTNwbjYtQmlHdVBZUjJPTzBvV1B6Vjg0V25WVzBhdXlVNkZxa2huRUZRWHhmdFh3NThMc3N5M3VPMnhfRHJoU29DUlNnYXV6cU91M1U3Y0xlaWhPdkFyVXhfSHVDbnBUaEhPWGQ2RHRfUEpBVTJpYzY2Q2pWajR6bFNUMnBtaUhiWF9xSHNJVXhjNTJCMFhyZWQ2OXM2RlVoSnQw?oc=5",
+      "published": "Sun, 29 Nov 2026 13:18:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Ethereum Price Prediction: Whale Unstakes 11,106 ETH After Four Years - Coinpaper",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOamd3Rzd6VVpyUUdZRFZLdnEtWE1uZkZiNXJEOUI5MnhueFpBaF9JUHdlQ2h0M0lqTk9lTTRBaGE4UXJPYm5BVFdZNm51bWpKT05HcHMtN2lxVFpPbnM0UWdKMlVNMXMwbUd0TWN6cnZKVDFVMFZZX0R4T3lsSDM3T2hSTW80a1ZTWnJQTjdlSGNOdFJPNXljY0FNdXc?oc=5\" target=\"_blank\">Ethereum Price Prediction: Whale Unstakes 11,106 ETH After Four Years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coinpaper</font>",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOamd3Rzd6VVpyUUdZRFZLdnEtWE1uZkZiNXJEOUI5MnhueFpBaF9JUHdlQ2h0M0lqTk9lTTRBaGE4UXJPYm5BVFdZNm51bWpKT05HcHMtN2lxVFpPbnM0UWdKMlVNMXMwbUd0TWN6cnZKVDFVMFZZX0R4T3lsSDM3T2hSTW80a1ZTWnJQTjdlSGNOdFJPNXljY0FNdXc?oc=5",
+      "published": "Sun, 29 Nov 2026 13:56:54 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Sam Bankman-Fried tries to blame everyone but himself for FTX crypto-crash in new doc - New York Post",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVd5a2NJNkVEUHU5MzRVd01RZ244bTVBWG5QYmpsM3FzUGF1NDlaZGozQndfbHROTXJFaGRsSkRscmhrN21DaTdNbkxEcjc2Q3ZNdmlyaHpGcHV2LVZyRHE4UkJKYzZpOUFSZW1VeG9rOW5YMTBHS0JOVGVzcVVab0Fjc2JuOGtXM2d1WktfWlhQN0diTmZqWXBCQVRrNUNwb2ZUbm5KRjNzZjNfV0VRbXBOLUVMRU50bkFGd0ZVeVFHTjA?oc=5\" target=\"_blank\">Sam Bankman-Fried tries to blame everyone but himself for FTX crypto-crash in new doc</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Post</font>",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVd5a2NJNkVEUHU5MzRVd01RZ244bTVBWG5QYmpsM3FzUGF1NDlaZGozQndfbHROTXJFaGRsSkRscmhrN21DaTdNbkxEcjc2Q3ZNdmlyaHpGcHV2LVZyRHE4UkJKYzZpOUFSZW1VeG9rOW5YMTBHS0JOVGVzcVVab0Fjc2JuOGtXM2d1WktfWlhQN0diTmZqWXBCQVRrNUNwb2ZUbm5KRjNzZjNfV0VRbXBOLUVMRU50bkFGd0ZVeVFHTjA?oc=5",
+      "published": "Sun, 29 Nov 2026 14:00:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin Price Prediction: 11.1 Million BTC Are Now Held at a Loss - Coinpaper",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOcjFqWGJxV1ptWlZjTlhSamNtMDBqS2V4SmVKMnF0QTZDaV9CUVVfeGF1OE5KNG54bkRBSmxfLXo5ZTlIV18wb2xrMnRyTFFPQUl5S0ViMEUwTHR1OU52SnpQYWExcXdjejc3ZjdKMTRqSVVSei1MVjVZai1ObEEwcmdQQ2Y1SlRhZVN2NXpNTXp5VkxFUF84?oc=5\" target=\"_blank\">Bitcoin Price Prediction: 11.1 Million BTC Are Now Held at a Loss</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coinpaper</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcjFqWGJxV1ptWlZjTlhSamNtMDBqS2V4SmVKMnF0QTZDaV9CUVVfeGF1OE5KNG54bkRBSmxfLXo5ZTlIV18wb2xrMnRyTFFPQUl5S0ViMEUwTHR1OU52SnpQYWExcXdjejc3ZjdKMTRqSVVSei1MVjVZai1ObEEwcmdQQ2Y1SlRhZVN2NXpNTXp5VkxFUF84?oc=5",
+      "published": "Sun, 29 Nov 2026 13:51:53 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines - Crypto Briefing",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDgzUDZZdERUb2tnU3RIOUVJZzRPUzV4YTN2OWJuaF9CdkJ6N2JNMVlEWjhKQUEtcXliSjAweUd2aFdtNkxoa0Z0SjZRNndIQ1JJNll0NVpTdUg3aHpvYmFRcFlWcUJHT2RrUlN4WHE5Q0xYOTBQa3J5WHZFWU51eTFPejBDVkZiVGE3ZFItR3RGUDRrdGdzOWN2Z2EyWlE?oc=5\" target=\"_blank\">Fed rate hike uncertainty weighs on S&amp;P 500, NASDAQ amid market declines</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto Briefing</font>",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDgzUDZZdERUb2tnU3RIOUVJZzRPUzV4YTN2OWJuaF9CdkJ6N2JNMVlEWjhKQUEtcXliSjAweUd2aFdtNkxoa0Z0SjZRNndIQ1JJNll0NVpTdUg3aHpvYmFRcFlWcUJHT2RrUlN4WHE5Q0xYOTBQa3J5WHZFWU51eTFPejBDVkZiVGE3ZFItR3RGUDRrdGdzOWN2Z2EyWlE?oc=5",
+      "published": "Sun, 29 Nov 2026 14:05:27 GMT"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/81280e617df24bf7a35ac5f109b1065a",
+      "published": "2026-11-26T14:15:09.831000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "summary": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/bbad3eb0d13f4a90954a38797b9077de",
+      "published": "2026-11-25T11:30:04.814000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/94eb40096c2d44179a3e48fd4e5bf3d4",
+      "published": "2026-11-25T11:00:08.231000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "summary": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b3eb06ad744b4398911a103d94d288c6",
+      "published": "2026-11-23T22:17:00.744000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/5947f1c3a2904daab60fa896fe0fafea",
+      "published": "2026-11-20T14:15:30.908000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "summary": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/c4a6afb79b32434a88e826b9632242c0",
+      "published": "2026-11-20T01:10:04.122000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
+      "summary": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/830c320848af4257812d5b6e99e031f9",
+      "published": "2026-11-20T00:52:15.297000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e881bca4de484755b172ec53141bd422",
+      "published": "2026-11-18T14:15:24.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+      "summary": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e559d54271c748e080ba4180d453ea1b",
+      "published": "2026-11-18T11:45:27.288000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert - 2026-11-18",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert - 2026-11-18",
+      "link": "https://www.binance.com/zh-CN/support/announcement/a3ffb6df9de942a9bb40e19f904041e6",
+      "published": "2026-11-18T11:30:27.391000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-12)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-12)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e7a88ff576b541608d0845f3b666ec66",
+      "published": "2026-11-11T17:45:18.328000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch USDⓈ-Margined HYPEUSDC and TRXUSDC Perpetual Contracts (2026-11-16)",
+      "summary": "Binance Futures Will Launch USDⓈ-Margined HYPEUSDC and TRXUSDC Perpetual Contracts (2026-11-16)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2d89a5966b174a2689ab2c2a15db1757",
+      "published": "2026-11-11T13:00:31.295000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will List Predict (PREDICT) with Seed Tag Applied",
+      "summary": "Binance Will List Predict (PREDICT) with Seed Tag Applied",
+      "link": "https://www.binance.com/zh-CN/support/announcement/a259777ee4104befa3daba5c1eadc7b5",
+      "published": "2026-10-29T19:48:52.329000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-10-29)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-10-29)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/784c65be33d44de0b2099cadf8742846",
+      "published": "2026-10-29T16:45:10.993000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-10-28",
+      "summary": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-10-28",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3f180bddad424ea5b7a00148433721dc",
+      "published": "2026-10-28T11:30:13.531000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds Applovin Corp (APPB), Bending Spoons (BSPB), GE Vernova Inc (GEVB), GraniteShares 2x Short SK Hynix Daily ETF (SKDDB) and GraniteShares 2x Long SK Hynix Daily ETF (SKUUB) bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-10-28",
+      "summary": "Binance Exchange Adds Applovin Corp (APPB), Bending Spoons (BSPB), GE Vernova Inc (GEVB), GraniteShares 2x Short SK Hynix Daily ETF (SKDDB) and GraniteShares 2x Long SK Hynix Daily ETF (SKUUB) bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-10-28",
+      "link": "https://www.binance.com/zh-CN/support/announcement/5a326408b6404d69b474f3fab7acfa66",
+      "published": "2026-10-28T11:00:17.379000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-10-26)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-10-26)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/02d204fc963f4f8687599fc22a13d538",
+      "published": "2026-10-26T14:15:01.713000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch USDⓈ-Margined PREDICTUSDT Perpetual Contract Pre-Market Trading (2026-10-25)",
+      "summary": "Binance Futures Will Launch USDⓈ-Margined PREDICTUSDT Perpetual Contract Pre-Market Trading (2026-10-25)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/5ef55cf8358e4a48b2512a156e89c8e5",
+      "published": "2026-10-25T15:05:15.552000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-10-21",
+      "summary": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-10-21",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3afa938f499d403382d01d0c0644507e",
+      "published": "2026-10-21T11:31:11.286000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds RoboStrategy Inc (BOTB), Berkshire Hathaway (BRKBB), KraneShares STAR Market 50 ETF (KSTRB), Direxion Daily 20 Year Treasury Bull 3X ETF (TMFB) and Vistra Corp (VSTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-10-21",
+      "summary": "Binance Exchange Adds RoboStrategy Inc (BOTB), Berkshire Hathaway (BRKBB), KraneShares STAR Market 50 ETF (KSTRB), Direxion Daily 20 Year Treasury Bull 3X ETF (TMFB) and Vistra Corp (VSTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-10-21",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b965e028041c4d0fbb4291372f55e4d4",
+      "published": "2026-10-21T11:00:12.952000+08:00"
+    },
+    {
+      "source": "Fear & Greed Index",
+      "title": "恐惧贪婪指数: 11 (Extreme Fear)",
+      "summary": "当前加密市场恐惧贪婪指数为 11，分类为「Extreme Fear」。 市场处于极度恐惧状态，历史上往往是抄底机会。",
+      "link": "https://alternative.me/crypto/fear-and-greed-index/",
+      "published": "2026-11-29T08:00:00+08:00"
+    }
+  ]
+}
