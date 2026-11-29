@@ -1,0 +1,302 @@
+{
+  "date": "2026-11-30",
+  "hour": "00",
+  "total": 42,
+  "fetched_at": "2026-11-30T00:00:59.294063+08:00",
+  "news": [
+    {
+      "source": "金色财经",
+      "title": "谷歌DeepMind新掌门拆解Gemini 4逆袭：靠RSI加速迭代，布林每天在一线盯场",
+      "summary": "【谷歌DeepMind新掌门拆解Gemini 4逆袭：靠RSI加速迭代，布林每天在一线盯场】金色财经报道，11月29日，9月Gemini 4还没发布时，AI社区曾疯传Google DeepMind跑通了“递归自我改进”(RSI)，当时不少人只当成玄学炒作。11月29日，DeepMind新掌门Koray Kavukcuoglu接受《金融时报》专访，亲口把答案摊在了台面上：近两个月Gemini 4能力跃升、接连推出Argon、Carbon、Hydrogen和Neon四款模型，背后推手正是RSI的进展，也就是让AI参与升级自身。 \nKoray说：“并不是突然之间我们就变强了，六七个月前我们看清了该投什么、押对了注，如今每一笔都在慢慢兑现。”今年4月Claude Mythos预览版发布后，没有正式高管头衔的联合创始人谢尔盖·布林在内部大会催数百名DeepMind员工提速，要求核心人员“全押Gemini”，重点力推的方向正是RSI。去年Koray从伦敦搬到山景城，如今办公桌就设在布林常驻的“微型厨房”旁。他透露，布林每天都与研究员并肩干活，对AGI极其执着。 \n8月哈萨比斯交出DeepMind日",
+      "link": "https://jinse.com.cn/lives/543369.html",
+      "published": "Sun, 29 Nov 2026 15:50:35 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "BNB Chain与韩国友利银行试水跨境稳定币支付",
+      "summary": "【BNB Chain与韩国友利银行试水跨境稳定币支付】金色财经报道，BNB Chain宣布与韩国友利银行及Better Payment Network（BPN）合作开展稳定币支付试点，初期探索巴西至韩国、中国香港至韩国两条通道，结合BNB Chain区块链基础设施、BPN国际支付连接能力与友利银行的韩国本地银行业务。友利银行服务逾2500万零售客户，此前已参与多项区块链结算测试。BPN基于BNB Chain构建，2025年10月获YZi Labs领投的5000万美元融资。韩国国会拟于12月3日举行稳定币监管听证会。试点启动时间、交易限额、监管审批及所选稳定币均未公布。<p>原文链接: <a href=\"https://crypto.news/bnb-chain-woori-bank-cross-border-stablecoin-pilot/\">https://crypto.news/bnb-chain-woori-bank-cross-border-stablecoin-pilot/</a></p>",
+      "link": "https://jinse.com.cn/lives/543368.html",
+      "published": "Sun, 29 Nov 2026 15:25:32 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "闪电网络LDK修复路由节点崩溃后资金损失漏洞",
+      "summary": "【闪电网络LDK修复路由节点崩溃后资金损失漏洞】金色财经报道，11月29日，CryptoSlate报道，比特币闪电网络开发套件（LDK）于11月23日合并修复补丁（拉取请求#5663），针对使用异步存储保存通道恢复数据的路由节点。Bitcoin Optech在11月27日简报中描述：路由节点在一条通道转发付款、在另一条通道收取对应资金；若节点在恢复数据写入完成前崩溃，重启后缺少收取入账资金所需信息；若此时已付出站款项，且入账资金在链上的索偿未在到期前确认，即产生损失。补丁将恢复更新在写入完成前保持待定状态，并写入通道监视器，供节点在通道关闭时恢复资金。截至11月29日，LDK仓库标签与Rust包历史未见确认包含该变更的正式版本，0.2.8、0.1.14及0.3.0-rc4均标注为11月11日，早于合并。运营商可检查构建所用Cargo锁文件确认是否包含#5663；自行提供存储的开发者须在完整通道监视器写入完成后上报。<p>原文链接: <a href=\"https://cryptoslate.com/bitcoin-lightning-fix-targets-funds-routing-n",
+      "link": "https://jinse.com.cn/lives/543367.html",
+      "published": "Sun, 29 Nov 2026 14:43:30 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "CoreWeave和Nebius面临被剔除纳斯达克100指数风险",
+      "summary": "【CoreWeave和Nebius面临被剔除纳斯达克100指数风险】金色财经报道，11月29日，英伟达支持的新兴云服务商CoreWeave和Nebius面临被剔除纳斯达克100指数的风险。",
+      "link": "https://jinse.com.cn/lives/543366.html",
+      "published": "Sun, 29 Nov 2026 14:28:08 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "币安区块链周聚焦AI基础设施与可验证数据",
+      "summary": "【币安区块链周聚焦AI基础设施与可验证数据】金色财经报道，CryptoBriefing报道，币安区块链周于11月28日至29日在曼谷诗丽吉王后国家会议中心举行，主题为“Evolve”，吸引110个国家逾4100名参会者。AI与区块链小组讨论可验证数据、去中心化基础设施如何支撑AI经济，发言方来自BNB Chain、Pyth Network、RedStone与Babylon；另一场环节由Hongxia Yang教授与币安Jeff Li讨论智能体AI对金融的影响。币安联合首席执行官Richard Teng与何一在主旨演讲中介绍AI驱动平台计划，公司称AI Pro工具已有逾12万用户。安全小组聚焦深度伪造与AI钓鱼，参与者包括币安首席信息安全官Jimmy Su及微软、Mandiant与AWS代表。币安另宣布12月1日起支持超1000只港股及ETF使用USDC交易。",
+      "link": "https://jinse.com.cn/lives/543365.html",
+      "published": "Sun, 29 Nov 2026 14:13:59 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "伊朗外长会见伊拉克国家安全顾问",
+      "summary": "【伊朗外长会见伊拉克国家安全顾问】金色财经报道，11月29日，伊朗外交部表示，正在伊朗访问、与伊朗官员举行磋商的伊拉克国家安全顾问阿卜杜于周日上午会见了伊朗外长阿拉格齐，双方举行会谈。阿卜杜在会谈中表示，两国之间拥有深厚且良好的关系，伊拉克决心进一步加强双边关系，维护两国睦邻友好。阿拉格齐在会谈中指出，维护两国边境安全是连接两国人民的重要纽带。他强调，两国有关部门应继续保持密切磋商，共同挫败破坏活动及危害安全的势力。阿拉格齐还表示，伊朗与伊拉克之间的贸易关系和边境往来，是两国长期以来保持密切且特殊联系的重要体现。双方还就加强协调、消除边境通行障碍，以及加快和简化相关技术设施更新与调整等问题交换了意见，以防止边境口岸运营及两国人员和货物流通受到干扰。",
+      "link": "https://jinse.com.cn/lives/543364.html",
+      "published": "Sun, 29 Nov 2026 14:04:20 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "美国官员反驳「伊朗利用星链袭击美军」报道，马斯克转发",
+      "summary": "<p>BlockBeats 消息，11 月 29 日，针对华盛顿邮报关于「伊朗利用星链网络对美军发动袭击」的报道，美国陆军部长公共事务助理、五角大楼首席发言人 Sean Parnell 在社交媒体回应称：「本部门并没有中央司令部曾就此事向陆军部长办公室提交报告的记录。我们已将这一事实告知《华盛顿邮报》，但他们仍执意刊发了相关报道。」马斯克转发了上述回应。</p><p><br /></p><p>中期选举之后，马斯克的星链网络成为多方博弈焦点，11 月 21 日，一位国会民主党高层警告称，如果特朗普政府和马斯克拒绝透露是谁下令减缓乌克兰军用级星链卫星服务的运行速度，国会议员将扣留对埃隆·马斯克旗下 SpaceX 公司所开发系统的政府资金。</p>",
+      "link": "https://www.theblockbeats.info/flash/379884",
+      "published": "Sun, 29 Nov 2026 15:52:01 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "美国民主党正在推进取消针对科技富豪的税收优惠法规",
+      "summary": "<p>BlockBeats 消息，11 月 29 日，据《金融时报》报道，美国民主党正在推进取消 Grantor Retained Annuity Trust (GRAT) 税收漏洞，该漏洞被美国科技亿万富翁广泛用于规避数十亿美元的遗产税和赠与税。</p><p><br /></p><p>这一漏洞允许富有的美国人将资产增值转移给继承人，而无需缴纳 40% 的赠与税和遗产税。</p>",
+      "link": "https://www.theblockbeats.info/flash/379882",
+      "published": "Sun, 29 Nov 2026 15:14:54 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "明日起MSCI正式将Strategy和Metaplanet剔除出指数",
+      "summary": "<p>BlockBeats 消息，11 月 29 日，MSCI 将于 30 日正式从其指数中剔除全球最大的两家企业比特币持有者，Michael Saylor 的 Strategy 和日本比特币财库公司 Metaplanet。它们总共持有约 895,000 枚 BTC，价值约 530 亿美元。</p><p><br /></p><p>此次调整是 MSCI 于 10 月 15 日宣布的新规落地。根据该公告，MSCI 将把经量化筛查认定的「非经营性公司」排除在全球可投资市场指数之外：先评估发行人是否具备实质性经营资产，未通过者再按五项财务比率筛查，若触及其中四项或以上则不具备纳入资格；已在指数内的成分股须在最近两个年度报告期均未通过筛查才会被剔除。</p>",
+      "link": "https://www.theblockbeats.info/flash/379881",
+      "published": "Sun, 29 Nov 2026 15:09:37 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "谷歌DeepMind新掌门拆解Gemini 4逆袭：靠RSI加速迭代，布林每天在一线盯场",
+      "summary": "<p><a href=\"https://t.me/OneMillion_AI\" target=\"_blank\">动察 Beating</a> AI 快讯，9 月 Gemini 4 还没发布时，AI 社区曾疯传 Google DeepMind 跑通了「递归自我改进」（RSI），当时不少人只当成玄学炒作。11 月 29 日，DeepMind 新掌门 Koray Kavukcuoglu 接受《金融时报》专访，亲口把答案摊在了台面上：近两个月 Gemini 4 能力跃升、接连推出 Argon、Carbon、Hydrogen 和 Neon 四款模型，背后推手正是 RSI 的进展，也就是让 AI 参与升级自身。</p><p><br /></p><p>Koray 说：「并不是突然之间我们就变强了，六七个月前我们看清了该投什么、押对了注，如今每一笔都在慢慢兑现。」今年 4 月 Claude Mythos 预览版发布后，没有正式高管头衔的联合创始人谢尔盖·布林在内部大会催数百名 DeepMind 员工提速，要求核心人员「全押 Gemini」，重点力推的方向正是 RSI。去年 Koray 从伦敦搬到山景城",
+      "link": "https://www.theblockbeats.info/flash/379878",
+      "published": "Sun, 29 Nov 2026 14:24:46 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "ETH price range on Nov 29, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxORnppM0I5Y0VHNU1zbVVKczhLLThCZTVHb0c5al94eTdWYmZqdDhFQkhyZ1FiSGl3LWxGZ1Zsdkx1Z2xVSHQ5UWYwVk9WMFk5RThZQVktTjFUbHVzZ2p0d2FnTktFZmhyNWpGUWtvamJRVF80V3JXZERZZzlHN3hmdzNXdkY4NFc4cjNURTAzbVN6WUNjZnZOalFRSUlMeENGbUNJZkl3Ny1aSzRCZWJOQnhuMEFuSkk?oc=5\" target=\"_blank\">ETH price range on Nov 29, 2026 at 11am EST Crypto Prediction Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Robinhood</font>",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORnppM0I5Y0VHNU1zbVVKczhLLThCZTVHb0c5al94eTdWYmZqdDhFQkhyZ1FiSGl3LWxGZ1Zsdkx1Z2xVSHQ5UWYwVk9WMFk5RThZQVktTjFUbHVzZ2p0d2FnTktFZmhyNWpGUWtvamJRVF80V3JXZERZZzlHN3hmdzNXdkY4NFc4cjNURTAzbVN6WUNjZnZOalFRSUlMeENGbUNJZkl3Ny1aSzRCZWJOQnhuMEFuSkk?oc=5",
+      "published": "Sun, 29 Nov 2026 15:05:23 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Polymarket Invite Code TIMES | $25 Bonus for NFL, NCAAF, NBA & more (Nov. 28) - El Paso Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTWFtSEZlelN3Umw3WmwzTWJqR3FSMXZCZzlQUnB3QWNCMDM4emozd01vNnNZUmZUQzRiUUZOdXU5c0U2SXVXUVpCOVZmSnJUbVZkVnFvTGc2LWQ0VWdFT19wc1BkaTBkMHRTZkttcXEzUER3UHZBbVJSUkw3ZXVoTmppMDJxYTZKaThvZTRER2pvREVRR3R4ZG8yWjBxSVlWY3FjWlliWEhscXMyU29fMDNhaklNTWh2?oc=5\" target=\"_blank\">Polymarket Invite Code TIMES | $25 Bonus for NFL, NCAAF, NBA & more (Nov. 28)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Paso Times</font>",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTWFtSEZlelN3Umw3WmwzTWJqR3FSMXZCZzlQUnB3QWNCMDM4emozd01vNnNZUmZUQzRiUUZOdXU5c0U2SXVXUVpCOVZmSnJUbVZkVnFvTGc2LWQ0VWdFT19wc1BkaTBkMHRTZkttcXEzUER3UHZBbVJSUkw3ZXVoTmppMDJxYTZKaThvZTRER2pvREVRR3R4ZG8yWjBxSVlWY3FjWlliWEhscXMyU29fMDNhaklNTWh2?oc=5",
+      "published": "Sun, 29 Nov 2026 14:51:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "XRP price at Nov 29, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPYTR2aXVWVGJ3bFRPM1pTbVBhV25RUnFCVUV1ZGJWOXNHNkpGZ3ZnT2pEdHl4WGZldWRXV3c5cmtwbG45eEFaLXBSSEFKVlo1ZTN0MFJsX1NGbXl3c3dHTmpQSFRKcEpiUjRSMmxlUVM3elM4SFVXMHFMNkJzTWFwUEJ1SUVWNG5IakxxTnJRVEw0OV9lZHpzeTExY2UwS2YyVkVmZDBwNExyN1RkSzlR?oc=5\" target=\"_blank\">XRP price at Nov 29, 2026 at 11am EST Crypto Prediction Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Robinhood</font>",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYTR2aXVWVGJ3bFRPM1pTbVBhV25RUnFCVUV1ZGJWOXNHNkpGZ3ZnT2pEdHl4WGZldWRXV3c5cmtwbG45eEFaLXBSSEFKVlo1ZTN0MFJsX1NGbXl3c3dHTmpQSFRKcEpiUjRSMmxlUVM3elM4SFVXMHFMNkJzTWFwUEJ1SUVWNG5IakxxTnJRVEw0OV9lZHpzeTExY2UwS2YyVkVmZDBwNExyN1RkSzlR?oc=5",
+      "published": "Sun, 29 Nov 2026 15:03:21 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "United States Bitcoin Reserve (USBR) Price, USRB Price, Live Charts, and Marketcap - Coinbase",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeVluUHY3VmtFc1g0QXdRM2V4TkFYSmVfRnVHWjVqbFFrNUtmSTRqRmNNRUxNR3dKN3ZCN3B5enFsT1NnUVFhQThkWmtESzQzOG1VVU9NNnptcXhNcTdybkRYekxzX3k4QWJuRTNfREpES1hzNTZxYTA3LUZac3gxRGJnNGZFQkxIMDZONUMyOThXdHZjcnBkUlZlcl9kamxFS2NBWGpGLUFpTkJLUU5CdkdsMjdNTzh1Z1Nz?oc=5\" target=\"_blank\">United States Bitcoin Reserve (USBR) Price, USRB Price, Live Charts, and Marketcap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coinbase</font>",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeVluUHY3VmtFc1g0QXdRM2V4TkFYSmVfRnVHWjVqbFFrNUtmSTRqRmNNRUxNR3dKN3ZCN3B5enFsT1NnUVFhQThkWmtESzQzOG1VVU9NNnptcXhNcTdybkRYekxzX3k4QWJuRTNfREpES1hzNTZxYTA3LUZac3gxRGJnNGZFQkxIMDZONUMyOThXdHZjcnBkUlZlcl9kamxFS2NBWGpGLUFpTkJLUU5CdkdsMjdNTzh1Z1Nz?oc=5",
+      "published": "Sun, 29 Nov 2026 14:52:03 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "🚨 Asia is racing to regulate crypto while America is falling behind. - Moomoo",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOMTVDUktFMkZ4RWdGeXRVdTM2WXcxTnktcGx3RnZVa3BrWXFjbFRrclBKYmNVZzZZNFRxcE1MdTRNMFFyQmMwODVHemFSejZ4Z3B0aUd4UGZOalhmM042WlpabmxGbXJIMktOblh6QXFWWnJhOU85bkJ6MlBTUEstc1VINHlRUk1fYzFfZmN4bHJ2cUJoZy0wemF2andWQ0tsSnEyQ09CYVR4TGhBd0NJVV9B?oc=5\" target=\"_blank\">🚨 Asia is racing to regulate crypto while America is falling behind.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Moomoo</font>",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMTVDUktFMkZ4RWdGeXRVdTM2WXcxTnktcGx3RnZVa3BrWXFjbFRrclBKYmNVZzZZNFRxcE1MdTRNMFFyQmMwODVHemFSejZ4Z3B0aUd4UGZOalhmM042WlpabmxGbXJIMktOblh6QXFWWnJhOU85bkJ6MlBTUEstc1VINHlRUk1fYzFfZmN4bHJ2cUJoZy0wemF2andWQ0tsSnEyQ09CYVR4TGhBd0NJVV9B?oc=5",
+      "published": "Sun, 29 Nov 2026 15:08:02 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Massachusetts Weighs Statewide Crypto ATM Ban as Jan. 5 Clock Runs Down - BigGo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5MSGdqR0hsVWwyaG82ejctU21GTGh2aFN0a3p0ZUFQQUFTZTRIMnU2SWE3aHdZUEtOREt3OExJMmNNR1I4WDgtTV9WSW5ZbWx6RmxlWXdmSGlYYmVyQmxNLS1haEpaM0M3anl1YU1GQS1pRXc4LXc?oc=5\" target=\"_blank\">Massachusetts Weighs Statewide Crypto ATM Ban as Jan. 5 Clock Runs Down</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MSGdqR0hsVWwyaG82ejctU21GTGh2aFN0a3p0ZUFQQUFTZTRIMnU2SWE3aHdZUEtOREt3OExJMmNNR1I4WDgtTV9WSW5ZbWx6RmxlWXdmSGlYYmVyQmxNLS1haEpaM0M3anl1YU1GQS1pRXc4LXc?oc=5",
+      "published": "Sun, 29 Nov 2026 14:25:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Polymarket promo code PBPOST | $25 bonus for NFL, NCAAF, NBA, crypto - The Palm Beach Post",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxORHFsSWJXa0x5ZnlLWV9ZWXBYRGFNZkxnN3pqdHdhYWVScGhHejBoakl0bWJRVVpJWGhvR3IzYW00bWNQLUtUUHNlQmVMYldaaXVJeFM0T3VBamNUbXFBR2tacl94Q3IwNkVMeU4yaTNRQkRCb2V5Ull0N1hpcjB6UTdpRDlLZ2JKVVRYU3Q0QU1mOGJ5aTlacENpTE1saVVTblBLb09nQ0hnajIzSkNKSGRkY18tdGhLWDc0?oc=5\" target=\"_blank\">Polymarket promo code PBPOST | $25 bonus for NFL, NCAAF, NBA, crypto</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Palm Beach Post</font>",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORHFsSWJXa0x5ZnlLWV9ZWXBYRGFNZkxnN3pqdHdhYWVScGhHejBoakl0bWJRVVpJWGhvR3IzYW00bWNQLUtUUHNlQmVMYldaaXVJeFM0T3VBamNUbXFBR2tacl94Q3IwNkVMeU4yaTNRQkRCb2V5Ull0N1hpcjB6UTdpRDlLZ2JKVVRYU3Q0QU1mOGJ5aTlacENpTE1saVVTblBLb09nQ0hnajIzSkNKSGRkY18tdGhLWDc0?oc=5",
+      "published": "Sun, 29 Nov 2026 14:56:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare - CryptoSlate",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5tTGtTWnphMjE1RTNJbjg2Q0NsTXlpcWFiSVFZRTk5dTJpMDNOUVV4WUdjWUI3Z3J1ZUdjTGdUa2psWVlJQTlGMHFTVTNXdDZNaTdidkJoYlVuWkVIV1A4b0hZOHlGOXhjMDYtTUN3WUE?oc=5\" target=\"_blank\">Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CryptoSlate</font>",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tTGtTWnphMjE1RTNJbjg2Q0NsTXlpcWFiSVFZRTk5dTJpMDNOUVV4WUdjWUI3Z3J1ZUdjTGdUa2psWVlJQTlGMHFTVTNXdDZNaTdidkJoYlVuWkVIV1A4b0hZOHlGOXhjMDYtTUN3WUE?oc=5",
+      "published": "Sun, 29 Nov 2026 15:10:36 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Binance Research reports 7.5x surge in AI inference demand at crypto-native providers - TradingView",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd1dYeGg1eWNYQXFEZXluUjdNN2N2TkktWDBCR2dWNThaYXk3ZWZIRl9xRGxkcGpZcmZRNUJoV2dTekxTUU5DT2Zra2JyblBxajluRnotQ2VKeV9ObTNzZXBuc0RWVGFjLVBlTVpIS3hLTFR4T2FPMUlqZS04LU5pN196bkZDTlpING9PNDhEdnJLWlRVVXlOc0toVG5jVVQxTUlONmNuQkl1N05qTXluT1FYVnlGOGNkNEc5YWRtT1NIdUNjWXdGbWJlUHlBTGxZVVZMXzU3TWpSRWlremVUNUZmeUQ?oc=5\" target=\"_blank\">Binance Research reports 7.5x surge in AI inference demand at crypto-native providers</a>&nbsp;&nbsp;<font color=\"#6f6f6",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd1dYeGg1eWNYQXFEZXluUjdNN2N2TkktWDBCR2dWNThaYXk3ZWZIRl9xRGxkcGpZcmZRNUJoV2dTekxTUU5DT2Zra2JyblBxajluRnotQ2VKeV9ObTNzZXBuc0RWVGFjLVBlTVpIS3hLTFR4T2FPMUlqZS04LU5pN196bkZDTlpING9PNDhEdnJLWlRVVXlOc0toVG5jVVQxTUlONmNuQkl1N05qTXluT1FYVnlGOGNkNEc5YWRtT1NIdUNjWXdGbWJlUHlBTGxZVVZMXzU3TWpSRWlremVUNUZmeUQ?oc=5",
+      "published": "Sun, 29 Nov 2026 14:34:22 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines - Crypto Briefing",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDgzUDZZdERUb2tnU3RIOUVJZzRPUzV4YTN2OWJuaF9CdkJ6N2JNMVlEWjhKQUEtcXliSjAweUd2aFdtNkxoa0Z0SjZRNndIQ1JJNll0NVpTdUg3aHpvYmFRcFlWcUJHT2RrUlN4WHE5Q0xYOTBQa3J5WHZFWU51eTFPejBDVkZiVGE3ZFItR3RGUDRrdGdzOWN2Z2EyWlE?oc=5\" target=\"_blank\">Fed rate hike uncertainty weighs on S&amp;P 500, NASDAQ amid market declines</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto Briefing</font>",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDgzUDZZdERUb2tnU3RIOUVJZzRPUzV4YTN2OWJuaF9CdkJ6N2JNMVlEWjhKQUEtcXliSjAweUd2aFdtNkxoa0Z0SjZRNndIQ1JJNll0NVpTdUg3aHpvYmFRcFlWcUJHT2RrUlN4WHE5Q0xYOTBQa3J5WHZFWU51eTFPejBDVkZiVGE3ZFItR3RGUDRrdGdzOWN2Z2EyWlE?oc=5",
+      "published": "Sun, 29 Nov 2026 14:05:27 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "7 Major Events Could Shake Crypto and Financial Markets Ahead of the Fed's December 9 Rate Decision - Hokanews",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnlyQ1UxdGVnam12Y2pnQTRvME5lMUhWQkJIZkdNYjBTRFRJWXViZlNwcEpicEFHa2FFS2wyaUVGVm5uaURtZ1pkTk9jN0RBQTVxT2hrMnBDSlJmNjNBM3loSUpXS3h2LWg2bm9iZmJGaEh2TXJiLVJKc1ZIWXUwQg?oc=5\" target=\"_blank\">7 Major Events Could Shake Crypto and Financial Markets Ahead of the Fed's December 9 Rate Decision</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hokanews</font>",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnlyQ1UxdGVnam12Y2pnQTRvME5lMUhWQkJIZkdNYjBTRFRJWXViZlNwcEpicEFHa2FFS2wyaUVGVm5uaURtZ1pkTk9jN0RBQTVxT2hrMnBDSlJmNjNBM3loSUpXS3h2LWg2bm9iZmJGaEh2TXJiLVJKc1ZIWXUwQg?oc=5",
+      "published": "Sun, 29 Nov 2026 15:31:00 GMT"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/81280e617df24bf7a35ac5f109b1065a",
+      "published": "2026-11-26T14:15:09.831000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "summary": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/bbad3eb0d13f4a90954a38797b9077de",
+      "published": "2026-11-25T11:30:04.814000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/94eb40096c2d44179a3e48fd4e5bf3d4",
+      "published": "2026-11-25T11:00:08.231000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "summary": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b3eb06ad744b4398911a103d94d288c6",
+      "published": "2026-11-23T22:17:00.744000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/5947f1c3a2904daab60fa896fe0fafea",
+      "published": "2026-11-20T14:15:30.908000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "summary": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/c4a6afb79b32434a88e826b9632242c0",
+      "published": "2026-11-20T01:10:04.122000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
+      "summary": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/830c320848af4257812d5b6e99e031f9",
+      "published": "2026-11-20T00:52:15.297000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e881bca4de484755b172ec53141bd422",
+      "published": "2026-11-18T14:15:24.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+      "summary": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e559d54271c748e080ba4180d453ea1b",
+      "published": "2026-11-18T11:45:27.288000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert - 2026-11-18",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert - 2026-11-18",
+      "link": "https://www.binance.com/zh-CN/support/announcement/a3ffb6df9de942a9bb40e19f904041e6",
+      "published": "2026-11-18T11:30:27.391000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-12)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-12)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e7a88ff576b541608d0845f3b666ec66",
+      "published": "2026-11-11T17:45:18.328000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch USDⓈ-Margined HYPEUSDC and TRXUSDC Perpetual Contracts (2026-11-16)",
+      "summary": "Binance Futures Will Launch USDⓈ-Margined HYPEUSDC and TRXUSDC Perpetual Contracts (2026-11-16)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2d89a5966b174a2689ab2c2a15db1757",
+      "published": "2026-11-11T13:00:31.295000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will List Predict (PREDICT) with Seed Tag Applied",
+      "summary": "Binance Will List Predict (PREDICT) with Seed Tag Applied",
+      "link": "https://www.binance.com/zh-CN/support/announcement/a259777ee4104befa3daba5c1eadc7b5",
+      "published": "2026-10-29T19:48:52.329000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-10-29)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-10-29)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/784c65be33d44de0b2099cadf8742846",
+      "published": "2026-10-29T16:45:10.993000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-10-28",
+      "summary": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-10-28",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3f180bddad424ea5b7a00148433721dc",
+      "published": "2026-10-28T11:30:13.531000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds Applovin Corp (APPB), Bending Spoons (BSPB), GE Vernova Inc (GEVB), GraniteShares 2x Short SK Hynix Daily ETF (SKDDB) and GraniteShares 2x Long SK Hynix Daily ETF (SKUUB) bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-10-28",
+      "summary": "Binance Exchange Adds Applovin Corp (APPB), Bending Spoons (BSPB), GE Vernova Inc (GEVB), GraniteShares 2x Short SK Hynix Daily ETF (SKDDB) and GraniteShares 2x Long SK Hynix Daily ETF (SKUUB) bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-10-28",
+      "link": "https://www.binance.com/zh-CN/support/announcement/5a326408b6404d69b474f3fab7acfa66",
+      "published": "2026-10-28T11:00:17.379000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-10-26)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-10-26)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/02d204fc963f4f8687599fc22a13d538",
+      "published": "2026-10-26T14:15:01.713000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch USDⓈ-Margined PREDICTUSDT Perpetual Contract Pre-Market Trading (2026-10-25)",
+      "summary": "Binance Futures Will Launch USDⓈ-Margined PREDICTUSDT Perpetual Contract Pre-Market Trading (2026-10-25)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/5ef55cf8358e4a48b2512a156e89c8e5",
+      "published": "2026-10-25T15:05:15.552000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-10-21",
+      "summary": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-10-21",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3afa938f499d403382d01d0c0644507e",
+      "published": "2026-10-21T11:31:11.286000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds RoboStrategy Inc (BOTB), Berkshire Hathaway (BRKBB), KraneShares STAR Market 50 ETF (KSTRB), Direxion Daily 20 Year Treasury Bull 3X ETF (TMFB) and Vistra Corp (VSTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-10-21",
+      "summary": "Binance Exchange Adds RoboStrategy Inc (BOTB), Berkshire Hathaway (BRKBB), KraneShares STAR Market 50 ETF (KSTRB), Direxion Daily 20 Year Treasury Bull 3X ETF (TMFB) and Vistra Corp (VSTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-10-21",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b965e028041c4d0fbb4291372f55e4d4",
+      "published": "2026-10-21T11:00:12.952000+08:00"
+    },
+    {
+      "source": "Fear & Greed Index",
+      "title": "恐惧贪婪指数: 11 (Extreme Fear)",
+      "summary": "当前加密市场恐惧贪婪指数为 11，分类为「Extreme Fear」。 市场处于极度恐惧状态，历史上往往是抄底机会。",
+      "link": "https://alternative.me/crypto/fear-and-greed-index/",
+      "published": "2026-11-29T08:00:00+08:00"
+    }
+  ]
+}
