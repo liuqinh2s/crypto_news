@@ -1,0 +1,484 @@
+{
+  "date": "2026-12-03",
+  "hour": "16",
+  "total": 68,
+  "fetched_at": "2026-12-03T16:01:05.607990+08:00",
+  "news": [
+    {
+      "source": "CoinDesk",
+      "title": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk",
+      "summary": "",
+      "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+      "published": "Thu, 03 Dec 2026 07:28:07 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+      "summary": "",
+      "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+      "published": "Thu, 03 Dec 2026 06:46:21 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
+      "summary": "The loan comes ahead of Trump Media's proposed all-stock merger with fusion energy company TAE Technologies.",
+      "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+      "published": "Thu, 03 Dec 2026 06:54:20 +0000"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "密码学工程师解读NSA预警：256位椭圆曲线可能已被破解或安全性减弱",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，密码学工程师 Filippo Valsorda 撰文解读美国国家安全局（NSA）的紧急公告称，256 位椭圆曲线可能已被破解，或安全性明显弱于此前预期。他表示，这一判断是对公告措辞的解读，涉及 P-256 和 Curve25519 等曲线；他建议加速迁移至后量子密码方案。</p><p><br /></p><p>美国国家网络总监办公室、NSA 和网络安全与基础设施安全局的联合声明则称，与科技公司磋商后的评估认为，近期人工智能进展尚未对现有加密技术构成立即且广泛的威胁。</p>",
+      "link": "https://www.theblockbeats.info/flash/380734",
+      "published": "Thu, 03 Dec 2026 07:56:37 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "分析：活跃状态比特币亏损比例突破92%，接近历史极值",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，加密分析师 Darkfost 指出，比特币市场目前正处于明显的「痛苦」阶段，尤其是那些仍在活跃交易的资金感受到的压力最大。数据显示，比特币 Awake Capital（活跃比特币资本）中，处于亏损状态的比例刚刚突破了 92%。这意味着，当前约有 7780 亿美元 的 Awake Capital，其中约 7360 亿美元处于亏损。</p><p><br /></p><p>这一亏损比例极高，从历史图表来看，类似水平通常出现在底部阶段的末期。</p><p><br /></p><p>Awake Capital 是 Darkfost 自定义的一个指标概念，指的是比特币供应中真正在流通、处于活跃状态的那一部分资本。它排除了长期沉睡、几乎不交易的「休眠」筹码（比如多年未动的老钱包）。只统计那些近期仍在市场中流动、真正参与交易和定价的资金。</p>",
+      "link": "https://www.theblockbeats.info/flash/380731",
+      "published": "Thu, 03 Dec 2026 07:52:02 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "比特币快速下跌，全网4小时爆仓近6亿美元",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，据 Coinglass 数据，比特币今日午后快速下跌，全网近 4 小时爆仓 5.85 亿美元。</p><p><br /></p><p>最近 24 小时，138,317 人被爆仓，爆仓总金额为 8.31 亿美元。最大单笔爆仓单发生在 Binance - ETHUSDT，价值 1388.13 万美元。</p>",
+      "link": "https://www.theblockbeats.info/flash/380729",
+      "published": "Thu, 03 Dec 2026 07:48:15 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Solana公布抗量子升级时间表，计划于2027年3月底实现主网资产抗量子保护",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，Solana 官方公布抗量子密码学升级路线图，核心开发者计划于 2027 年 3 月 31 日前在主网上实现链上资产的抗量子安全保护，并于 2027 年底实现抗量子共识机制。具体方案包括允许用户预先注册多种抗量子签名算法的恢复密钥，若某一签名算法被攻破，网络可切换至其他安全算法；同时，Anza 正在开发 Quantumglow，以基于哈希的签名方案取代共识机制中的 BLS12-381 椭圆曲线签名。</p><p><br /></p><p>Solana 此前已于今年 10 月在测试集群中成功运行抗量子签名，达到 18,500 TPS。官方强调，目前链上资产对已知攻击仍是安全的，用户暂无需采取任何操作。</p>",
+      "link": "https://www.theblockbeats.info/flash/380728",
+      "published": "Thu, 03 Dec 2026 07:44:33 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Dragonfly合伙人：国家安全局通告被过度解读，提前准备应对为正确做法",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，Dragonfly 管理合伙人 Haseeb Qureshi 在社交媒体上发文，呼吁加密社区冷静看待「NSA 敦促加速向后量子密码（PQC）迁移」一事。</p><p><br /></p><p>今日早些时候，美国国家安全局（NSA）发布公告，敦促国家安全系统（NSS）的所有者、运营商及供应商立即加速向后量子密码（PQC）迁移。NSA 警告称，延迟升级不仅会使敏感信息面临风险，还可能增加改造成本并干扰关键任务系统运行。</p><p><br /></p><p>Haseeb 表示，解读成「256 位 ECC 密钥已被攻破」纯属离谱的跳跃。256 位 ECC 从来就没被 NSA 批准过，这才是它不在列表里的原因。NSA 十多年前就一直推荐 384 位 ECC 密钥。从这份通告中根本读不出任何信号。</p><p><br /></p><p>如果真有针对 256 位密钥的攻击，那 384 位凭什么还安然无恙？尤其是面对「先收集、后解密」这种攻击。如果 256 位能被攻破，384 位可能下周就倒。</p><p><br /></p><p>NSA 实际在说",
+      "link": "https://www.theblockbeats.info/flash/380726",
+      "published": "Thu, 03 Dec 2026 07:34:17 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "比特币跌破56000美元，24小时跌幅5%",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，据 HTX 行情数据显示，比特币跌破 56000 美元，现报 55990.05 美元，24 小时跌幅为 5.00%。</p>",
+      "link": "https://www.theblockbeats.info/flash/380724",
+      "published": "Thu, 03 Dec 2026 07:33:12 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "慢雾余弦：针对比特币和以太坊的密码学威胁不会立即发生",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，慢雾创始人余弦发文表示，当前针对比特币和以太坊的密码学威胁不会立即发生，但未来量子计算机利用 Shor 算法破解椭圆曲线密码学的风险是确定性的，尤其是比特币上大量已暴露公钥的地址，包括中本聪持有的百万枚比特币。AI 正在加速相关技术的发展，但具体威胁何时到来仍无法确定。</p><p><br /></p><p>针对美国国家安全局（NSA）建议立即迁移至后量子密码学的安全公告，余弦认为，从国家安全和基础设施保护角度看，这一建议并无不妥。考虑到物联网及各类基础设施规模庞大，即使相关威胁多年后才会成为现实，也需要提前做好准备，避免未来仓促进行安全升级。</p><p><br /></p><p>余弦表示，AI 确实正在加速理论及实验室阶段威胁的演进，但相信人类仍有能力找到解决方案，比特币也不例外。他建议公众保持淡定，及时响应安全更新，并持续关注相关技术进展。</p><p><br /></p>",
+      "link": "https://www.theblockbeats.info/flash/380723",
+      "published": "Thu, 03 Dec 2026 07:32:31 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "BTC、ETH未平仓金额反增3.95亿美元，ETH百万美元级空头增幅显著",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，据 <a href=\"https://tradingbeats.xyz/\" rel=\"noopener\" target=\"_blank\">TradingBeats</a> 监测，北京时间 14:17，<a href=\"https://app.hyperliquid.xyz/join/NTOD\" rel=\"noopener\" target=\"_blank\">Hyperliquid</a> 上 BTC、ETH 分别跌至午后低点 56,038 美元和 1,567.80 美元。下跌期间，两份永续合约的名义未平仓金额（OI）合计由 32.12 亿美元增至 36.07 亿美元。按单一合约持仓至少 100 万美元的地址统计，ETH 的空头人数增幅最为明显。</p><p><br /></p><p><strong>ETH：空头人数激增，但多仓金额同步扩大</strong></p><p><br /></p><p>ETH 未平仓数量增长 26.6% 至 79.85 万枚，名义 OI 增加 2.32 亿美元。从地址数看，达标空头由 66 个增至 93 个（净",
+      "link": "https://www.theblockbeats.info/flash/380721",
+      "published": "Thu, 03 Dec 2026 07:27:28 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "谜语人式煽动恐慌惹众怒，马斯克支持Vitalik抨击「密码学进展公告缺乏透明度」言论",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，今日，Vitalik 抨击「密码学进展公告缺乏透明度」，其表示，「最近一周关于密码学的各种公告，一直在模糊暗示（vagueposting），而不是直接以正规开放科学的方式公布结果。」</p><p><br /></p><p>Vitalik 认为，「暗示+泄密」的方式放消息很糟糕，会把学术、技术社区变成攀关系、抢独家的内斗场。对此言论，马斯克以「满分」表情回复表示支持。</p><p><br /></p><p>最近一周，以 Anthropic 为首的 AI 、互联网公司有意无意采用「谜语人式」更新量子攻击 AI 研究成果。<strong>社区认为这种「犹抱琵琶半遮面」式的披露有刻意夸大威胁、制造恐慌的嫌疑，引发各界普遍不满。</strong></p><p><br /></p><p>今日 Cloudflare CEO Matthew Prince 的一连串推文进一步加剧了社区怒火，社区质疑：作为互联网上最关键的基础设施公司之一的 CEO，Matthew Prince 一味传播恐慌言论，却没有给工程师提供任何事实、任何数据，也没有任何可以用来验",
+      "link": "https://www.theblockbeats.info/flash/380720",
+      "published": "Thu, 03 Dec 2026 07:21:54 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "中本聪16年前评「量子威胁」：无论SHA-256被如何攻破都有对策",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，亚马逊、Anthropic、谷歌等 8 大 AI 巨头于今日中午联合发布声明，强烈支持美国政府关于加速迁移至后量子密码（PQC）标准的指导意见一事引发社区热烈关注，或受该消息影响，比特币下跌 5%，甚至出现了多个超长时间休眠地址异动的情况，更有包括上市公司 Next Technology、BIP-360 开发者 Hunter Beast 因担忧量子威胁而选择卖币。</p><p><br /></p><p>对于比特币算法可能被攻破的 FUD，比特币创始人中本聪早于 2010 年就在 bitcointalk 论坛上表达过看法：</p><p><br /></p><p>「SHA-256 非常强。它不是 MD5 到 SHA1 那种渐进式的一步。除非出现某种重大的突破性攻击，否则它还能撑几十年。如果 SHA-256 被完全攻破，我认为我们可以就『麻烦开始之前哪条区块链是诚实的』达成某种共识，把它锁定下来，然后用新的哈希函数从那里继续。</p><p><br /></p><p>如果哈希是被逐渐攻破的，我们可以有条不紊地过渡到新哈希。软件可以被编程为在某",
+      "link": "https://www.theblockbeats.info/flash/380719",
+      "published": "Thu, 03 Dec 2026 07:19:21 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Cloudflare CEO删除刻意夸大量子计算威胁推文，同时建议转向后量子加密算法",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，Cloudflare CEO Matthew Prince 此前发布关于量子计算威胁的推文现已删除。</p><p><br /></p><p>此外，Matthew Prince 最新推文建议「遵循美国国家安全局（NSA）的指南，转向后量子密码算法。我们并没有陷入绝境，研究人员一直负责任地开展工作，而且在任何潜在技术问世之前，我们还有时间，但这已不再是演习。」</p>",
+      "link": "https://www.theblockbeats.info/flash/380716",
+      "published": "Thu, 03 Dec 2026 07:09:18 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "因量子计算及CEX安全担忧，日本Next Technology八日内抛售1300枚比特币套现7600万美元，用于AI项目",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，据 CoinDesk 报道，纳斯达克上市的日本软件公司 Next Technology Holding 在 11 月的两笔交易中出售了约 1300 枚比特币，所得约 7600 万美元将用于资助其人工智能项目。</p><p><br /></p><p>具体来看，该公司于 11 月 29 日以均价 59,249 美元出售约 800 枚 BTC，套现约 4700 万美元；此前 11 月 21 日已出售 500 枚 BTC，获得约 2900 万美元。两笔交易均以 USDT 结算，且通过市场匿名订单执行，非大宗交易。公司表示「可能不时继续出售比特币」，目前仍持有 4,534 枚 BTC，价值约 2.66 亿美元。</p><p><br /></p><p>此次出售源于董事会 10 月 31 日批准的一项计划，授权公司出售比特币或将其作为贷款抵押品，理由包括 Binance 遭黑客攻击以及量子计算对比特币的潜在威胁。当时比特币价格约 77,000 美元，现已下跌约 23%。不过公司仍实现盈利：其年报显示 5,833 枚 BTC 的原购入成本约 1.83",
+      "link": "https://www.theblockbeats.info/flash/380710",
+      "published": "Thu, 03 Dec 2026 06:59:55 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "尽管比特币暂无风险，马斯克仍呼吁重要网络尽快升级加密系统",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，今日马斯克转发美国国家安全局的安全警报，并配文呼吁互联网重要节点不要依赖已不再安全的旧协议，尽快行动，特别是对长期需要保密的数据、关键系统和难以更新的硬件。</p><p><br /></p><p>美国国家安全局今日发布警报建议 NSS 所有者、运营者和供应商立即加速向后量子密码学（PQC）过渡。拖延会暴露敏感信息、增加成本并扰乱关键任务系统。报告称，除了量子计算威胁外，Frontier SI 公司披露的近期发现也冲击了部分现有加密系统。对手已在收集加密数据，等待未来解密能力。固件签名和硬件信任根更新困难，采购阶段就应做好抗量子保护。</p>",
+      "link": "https://www.theblockbeats.info/flash/380709",
+      "published": "Thu, 03 Dec 2026 06:58:38 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "黄仁勋计划在参议院听证会上否认知情协助芯片走私",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，据 The Information 报道，英伟达 CEO 黄仁勋计划在周四的参议院听证会上重申，他不认为自己或英伟达曾在知情情况下助长芯片走私，并承诺调查 Megaspeed。</p>",
+      "link": "https://www.theblockbeats.info/flash/380708",
+      "published": "Thu, 03 Dec 2026 06:54:28 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "AI、量子威胁「唤醒」休眠17年的300枚比特币，创最长休眠转账纪录",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，据 MLM 监测，300 枚于 2009 年 12 月 17 日至 2010 年 1 月 9 日期间挖出的 BTC 在休眠近 17 年后首次移动。</p><p><br /></p><p>MLM 援引 Kairos Research 数据表示，这批 BTC 创下从挖出到首次转移的最长时间纪录，疑似来自一个身份不明的早期私人挖矿实体，该实体曾使用多台 CPU 挖矿，占当时全网出块量的约 10% 至 15%，其挖矿特征并不指向中本聪。值得注意的是，这批 BTC 从早期直接暴露公钥的 P2PK 输出转移至使用公钥哈希的地址，降低了其面临潜在量子计算攻击的风险。</p>",
+      "link": "https://www.theblockbeats.info/flash/380706",
+      "published": "Thu, 03 Dec 2026 06:48:28 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "「Pro兑现」BTC如期击穿清算区，2550个地址连环强平后，多头风险释放了多少？",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，据 TradingBeats 监测，BTC 午后跌破 5.8 万美元，随后不到一小时内，Hyperliquid 永续合约最低下探至 56,288 美元。上午提示的多头清算墙已有巨鲸触发强平。这轮急跌究竟释放了多少风险，下一批重仓多单又离强平线有多近？</p><p><br /></p><p>跌破 5.8 万美元后，47 分钟内 2,550 个地址遭遇多头清算。据成交数据，北京时间 13:23，Hyperliquid 上 BTC 永续合约跌破 58,000 美元。</p><p><br /></p><p>破位前 15 分钟，多头强平成交约 918 万美元；自破位当分钟起的 15 分钟内，强平额骤升至 2,078 万美元，达到此前的 2.26 倍。13:23 至 14:10 期间，多头强平成交累计约 6,766 万美元，强制平多进一步放大了该段下跌中的盘面卖压。</p><p><br /></p><p>上</p>",
+      "link": "https://www.theblockbeats.info/flash/380705",
+      "published": "Thu, 03 Dec 2026 06:42:50 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "比特币BIP-360开发者Hunter Beast因担忧密码学漏洞卖出部分BTC",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，与 BIP-360 和 Surmount Systems 相关的比特币开发者 Hunter Beast 表示，由于对密码学漏洞的担忧加剧，他已卖出部分比特币。他写道：「我也刚卖了。我靠比特币生活，无法承受这种波动。」并称自己对围绕消息面交易仍感到担忧。</p><p><br /></p><p>同期，四笔大额交易共将约 7315 枚 BTC（约 4.279 亿美元）转入 Coinbase Institutional 和 Kraken，其中 4037 枚转至 Kraken、3278 枚转至 Coinbase Institutional。此外，多个持有约 17 年的比特币钱包突然活跃，每个转出 50 枚 BTC，另有一个沉睡 10.7 年的钱包激活 799 枚 BTC；这些沉睡钱包交易合计约 999 枚 BTC，价值约 5800 万美元。上述动向与市场对 AI 驱动密码分析进展及比特币密码学长期安全的担忧升温同步出现。</p><p><br /></p>",
+      "link": "https://www.theblockbeats.info/flash/380702",
+      "published": "Thu, 03 Dec 2026 06:39:01 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "马斯克喂加密社区「定心丸」，比特币应声反弹2.5%",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，今日，受 AI 威胁传言冲击，比特币急跌跌破 5.7 万美元，随后，马斯克在社交媒体上引用 AI 针对「比特币是否安全」的问题回复称：「比特币目前是安全的（暂时）」。</p><p><br /></p><p>受此影响，据 HYX 行情信息，马斯克发推后，比特币快速反弹 2.5%，现报 57487 美元，24 小时跌幅缩窄至 3.79%。</p>",
+      "link": "https://www.theblockbeats.info/flash/380701",
+      "published": "Thu, 03 Dec 2026 06:36:52 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "WWFC 2026主赛开战：双线冲榜瓜分500万USDT奖池，延迟组队同步开启",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，WEEX 唯客宣布，WWFC 2026 全球合约交易大赛正式开战，主赛期为 12 月 3 日 00:00 – 12 月 23 日 23:59 (UTC+8)。个人冲榜与团队竞技同步打响，共同角逐 5,000,000 USDT 总奖池。交易者可凭借有效合约交易量与 PnL 角逐个人赛分赛区排名（120 万 USDT 奖池）与团队榜单（180 万 USDT 奖池），还可通过完成任务开盲盒（100 万 USDT 奖池）及参与官方直播互动（20 万 USDT 奖池）解锁多重奖励。</p><p><br /></p><p>此外，12 月 3 日 00:00 – 12 月 9 日 23:59 为延迟组队窗口，未入队的用户仍可把握最后机会加入未满 10 人的现有战队，满 10 人成团后即可携手队友冲击团队大奖。此前已完成早鸟组队的用户，在主赛期间累计合约交易量满 20,000 USDT 还可额外参与瓜分 30 万 USDT 早鸟奖池。</p>",
+      "link": "https://www.theblockbeats.info/flash/380700",
+      "published": "Thu, 03 Dec 2026 06:29:08 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "马斯克：比特币目前是安全的，能产生威胁的量子计算机还不存在",
+      "summary": "<p>BlockBeats 消息，12 月 3 日，马斯克在社交媒体上引用 AI 针对「比特币是否安全」的问题回复称：「比特币目前是安全的（暂时）」。</p><p><br /></p><p>马斯克引用的 Gork 分析内容称，比特币目前还未受影响。其加密机制像一把非常坚固的锁，目前的计算机（甚至再厉害的 AI）都撬不开。唯一能破解它的，是未来超级强大的量子计算机——而这种东西目前还不存在。</p>",
+      "link": "https://www.theblockbeats.info/flash/380698",
+      "published": "Thu, 03 Dec 2026 06:26:14 GMT"
+    },
+    {
+      "source": "Bloomberg Crypto",
+      "title": "Bitcoin Falls Toward $56,000 as Crypto Remains Under Pressure - Bloomberg.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTNKZnNHcVlvSjRhQkNPSWpQSzRlQTlkNlQ2enpJRW5mcXNXRnNjdVBoaHA1ME9mMG8wcVVmd05abXlPeEoyRnFBN0VfNjNMZ3hVTzhabFAtdXF4T1Z4T2xUWXZsUnlScm5EXzVyRjZrSHpRWXljZGtHd2tDMTJFNXRNX0tkaTNubWppUGZjN3AzaENqLWtFakJfaXZ0ZmxidnlDZ1k5NGQwdUZtaFc2RA?oc=5\" target=\"_blank\">Bitcoin Falls Toward $56,000 as Crypto Remains Under Pressure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTNKZnNHcVlvSjRhQkNPSWpQSzRlQTlkNlQ2enpJRW5mcXNXRnNjdVBoaHA1ME9mMG8wcVVmd05abXlPeEoyRnFBN0VfNjNMZ3hVTzhabFAtdXF4T1Z4T2xUWXZsUnlScm5EXzVyRjZrSHpRWXljZGtHd2tDMTJFNXRNX0tkaTNubWppUGZjN3AzaENqLWtFakJfaXZ0ZmxidnlDZ1k5NGQwdUZtaFc2RA?oc=5",
+      "published": "Thu, 03 Dec 2026 06:45:00 GMT"
+    },
+    {
+      "source": "Reuters Crypto",
+      "title": "Crypto prices sink as US tech companies sound quantum-security alarm - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5\" target=\"_blank\">Crypto prices sink as US tech companies sound quantum-security alarm</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+      "published": "Thu, 03 Dec 2026 07:36:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin (BTC) under pressure as U.S. issues AI cryptography warning. A deep dive - CoinDesk",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcjFLYWVIWVQ0RkliMFdMaDhXcExWN0tjU3FvUV9UNWptMVRkQS0yRGlDRjNyQk10VUpXRUdwdThHSnpLdU1jdUY0TmdsNnZDTUVxa3p0dEJOR2I3ZDc0eDFXX29mck0xYnRBRDZLT25CLVJmMEd5NjcwV2w4UEgzWDVFYl9EYWZhazVqNW1ySEtXenJDampzWUdnUkFuOGNhRjRaU3FCRWxFMEt1S1pUMzhNcnFyTzhq?oc=5\" target=\"_blank\">Bitcoin (BTC) under pressure as U.S. issues AI cryptography warning. A deep dive</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font>",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcjFLYWVIWVQ0RkliMFdMaDhXcExWN0tjU3FvUV9UNWptMVRkQS0yRGlDRjNyQk10VUpXRUdwdThHSnpLdU1jdUY0TmdsNnZDTUVxa3p0dEJOR2I3ZDc0eDFXX29mck0xYnRBRDZLT25CLVJmMEd5NjcwV2w4UEgzWDVFYl9EYWZhazVqNW1ySEtXenJDampzWUdnUkFuOGNhRjRaU3FCRWxFMEt1S1pUMzhNcnFyTzhq?oc=5",
+      "published": "Thu, 03 Dec 2026 07:29:51 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin Falls Toward $56,000 as Crypto Remains Under Pressure - Bloomberg.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTNKZnNHcVlvSjRhQkNPSWpQSzRlQTlkNlQ2enpJRW5mcXNXRnNjdVBoaHA1ME9mMG8wcVVmd05abXlPeEoyRnFBN0VfNjNMZ3hVTzhabFAtdXF4T1Z4T2xUWXZsUnlScm5EXzVyRjZrSHpRWXljZGtHd2tDMTJFNXRNX0tkaTNubWppUGZjN3AzaENqLWtFakJfaXZ0ZmxidnlDZ1k5NGQwdUZtaFc2RA?oc=5\" target=\"_blank\">Bitcoin Falls Toward $56,000 as Crypto Remains Under Pressure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTNKZnNHcVlvSjRhQkNPSWpQSzRlQTlkNlQ2enpJRW5mcXNXRnNjdVBoaHA1ME9mMG8wcVVmd05abXlPeEoyRnFBN0VfNjNMZ3hVTzhabFAtdXF4T1Z4T2xUWXZsUnlScm5EXzVyRjZrSHpRWXljZGtHd2tDMTJFNXRNX0tkaTNubWppUGZjN3AzaENqLWtFakJfaXZ0ZmxidnlDZ1k5NGQwdUZtaFc2RA?oc=5",
+      "published": "Thu, 03 Dec 2026 06:45:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "‘Significant Threat’—Panic Suddenly Sweeps Bitcoin And Crypto As Elon Musk Issues ‘Very Important’ NSA Update Warning - Forbes",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxNN00zRW9ISW5iWDl2YWdGV1pzODNidVlyWEZzeC16cTNyalh3dG1lMkxENEFBRXl2cm5ra2sweldoeURjTGJXblQ0LU5UNW5XZF83dkNsaWNEeDRUU0RYNS04dFgyN0hseENoc3o1QjhFUllNMnd2UDRsZjYtX1lWajNSbDNpYW41S1hoR3VPbjVEcG42Q3JibkRJQ2I2UkNoM1B6cWNoTFllRUpPZVU1SlNTVXk4WDVJcVAxaEdYQXBoMnJmZHhkRU1LakY4OVJHcW5CQm9SQ2xqa1p0SGZaamZDT1JxNnkySnVUWFo4R1FMcXpUQjlEekJwdURpZw?oc=5\" target=\"_blank\">‘Significant Threat’—Panic Suddenly Sweeps Bitcoin And Crypto As Elon Musk Issues ‘Ve",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNN00zRW9ISW5iWDl2YWdGV1pzODNidVlyWEZzeC16cTNyalh3dG1lMkxENEFBRXl2cm5ra2sweldoeURjTGJXblQ0LU5UNW5XZF83dkNsaWNEeDRUU0RYNS04dFgyN0hseENoc3o1QjhFUllNMnd2UDRsZjYtX1lWajNSbDNpYW41S1hoR3VPbjVEcG42Q3JibkRJQ2I2UkNoM1B6cWNoTFllRUpPZVU1SlNTVXk4WDVJcVAxaEdYQXBoMnJmZHhkRU1LakY4OVJHcW5CQm9SQ2xqa1p0SGZaamZDT1JxNnkySnVUWFo4R1FMcXpUQjlEekJwdURpZw?oc=5",
+      "published": "Thu, 03 Dec 2026 07:52:33 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Top Six Reasons Why Bitcoin Price Is Crashing Today? - Coinpedia",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUJ3X3pBRzhubHZrS0dkQnAzamhKaTJQTDJxTlplRS10TTBKbHR4bWhqUVVreWF3QWRKelE5RFFXcEcxU2x5Zm5fYW1pZU1QbUs2ZXZnenZrb2dwVWhDcjlYSHprQWNOb2FFbnhXZFdrRnVWZFE0ejlGMWRFRFM3QdIBhgFBVV95cUxNNmo0RGE0MUNTNm40VFdhMVlqLWk1ZGVYb2RGQm40cjJSMkVjYXE3MHN6dnFPSTdJb0JwNDNSQXlEVEhFbWI2UTBEcmFmSGljbW5rX3JlSDA4N2tqLTR1dXlNaF9Ga3hfREk3b2RCQ3VTMF9YYm4zT2kxVzNHNFJMQ1o2WG5Ydw?oc=5\" target=\"_blank\">Top Six Reasons Why Bitcoin Price Is Crashing Today?</a>&nbsp;&nbsp;<",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUJ3X3pBRzhubHZrS0dkQnAzamhKaTJQTDJxTlplRS10TTBKbHR4bWhqUVVreWF3QWRKelE5RFFXcEcxU2x5Zm5fYW1pZU1QbUs2ZXZnenZrb2dwVWhDcjlYSHprQWNOb2FFbnhXZFdrRnVWZFE0ejlGMWRFRFM3QdIBhgFBVV95cUxNNmo0RGE0MUNTNm40VFdhMVlqLWk1ZGVYb2RGQm40cjJSMkVjYXE3MHN6dnFPSTdJb0JwNDNSQXlEVEhFbWI2UTBEcmFmSGljbW5rX3JlSDA4N2tqLTR1dXlNaF9Ga3hfREk3b2RCQ3VTMF9YYm4zT2kxVzNHNFJMQ1o2WG5Ydw?oc=5",
+      "published": "Thu, 03 Dec 2026 07:03:51 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Crypto prices sink as US tech companies sound quantum-security alarm - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5\" target=\"_blank\">Crypto prices sink as US tech companies sound quantum-security alarm</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+      "published": "Thu, 03 Dec 2026 07:36:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin Drops Below $57,000 as Leveraged Longs Unwind - The Defiant",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQdUw1VWYwMS1scGxVamVQX1FTR21EME1HbGcxbDJxazBYN2o0NlRMY2hITGIzTUMxZ1JTeHpIUEdrM09zbV9MZ2tkWXBMeEZzeHduT0diTGhVTmdxeFhPWFRFclFYWFBNdDY4NG1GVEdRZHdaTnJ5eEhaRUVfYlRPVTFscm5VLUlDZkh2ZUdYb0o?oc=5\" target=\"_blank\">Bitcoin Drops Below $57,000 as Leveraged Longs Unwind</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Defiant</font>",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdUw1VWYwMS1scGxVamVQX1FTR21EME1HbGcxbDJxazBYN2o0NlRMY2hITGIzTUMxZ1JTeHpIUEdrM09zbV9MZ2tkWXBMeEZzeHduT0diTGhVTmdxeFhPWFRFclFYWFBNdDY4NG1GVEdRZHdaTnJ5eEhaRUVfYlRPVTFscm5VLUlDZkh2ZUdYb0o?oc=5",
+      "published": "Thu, 03 Dec 2026 06:19:46 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work - CoinDesk",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX0xfaFMxaUtEeVJnMkVtRWdpZnplcFlFTkJHb2o0NVJQRWp2ZDhMWEw5UXQyODZLWlhLTHRhNGc1LVhGNnVCUDRLVDd0alJBRW90aXR2ZXM4dzF3bEd5QlpGTHRuUTVJa0llSEFRcEZtRjM5ZXl6SW1FSTlseVJZQ0RvRXM4TDNOd2Ztcy05bXIyVmlGeW55cXpxNF9ESzhVb25UYlNmaGItWU93QmZSbVkyVkpXR0ZwTmRlb0IwcEQ?oc=5\" target=\"_blank\">Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font>",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX0xfaFMxaUtEeVJnMkVtRWdpZnplcFlFTkJHb2o0NVJQRWp2ZDhMWEw5UXQyODZLWlhLTHRhNGc1LVhGNnVCUDRLVDd0alJBRW90aXR2ZXM4dzF3bEd5QlpGTHRuUTVJa0llSEFRcEZtRjM5ZXl6SW1FSTlseVJZQ0RvRXM4TDNOd2Ztcy05bXIyVmlGeW55cXpxNF9ESzhVb25UYlNmaGItWU93QmZSbVkyVkpXR0ZwTmRlb0IwcEQ?oc=5",
+      "published": "Thu, 03 Dec 2026 06:46:21 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin Slides Below $57,000 as Ether Breaks $1,600 - The Defiant",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNUi1xVEZuUmVIT29kUEJwT3hubDQwbjc2WjZwTGp5ODVSRW9RNTVWQWRkSEdKN2JpSGEzQU5Ob0lfTjlqZi10UjV6LUM4cHRIS2o2N3NyQ05qLWJyMWlkc21mMmJYQ2N4d2NhR3RsRDhSLVZlNXY5dG5SaDRPX2k3WmhGYUl0dktnbzVyQw?oc=5\" target=\"_blank\">Bitcoin Slides Below $57,000 as Ether Breaks $1,600</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Defiant</font>",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUi1xVEZuUmVIT29kUEJwT3hubDQwbjc2WjZwTGp5ODVSRW9RNTVWQWRkSEdKN2JpSGEzQU5Ob0lfTjlqZi10UjV6LUM4cHRIS2o2N3NyQ05qLWJyMWlkc21mMmJYQ2N4d2NhR3RsRDhSLVZlNXY5dG5SaDRPX2k3WmhGYUl0dktnbzVyQw?oc=5",
+      "published": "Thu, 03 Dec 2026 06:35:51 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin Crashes to $56K as US Agencies Warn of New Cryptography Threat: Is BTC Actually Safe? - CryptoPotato",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQSjdmdTI0UXRRUGxhbUwxMS1XX2lROUQ4RHpGS1JmNGlyYzlZYzlISk93QVVaX3JJLWZxZkJZd3RRb1NKVFM3MjAxa01QY1hWMDBZT29JQWlBTkU3ZTlrYTBISDVZRVhnendDdktkZDVPUU5mTm9Nd0hjakdZTUx2WHdFU2tXQm9kM1pQVnFwcTgyR1p4X1ZfcWljNHp2d1R2cEgwWjY4clFkZTdHZ3dpamREdWEtcEE?oc=5\" target=\"_blank\">Bitcoin Crashes to $56K as US Agencies Warn of New Cryptography Threat: Is BTC Actually Safe?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CryptoPotato</font>",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSjdmdTI0UXRRUGxhbUwxMS1XX2lROUQ4RHpGS1JmNGlyYzlZYzlISk93QVVaX3JJLWZxZkJZd3RRb1NKVFM3MjAxa01QY1hWMDBZT29JQWlBTkU3ZTlrYTBISDVZRVhnendDdktkZDVPUU5mTm9Nd0hjakdZTUx2WHdFU2tXQm9kM1pQVnFwcTgyR1p4X1ZfcWljNHp2d1R2cEgwWjY4clFkZTdHZ3dpamREdWEtcEE?oc=5",
+      "published": "Thu, 03 Dec 2026 06:44:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Reform UK: Nigel Farage’s £72 Million Boost From Crypto Backers Shatters Records - Bloomberg.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2ktRTgwQW5lbU9kdWJPOWFrbldBcVc0ZG90YkxQQ0VWZ1pKZl9pVjJUaXZ3bG82RXY2RlRSdDQyQmpLOUVXX1liTTVHQzB5S2I2RnY2VmFrZGNBSVlzQnMwa2ZEcG5LUXh0cEZwaURQY1YwMzRkb2gzdkgtT3c3U2pYbVo0T2g2SXlBX1EyZlVOSXBwaVNLX0NCZGlDelY3RW5fRmtvaE11bFc4bjltLWNEa0NqUkE?oc=5\" target=\"_blank\">Reform UK: Nigel Farage’s £72 Million Boost From Crypto Backers Shatters Records</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2ktRTgwQW5lbU9kdWJPOWFrbldBcVc0ZG90YkxQQ0VWZ1pKZl9pVjJUaXZ3bG82RXY2RlRSdDQyQmpLOUVXX1liTTVHQzB5S2I2RnY2VmFrZGNBSVlzQnMwa2ZEcG5LUXh0cEZwaURQY1YwMzRkb2gzdkgtT3c3U2pYbVo0T2g2SXlBX1EyZlVOSXBwaVNLX0NCZGlDelY3RW5fRmtvaE11bFc4bjltLWNEa0NqUkE?oc=5",
+      "published": "Thu, 03 Dec 2026 07:34:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Hyperliquid Tops Chain Revenue: $748M, 3.6x Ethereum - shattered.io",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNRVdrYmxONGo1Mi1vVHI0QXFLUXZPalo2Ui1iSnh4S0MteGdRT0N2MmpOSGVOMF9QazN3Nkxta1R5VWpjM3RaOW5qc1RCaENPRklGbXQwM3J4RFBDdGN5RVdHVk8xZHJjOWQ0bXU4WGdPTGpfRFloNmQycmxjb1M4cDF1WVA0YmQ2RnlnQW83X1pkbzE0NnBn?oc=5\" target=\"_blank\">Hyperliquid Tops Chain Revenue: $748M, 3.6x Ethereum</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRVdrYmxONGo1Mi1vVHI0QXFLUXZPalo2Ui1iSnh4S0MteGdRT0N2MmpOSGVOMF9QazN3Nkxta1R5VWpjM3RaOW5qc1RCaENPRklGbXQwM3J4RFBDdGN5RVdHVk8xZHJjOWQ0bXU4WGdPTGpfRFloNmQycmxjb1M4cDF1WVA0YmQ2RnlnQW83X1pkbzE0NnBn?oc=5",
+      "published": "Thu, 03 Dec 2026 06:43:16 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Crypto Gives Up Gains as Bears Regain Control -- Market Talk - Moomoo",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPeEZ6NzZHaWE2RVVnQk5oU2lzTDVNclFqNVRGZFV0Vl91OHlkQVJQNGtEWFhPMFBMcWV5LTg3MFNEaXpyNzNPZzM0dkVMUmJTdUZqWDQyWVBaelNTbHc1X3BDQ2lvMUJhX2ppclZNY29RbnV5RUJoa0szd3pCMUJZb3pBT2tsSXJoNUdXTVA3Zk03MHNWSzJkT0czNDI2S01sOUFB?oc=5\" target=\"_blank\">Crypto Gives Up Gains as Bears Regain Control -- Market Talk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Moomoo</font>",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeEZ6NzZHaWE2RVVnQk5oU2lzTDVNclFqNVRGZFV0Vl91OHlkQVJQNGtEWFhPMFBMcWV5LTg3MFNEaXpyNzNPZzM0dkVMUmJTdUZqWDQyWVBaelNTbHc1X3BDQ2lvMUJhX2ppclZNY29RbnV5RUJoa0szd3pCMUJZb3pBT2tsSXJoNUdXTVA3Zk03MHNWSzJkT0czNDI2S01sOUFB?oc=5",
+      "published": "Thu, 03 Dec 2026 06:06:45 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "‘Nobody Is Buying’: Bitcoin Crashes to $56,000 as Whales and Spot ETFs Pull Back - Benzinga",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZTNBdXowa3BfSjR3eUN1cG1xRlNTa3ZwdDVDNTFPUzBlQVh3akltWXRBTVdjbXdWZ0t5RDh1R2Y3WWkzanhTVjhpM3FJNUNoMmxJUDdGbW50eWVfOUo5WEZMN3U3azk3QkVSREZXbGtzajFWVHlibUQ4WXliTF9faWFJQ3dMNXBPMkNJYkRvTzJqaHF5MnJBLU00U284cjJxN2dfbWVvMk5QRGRXSHZSSnlJWHlPMl9iUUZVSDNxaE1wakRtR2U5OFp2RUc1QlZobjZF?oc=5\" target=\"_blank\">‘Nobody Is Buying’: Bitcoin Crashes to $56,000 as Whales and Spot ETFs Pull Back</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Benzinga</font>",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZTNBdXowa3BfSjR3eUN1cG1xRlNTa3ZwdDVDNTFPUzBlQVh3akltWXRBTVdjbXdWZ0t5RDh1R2Y3WWkzanhTVjhpM3FJNUNoMmxJUDdGbW50eWVfOUo5WEZMN3U3azk3QkVSREZXbGtzajFWVHlibUQ4WXliTF9faWFJQ3dMNXBPMkNJYkRvTzJqaHF5MnJBLU00U284cjJxN2dfbWVvMk5QRGRXSHZSSnlJWHlPMl9iUUZVSDNxaE1wakRtR2U5OFp2RUc1QlZobjZF?oc=5",
+      "published": "Thu, 03 Dec 2026 07:26:50 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears - Crypto News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1lNElKbkk0bi14dC1kNjdnU3QzbEZvWUM3d09UOHd6b3B5V1hxT3ljbjhzbHJJUkd2aFd6MTZoV0NUVEFvZlVuQnZSOTRyYm8zT2l4NG1MV2xlekh1WFNXUGdpQlV3OUlsTFhzME9rVHhseUV6cGlqMW9EN0oxamc?oc=5\" target=\"_blank\">Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto News</font>",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lNElKbkk0bi14dC1kNjdnU3QzbEZvWUM3d09UOHd6b3B5V1hxT3ljbjhzbHJJUkd2aFd6MTZoV0NUVEFvZlVuQnZSOTRyYm8zT2l4NG1MV2xlekh1WFNXUGdpQlV3OUlsTFhzME9rVHhseUV6cGlqMW9EN0oxamc?oc=5",
+      "published": "Thu, 03 Dec 2026 07:37:00 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Bitcoin slides to 56k as rate hike fears quash crypto appetite - Investing.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0ZkU1J1U0tQd2p0aEpKaGxwXzhDZzJUZmFxR0lMV0hSbVNxbWp3NEY1enhVWUNuOFZEVC1xeHJFdi1XcjktR2tZY0VDZ1M2MlZmdm94WVlMUGhHM1lENjUxNjM0XzMyYVVVOFVVNTZ6eU5OVmpLdDNxamNEcXFnMnZPTGpWTjdRbGg2RjhYZXp3RS1SZXZmTGFTQTNQdzJHVDFBb2llaFBSVUpEX0lILU1BTE1QUENrenNCN3h3?oc=5\" target=\"_blank\">Bitcoin slides to 56k as rate hike fears quash crypto appetite</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0ZkU1J1U0tQd2p0aEpKaGxwXzhDZzJUZmFxR0lMV0hSbVNxbWp3NEY1enhVWUNuOFZEVC1xeHJFdi1XcjktR2tZY0VDZ1M2MlZmdm94WVlMUGhHM1lENjUxNjM0XzMyYVVVOFVVNTZ6eU5OVmpLdDNxamNEcXFnMnZPTGpWTjdRbGg2RjhYZXp3RS1SZXZmTGFTQTNQdzJHVDFBb2llaFBSVUpEX0lILU1BTE1QUENrenNCN3h3?oc=5",
+      "published": "Thu, 03 Dec 2026 06:28:55 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Bitcoin Falls to $56K as Fed Rate-Hike Bets Return and Trump Media Pledges Coins to Offshore Lender - BigGo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1pUXJ0bE1WRHFlamdRRFpCRG5wdW02ZUQtRDlsRW52YUtGT0FvdGZOZW0tNkNBRC02QUNqZ09YR0diZnI0d1BaUzBiRnpXczJXYk5SNkVaRVBSbmk5RndMTmtjRTZ1UklGRDBoXzJJdjB5Y0ZuV2c?oc=5\" target=\"_blank\">Bitcoin Falls to $56K as Fed Rate-Hike Bets Return and Trump Media Pledges Coins to Offshore Lender</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pUXJ0bE1WRHFlamdRRFpCRG5wdW02ZUQtRDlsRW52YUtGT0FvdGZOZW0tNkNBRC02QUNqZ09YR0diZnI0d1BaUzBiRnpXczJXYk5SNkVaRVBSbmk5RndMTmtjRTZ1UklGRDBoXzJJdjB5Y0ZuV2c?oc=5",
+      "published": "Thu, 03 Dec 2026 07:06:00 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears - Crypto News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1lNElKbkk0bi14dC1kNjdnU3QzbEZvWUM3d09UOHd6b3B5V1hxT3ljbjhzbHJJUkd2aFd6MTZoV0NUVEFvZlVuQnZSOTRyYm8zT2l4NG1MV2xlekh1WFNXUGdpQlV3OUlsTFhzME9rVHhseUV6cGlqMW9EN0oxamc?oc=5\" target=\"_blank\">Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto News</font>",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lNElKbkk0bi14dC1kNjdnU3QzbEZvWUM3d09UOHd6b3B5V1hxT3ljbjhzbHJJUkd2aFd6MTZoV0NUVEFvZlVuQnZSOTRyYm8zT2l4NG1MV2xlekh1WFNXUGdpQlV3OUlsTFhzME9rVHhseUV6cGlqMW9EN0oxamc?oc=5",
+      "published": "Thu, 03 Dec 2026 07:37:00 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "#btcfallsbelow57kamidcryptoselloff Community Insights & Market Sentiment | Binance Square - Binance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWVJdnhCUTk4eG9abGJlQjVxVjNKSlNSVlFUZTBBOXE5T1dtV0JvOVMtWFlGVDJrOGU1YVNfWW5tb0w3Y0lEODJvczBGdzZqYk1MeEZwTmdyak5Lcmd0SF9FeF81a2lRWEZ3RDZ5VGxHTUxNRHJhRm83ZC1sX182Ug?oc=5\" target=\"_blank\">#btcfallsbelow57kamidcryptoselloff Community Insights & Market Sentiment | Binance Square</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Binance</font>",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWVJdnhCUTk4eG9abGJlQjVxVjNKSlNSVlFUZTBBOXE5T1dtV0JvOVMtWFlGVDJrOGU1YVNfWW5tb0w3Y0lEODJvczBGdzZqYk1MeEZwTmdyak5Lcmd0SF9FeF81a2lRWEZ3RDZ5VGxHTUxNRHJhRm83ZC1sX182Ug?oc=5",
+      "published": "Thu, 03 Dec 2026 07:09:00 GMT"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "summary": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "link": "https://www.binance.com/zh-CN/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
+      "published": "2026-12-03T14:00:04.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "summary": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2751a27fb79f41968a3273d535b6158c",
+      "published": "2026-12-02T17:51:19.981000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3a0a137ca77d4871a5be98734ae76653",
+      "published": "2026-12-02T17:30:15.455000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "summary": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "link": "https://www.binance.com/zh-CN/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
+      "published": "2026-12-02T14:52:55.665000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6656520f1f3444b1a29716254ea2c41d",
+      "published": "2026-12-01T10:30:09.007000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "summary": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
+      "published": "2026-11-30T21:30:04.265000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "summary": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/af27d587264a480d85166b57f3460868",
+      "published": "2026-11-30T11:30:18.860000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "summary": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/515fd08935bd4b9c92096f0e1a18dc8c",
+      "published": "2026-11-30T10:30:18.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/81280e617df24bf7a35ac5f109b1065a",
+      "published": "2026-11-26T14:15:09.831000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "summary": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/bbad3eb0d13f4a90954a38797b9077de",
+      "published": "2026-11-25T11:30:04.814000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/94eb40096c2d44179a3e48fd4e5bf3d4",
+      "published": "2026-11-25T11:00:08.231000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "summary": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b3eb06ad744b4398911a103d94d288c6",
+      "published": "2026-11-23T22:17:00.744000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/5947f1c3a2904daab60fa896fe0fafea",
+      "published": "2026-11-20T14:15:30.908000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "summary": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/c4a6afb79b32434a88e826b9632242c0",
+      "published": "2026-11-20T01:10:04.122000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
+      "summary": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/830c320848af4257812d5b6e99e031f9",
+      "published": "2026-11-20T00:52:15.297000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e881bca4de484755b172ec53141bd422",
+      "published": "2026-11-18T14:15:24.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+      "summary": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e559d54271c748e080ba4180d453ea1b",
+      "published": "2026-11-18T11:45:27.288000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert - 2026-11-18",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert - 2026-11-18",
+      "link": "https://www.binance.com/zh-CN/support/announcement/a3ffb6df9de942a9bb40e19f904041e6",
+      "published": "2026-11-18T11:30:27.391000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-12)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-12)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e7a88ff576b541608d0845f3b666ec66",
+      "published": "2026-11-11T17:45:18.328000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch USDⓈ-Margined HYPEUSDC and TRXUSDC Perpetual Contracts (2026-11-16)",
+      "summary": "Binance Futures Will Launch USDⓈ-Margined HYPEUSDC and TRXUSDC Perpetual Contracts (2026-11-16)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2d89a5966b174a2689ab2c2a15db1757",
+      "published": "2026-11-11T13:00:31.295000+08:00"
+    },
+    {
+      "source": "Fear & Greed Index",
+      "title": "恐惧贪婪指数: 13 (Extreme Fear)",
+      "summary": "当前加密市场恐惧贪婪指数为 13，分类为「Extreme Fear」。 市场处于极度恐惧状态，历史上往往是抄底机会。",
+      "link": "https://alternative.me/crypto/fear-and-greed-index/",
+      "published": "2026-12-03T08:00:00+08:00"
+    },
+    {
+      "source": "雪球加密",
+      "title": "美国就AI相关密码学风险发出警告，比特币（BTC）承压：深度解析 - CoinDesk",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlZoY2tCVFo2OGFxYmZ0eTRrWU1UY3hVSVNwOGpwMFQtdmRzZ1BMSVAxZTIzYlhIOU15SGtaNU1FVV9QOV90bm1aRF9vRms1OElnQU9POHd5NFNzY01VS19haW93R0dvbi1QbVJPaFZyRkJNcVAzVWwyRDZWclprZE5jVTc1QW5fQjQ4eUZyUEdVVjlJRmRiOHVSdTU4Sk9JS2pidS0xUTFFeU1VUFBlYlpRMlUtczFOcExsaw?oc=5\" target=\"_blank\">美国就AI相关密码学风险发出警告，比特币（BTC）承压：深度解析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font>",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlZoY2tCVFo2OGFxYmZ0eTRrWU1UY3hVSVNwOGpwMFQtdmRzZ1BMSVAxZTIzYlhIOU15SGtaNU1FVV9QOV90bm1aRF9vRms1OElnQU9POHd5NFNzY01VS19haW93R0dvbi1QbVJPaFZyRkJNcVAzVWwyRDZWclprZE5jVTc1QW5fQjQ4eUZyUEdVVjlJRmRiOHVSdTU4Sk9JS2pidS0xUTFFeU1VUFBlYlpRMlUtczFOcExsaw?oc=5",
+      "published": "Thu, 03 Dec 2026 07:28:07 GMT"
+    },
+    {
+      "source": "雪球加密",
+      "title": "刚刚，全线跳水，超11万人爆仓！比特币再度跌破57000美元 - 每日经济新闻",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDcEM4NDZyQUhTYlNTY2JhN18wXzNpSUpweWh1UFJUTmQycnhxcVJId1N2YmUyYWFjeWZaelZUR0hnWTV4eEFrZGNOa0hhTDZwLWdmTThWU1ZMellZeEM3V2FvQUs4Zjli?oc=5\" target=\"_blank\">刚刚，全线跳水，超11万人爆仓！比特币再度跌破57000美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">每日经济新闻</font>",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDcEM4NDZyQUhTYlNTY2JhN18wXzNpSUpweWh1UFJUTmQycnhxcVJId1N2YmUyYWFjeWZaelZUR0hnWTV4eEFrZGNOa0hhTDZwLWdmTThWU1ZMellZeEM3V2FvQUs4Zjli?oc=5",
+      "published": "Thu, 03 Dec 2026 06:42:00 GMT"
+    },
+    {
+      "source": "雪球加密",
+      "title": "全线跳水，超11万人爆仓，比特币再度跌破57000美元 - 凤凰网财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNWFpjSFlIZHRSNjVtTjFLMTFwQVl3bTc5a0g4UUdzVmlxRWJBQ2pzMWdvRUo1X09mQzVLZW9tOGYtV2FQaW5OSkRyZHltTEd0?oc=5\" target=\"_blank\">全线跳水，超11万人爆仓，比特币再度跌破57000美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">凤凰网财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNWFpjSFlIZHRSNjVtTjFLMTFwQVl3bTc5a0g4UUdzVmlxRWJBQ2pzMWdvRUo1X09mQzVLZW9tOGYtV2FQaW5OSkRyZHltTEd0?oc=5",
+      "published": "Thu, 03 Dec 2026 06:42:39 GMT"
+    },
+    {
+      "source": "雪球加密",
+      "title": "集体跳水，超10万人爆仓，加密货币市场发生了什么？ - 凤凰网财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EbGNWbnNSSEdRNjNVS0gzaGxtMENuaENnd1UyNTBscVp1VW4zWmZBaWNmT1A2QV9EdFJHYXAwMENvUWZ2X0R4eVpsSnBOWU9w?oc=5\" target=\"_blank\">集体跳水，超10万人爆仓，加密货币市场发生了什么？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">凤凰网财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EbGNWbnNSSEdRNjNVS0gzaGxtMENuaENnd1UyNTBscVp1VW4zWmZBaWNmT1A2QV9EdFJHYXAwMENvUWZ2X0R4eVpsSnBOWU9w?oc=5",
+      "published": "Thu, 03 Dec 2026 06:44:43 GMT"
+    }
+  ]
+}
