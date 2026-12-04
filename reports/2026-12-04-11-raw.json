@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-04",
+  "hour": "11",
+  "total": 44,
+  "fetched_at": "2026-12-04T11:01:07.789130+08:00",
+  "news": [
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/11/Wells-Fargo-More-Than-Doubles-Its-Bitcoin-ETF-Stake-to-2.35-Billion.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures\" rel=\"nofollow\">Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals</a></p>\n<p>Nine Bitcoin developers, incl",
+      "link": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
+      "published": "Fri, 04 Dec 2026 02:39:51 +0000"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "比特币安全联盟：尚无公开成果证明可实际攻击secp256k1，后量子签名研发正加速",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，比特币安全联盟（Bitcoin Security Consortium）发文表示，NSA 援引的密码学发现尚未公开，也未披露受影响的算法、椭圆曲线或密钥长度。理论上削弱某种密码方案，与在实践中成功实施攻击，是两回事。</p><p><br /></p><p>联盟指出，比特币使用基于 secp256k1 的 ECDSA 和 Schnorr 签名，以及 SHA-256。目前尚无公开成果证明能够对 secp256k1 实施实用攻击，公开声明也没有指向 SHA-256 存在问题。</p><p><br /></p><p>NSA 于 12 月 2 日建议国家安全系统运营方加快后量子迁移。同日，ONCD、NSA 与 CISA 联合声明表示，近期进展尚不构成对相关密码技术的「即时且广泛的威胁」。联盟认为，两者并不矛盾：防护需要在攻击变得可行之前部署，尤其是攻击者可以现在收集密文、未来再解密的数据。相比之下，比特币使用公钥密码学授权资金支出，并不持有可供此类收集和解密的加密数据。</p><p><br /></p><p>联盟表示，其成员认真对待相关进展，为",
+      "link": "https://www.theblockbeats.info/flash/380956",
+      "published": "Fri, 04 Dec 2026 02:53:19 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Gate创始人Dr.Han：比特币目前仍然安全，但需加快抗量子升级",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，Gate 创始人及 CEO Dr. Han 发文表示，近期事件改变了市场对量子威胁时间线的预期，但并未改变比特币现有算法的安全性。他建议比特币社区于 2027 年左右确定抗量子签名方案，并于 2028 至 2029 年激活软分叉，为后续资产迁移预留时间。</p><p><br /></p><p>Dr. Han 指出，Anthropic 近日发布的密码学研究论文及美国国家安全局（NSA）的后量子密码学安全指引，均未增加对比特币现有数字签名算法的直接威胁。但随着 AI 加速密码分析，未来密码学安全的不确定性进一步增加。出于长期安全性考虑，基于哈希的签名算法或是比特币抗量子升级更为稳妥的技术选择。</p><p><br /></p><p>目前，约有 670 万枚 BTC 对应的公钥已在链上暴露，占流通供应量的约 34%。Dr. Han 认为，比特币已有可行的抗量子升级路径，真正的瓶颈并非技术，而是社区治理与共识，尤其是如何处理无法完成迁移的存量资产。当前升级窗口仍然存在，但时间已十分紧迫。</p>",
+      "link": "https://www.theblockbeats.info/flash/380954",
+      "published": "Fri, 04 Dec 2026 02:50:13 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "火币HTX首席分析师Cloud：市场抛压有所减轻，但增量资金不足制约行情反转",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，火币 HTX 首席分析师 Cloud 表示，从历史周期来看，2018 年和 2022 年比特币熊市最大回撤幅度分别约为 85% 和 78%，而本轮比特币自 126,000 美元高点回落至 50,855 美元，累计跌幅约 60%，尚未触及历史熊市回撤极值，仍存在进一步下探的可能。但 78% 至 85% 的回撤属于极端情形，不宜简单线性外推，作为本轮熊市的底部判断依据。</p><p><br /></p><p>Cloud 指出，当前链上长期持有者惜售，浮动筹码已得到较为充分的换手，市场抛压有所减轻，但上方套牢盘仍构成反弹阻力。现阶段市场的核心短板在于增量资金不足，机构及 ETF 资金流入趋缓，场外资金观望情绪浓厚，市场承接能力依然有限。</p><p><br /></p><p>Cloud 认为，市场真正企稳需要三大条件共振：一是增量资金恢复净流入并形成正向反馈；二是链上筹码进一步完成出清；三是宏观流动性预期出现实质性转向。在上述条件尚未兑现之前，市场仍将以结构性反弹为主，趋势性反转尚需时日。</p>",
+      "link": "https://www.theblockbeats.info/flash/380952",
+      "published": "Fri, 04 Dec 2026 02:49:16 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "某巨鲸5834万美元BTC多单被清算后再开多2945万美元，此前两次做多亏损1026万美元",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，据链上分析师余烬监测，某巨鲸昨日下午价值 5834 万美元的 BTC 多单被清算后，今晨又充值 459 万枚 USDC，以 54,228 美元的价格再度开出价值 2945 万美元的 BTC 多单，目前浮亏约 130 万美元。</p><p><br /></p><p>此前，该巨鲸连续两次做多后遭遇暴跌，合计亏损 1026 万美元。</p>",
+      "link": "https://www.theblockbeats.info/flash/380951",
+      "published": "Fri, 04 Dec 2026 02:48:19 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "美股三大期指快速下行，纳指期货跌近1%",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，据 BIT 股票平台数据显示，美股三大期指快速下行，纳指期货跌近 1%，标普 500 指数期货跌 0.5%。英伟达、AMD、英特尔美股夜盘均跌约 2%。</p><p><br /></p><p>消息面上，OpenAI 第四季度营收未能达到公司设定的内部目标，这进一步加大了其改善财务状况的压力。该公司正为可能于明年进行的公开上市做准备。知情人士表示，自第三季度末以来，ChatGPT 开发商 OpenAI 的销售增长一直较为乏力，主要原因是最新模型 GPT-6.2 发布后的市场反响平平。截至 11 月底，OpenAI 按年化营收计算的指标为 500 亿美元左右，与两个月前基本持平。其中一名知情人士称，11 月的这一数字较公司对第四季度的内部预期低近 20%。</p>",
+      "link": "https://www.theblockbeats.info/flash/380948",
+      "published": "Fri, 04 Dec 2026 02:39:55 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "比特币再次跌破52,000美元，24小时跌超12%",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，据 HTX 行情数据，比特币再次跌破 52,000 美元，24 小时跌幅 12.36%。</p>",
+      "link": "https://www.theblockbeats.info/flash/380947",
+      "published": "Fri, 04 Dec 2026 02:38:23 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Ansem：若BTC周线收于5.6万美元下方，底部或在4万至4.5万美元附近",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，交易员 Ansem 发文表示，他认为 NSA 及密码学专家的量子风险警告加速了本轮下跌。若比特币周线收盘低于 56,000 美元，底部可能位于 4 万美元出头至 4.5 万美元附近。</p><p><br /></p><p>他指出，ZEC 上涨 20%、BTC 下跌 10% 的对比，是他近期看到最清晰的跨资产信号之一。他预计，未来约 12 个月，ZEC/BTC 汇率将升至 0.1。</p>",
+      "link": "https://www.theblockbeats.info/flash/380946",
+      "published": "Fri, 04 Dec 2026 02:34:02 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "出席黄仁勋听证会的23名议员中，19人曾收受Anthropic相关资金",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，据美国调查博主 Kevin Bass 发文，在今日黄仁勋出席的听证会上发言的 23 名参议院银行委员会成员中，有 19 人曾收到来自 Anthropic 的资金。</p><p><br /></p><p>具体包括：来自 Anthropic 员工的 110.094 万美元、来自 Anthropic 政治行动委员会（PAC）的 3 万美元，以及来自 Anthropic 游说者的 7.48 万美元，这些资金几乎全部在过去一年内流入。</p>",
+      "link": "https://www.theblockbeats.info/flash/380942",
+      "published": "Fri, 04 Dec 2026 02:24:01 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Lido联创关联钱包4小时内抛售36,274枚stETH",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，据 Lookonchain 监测，Lido 联合创始人、以太坊早期投资者 Lomashuk 相关联的钱包，在过去 4 小时内抛售了 36,274 枚 stETH，价值约 5,888 万美元。其中，该钱包通过 Wintermute 出售 20,000 枚 stETH（约 3,246 万美元），另在链上以 26,180 枚 USDC 出售 16,274 枚 stETH。</p>",
+      "link": "https://www.theblockbeats.info/flash/380941",
+      "published": "Fri, 04 Dec 2026 02:17:12 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Vitalik：以太坊执行层向后量子账户过渡相当简单，主要工作集中在钱包端",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，以太坊联合创始人 Vitalik Buterin 发文表示，在执行层（直接面向用户的部分），向后量子账户（PQAI）的过渡相当简单且现已充分理解。在协议层面，仅需 EIP-8141（Frames）及少量配套 EIP 即可，核心包括永久设置现有账户代码的方法（如 SETCODEFROM），以及允许账户指定 leanSPHINCS 签名的 leanSPHINCS frame。Vitalik 指出，后者技术上并非严格必需，因为可在 EVM 中实现 SPHINCS-，但其有利于与 EIP-8288 的前向兼容，使今天创建的账户在 EIP-8288 上线后自动变得更高效。</p><p><br /></p><p>Vitalik 强调，大部分工作在于钱包侧。目前正努力创建一个标准化且经过全面形式化验证的 leanSPHINCS 智能合约账户，理想情况下应具备以下特性：在 H*推出前即可通过 EVM 实现具备功能性；为内存池和 FOCIL 良好设计；内置对用户期望的标准账户抽象功能支持。相关工作已在进行中。对大多数用户而言，基本只需等待 leanSP",
+      "link": "https://www.theblockbeats.info/flash/380939",
+      "published": "Fri, 04 Dec 2026 02:10:19 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "港股Minimax盘中涨超45%，智谱涨超20%",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，据 Bitget 行情数据显示，港股 AI 次新股持续强势拉升，MINIMAX-W(00100.HK) 涨超 45%，智谱 (02513.HK) 涨超 20%，迅策 (03317.HK) 涨超 15%，兆易创新 (03986.HK) 涨超 13.5%。</p>",
+      "link": "https://www.theblockbeats.info/flash/380936",
+      "published": "Fri, 04 Dec 2026 02:02:27 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "NSA要求OpenAI与Anthropic暂停密码学研究，并将后续工作严格限制在协调团队内",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，据《纽约时报》报道，知情人士透露，美国国家安全局（NSA）近几周已要求 OpenAI 和 Anthropic 暂停密码学研究，并将后续相关研究严格限制在与 NSA 密切协调的小型专门团队内。</p><p><br /></p><p>此外，据美国现任及前任官员透露，NSA 过去数月也一直利用 AI 对密码学标准进行压力测试，但相关测试结果仍处于高度保密状态。</p>",
+      "link": "https://www.theblockbeats.info/flash/380935",
+      "published": "Fri, 04 Dec 2026 02:00:47 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "灰度：AI密码分析进展或加速后量子转型，比特币约35%供应面临潜在风险",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，灰度研究主管 Zach Pandl 发布报告指出，近期 AI 驱动的密码分析进展可能使「Q-Day」（量子计算机破解椭圆曲线密码学之日）时间提前，并收窄了后量子密码学的可选方案，但当前对公共区块链并无直接威胁。报告认为，这些消息将加速所有网络向后量子密码学的过渡。</p><p><br /></p><p>报告分析，上周有两项变化：其一，NSA 及美国主要科技公司敦促各组织加速向后量子密码学迁移，灰度假设是研究人员利用先进 AI 工具发现了更高效运行 Shor 算法的方法，从而提前了 Q-Day 的时间；其二，Anthropic 发布研究，展示了正在考虑的后量子密码标准之一可能存在弱点，实际上收窄了区块链的后量子选项。</p><p><br /></p><p>灰度指出，各区块链核心开发者预计将更快推进后量子密码学实施，尽管技术上可行，但这是工程与社会层面的挑战。比特币可能面临最艰难的道路，因其约 35% 的供应在概念上处于风险之中，预计将有更多代币在链上移动以作准备。比特币开发者已提出后量子数字签名方案，以太坊社区也在积极研究后量子解决方案",
+      "link": "https://www.theblockbeats.info/flash/380934",
+      "published": "Fri, 04 Dec 2026 01:50:58 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "早期矿工再激活16笔区块奖励，累计转移2,150枚BTC价值1.14亿美元",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，据链上分析师余烬监测，10 分钟前，该 2009 年早期矿工再次激活了 16 笔早期区块奖励。截至目前，其已累计转移 2009 年底至 2010 年初挖出的 2,150 枚 BTC，价值约 1.14 亿美元。自量子安全事件发酵以来，该早期矿工已多次激活休眠超 17 年的早期区块奖励。</p><p><br /></p><p>BlockBeats 注：远古巨鲸转移比特币并非代表即将抛售，由于早期 P2PK 地址的公钥长期直接暴露于链上，更易成为未来量子计算攻击的目标，部分远古巨鲸正将资产从 P2PK 输出转入哈希地址，以降低量子攻击风险。</p>",
+      "link": "https://www.theblockbeats.info/flash/380931",
+      "published": "Fri, 04 Dec 2026 01:36:16 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "港股Minimax开盘一度涨超40%，智谱涨10%",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，据 Bitget 行情数据显示，港股 AI 次新股盘初直线拉升，MINIMAX-W(00100.HK) 一度涨超 40%，现涨超 32%，智谱 (02513.HK) 涨超 10%，明略科技 (02718.HK)、兆易创新 (03986.HK) 等涨超 7%。</p>",
+      "link": "https://www.theblockbeats.info/flash/380930",
+      "published": "Fri, 04 Dec 2026 01:35:26 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Lighter发布后量子路线图：核心证明已基于哈希，计划将治理多签迁移至后量子方案",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，Lighter 官方发文表示，Lighter 为每批次生成基于哈希的证明，采用 FRI 与 Merkle 承诺，这些承诺不依赖椭圆曲线，因此针对椭圆曲线离散对数的经典或量子攻击均无法危及该证明。基于哈希的密码学亦是以太坊及行业后量子转型的方向。</p><p><br /></p><p>目前以太坊验证的是围绕每个证明的紧凑配对包装器，Lighter 正致力于直接在以太坊上验证基于哈希的证明，以弃用该包装器。其压缩批次数据目前发布在以太坊 blob（使用椭圆曲线承诺）中，但已支持直接发布至以太坊交易 calldata，从而避开这些承诺，且压缩批次足够小，使该方案具备可行性。Lighter 可在当前继续使用 blob，并在需要时完全切换至 calldata。</p><p><br /></p><p>在主网方面，Lighter 已支持多种签名方案并行，利用该基础设施在现有 Schnorr 密钥之外添加了 secp256k1 ECDSA API 密钥，以便在交易者迁移后弃用 ECgFp5 依赖，两者均为椭圆曲线方案，属于过渡步骤。Lighter 正",
+      "link": "https://www.theblockbeats.info/flash/380929",
+      "published": "Fri, 04 Dec 2026 01:32:49 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "疑似黑客地址过去8小时以均价1,615美元买入7,137.4枚ETH",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，据链上分析师 Ai 姨（@ai_9684xtpa）监测，地址 0x8B3...4D17F 过去 8 小时以均价 1,615 美元买入 7,137.4 枚 ETH，价值约 1,152 万美元。该地址资金最早来源于 Tornado，其曾在 2025 年 9 月 10 日高点将 ETH 卖为稳定币，此次为时隔一年后再次买入。</p>",
+      "link": "https://www.theblockbeats.info/flash/380927",
+      "published": "Fri, 04 Dec 2026 01:27:28 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "马斯克：比特币长期前景良好，具备极好的工程化稀缺性",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，特斯拉 2026 年度股东大会于于昨日在得州超级工厂举行。马斯克在股东大会的问答环节中，回应股东关于是否会在比特币下跌时买入的问题时回应称，他猜测比特币长期前景良好，称其为出色的设计，具备极好的工程化稀缺性。</p>",
+      "link": "https://www.theblockbeats.info/flash/380926",
+      "published": "Fri, 04 Dec 2026 01:22:06 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Anthropic将纳入纳斯达克100指数",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，据市场消息，Anthropic 将于 12 月 21 日被纳入纳斯达克 100 指数，摩根大通估计被动买入需求超过 120 亿美元。</p>",
+      "link": "https://www.theblockbeats.info/flash/380925",
+      "published": "Fri, 04 Dec 2026 01:20:22 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Tom Lee：比特币布局抗量子BIP提案或成为基本面拐点",
+      "summary": "<p>BlockBeats 消息，12 月 4 日，Tom Lee 在社交媒体上针对「比特币核心开发者将于 2027 年 1 月底前提交一系列抗量子 BIP 提案」一事发布评论称：</p><p><br /></p><p>「这可能是比特币一次积极的基本面拐点。此前的逆风是僵化，以及在抗量子和抗 AI 方面缺乏路线图进展。看起来今天（的暴跌）促成了一次行动号召。」</p>",
+      "link": "https://www.theblockbeats.info/flash/380921",
+      "published": "Fri, 04 Dec 2026 01:09:09 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "News by CNBC TV18 on TradingView, 2026-12-04 — cnbctv:c0ef6795d094b:0 - TradingView",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NdzV1Y3lhSG56OE1PWW1PaVdqbkpMd2tNMDhRcFptQTR0TTVfZFd1cURqeHI3d0xmVTZKbEFXaFdDZWV2d0RraVdZMkJrTDVzeWNLWUlhTm00b3FvX2M4RGNfdTJSd2c?oc=5\" target=\"_blank\">News by CNBC TV18 on TradingView, 2026-12-04 — cnbctv:c0ef6795d094b:0</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NdzV1Y3lhSG56OE1PWW1PaVdqbkpMd2tNMDhRcFptQTR0TTVfZFd1cURqeHI3d0xmVTZKbEFXaFdDZWV2d0RraVdZMkJrTDVzeWNLWUlhTm00b3FvX2M4RGNfdTJSd2c?oc=5",
+      "published": "Fri, 04 Dec 2026 02:40:00 GMT"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "summary": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "link": "https://www.binance.com/zh-CN/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
+      "published": "2026-12-03T14:00:04.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "summary": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2751a27fb79f41968a3273d535b6158c",
+      "published": "2026-12-02T17:51:19.981000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3a0a137ca77d4871a5be98734ae76653",
+      "published": "2026-12-02T17:30:15.455000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "summary": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "link": "https://www.binance.com/zh-CN/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
+      "published": "2026-12-02T14:52:55.665000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6656520f1f3444b1a29716254ea2c41d",
+      "published": "2026-12-01T10:30:09.007000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "summary": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
+      "published": "2026-11-30T21:30:04.265000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "summary": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/af27d587264a480d85166b57f3460868",
+      "published": "2026-11-30T11:30:18.860000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "summary": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/515fd08935bd4b9c92096f0e1a18dc8c",
+      "published": "2026-11-30T10:30:18.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/81280e617df24bf7a35ac5f109b1065a",
+      "published": "2026-11-26T14:15:09.831000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "summary": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/bbad3eb0d13f4a90954a38797b9077de",
+      "published": "2026-11-25T11:30:04.814000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/94eb40096c2d44179a3e48fd4e5bf3d4",
+      "published": "2026-11-25T11:00:08.231000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "summary": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b3eb06ad744b4398911a103d94d288c6",
+      "published": "2026-11-23T22:17:00.744000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/5947f1c3a2904daab60fa896fe0fafea",
+      "published": "2026-11-20T14:15:30.908000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "summary": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/c4a6afb79b32434a88e826b9632242c0",
+      "published": "2026-11-20T01:10:04.122000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
+      "summary": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/830c320848af4257812d5b6e99e031f9",
+      "published": "2026-11-20T00:52:15.297000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e881bca4de484755b172ec53141bd422",
+      "published": "2026-11-18T14:15:24.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+      "summary": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e559d54271c748e080ba4180d453ea1b",
+      "published": "2026-11-18T11:45:27.288000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert - 2026-11-18",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert - 2026-11-18",
+      "link": "https://www.binance.com/zh-CN/support/announcement/a3ffb6df9de942a9bb40e19f904041e6",
+      "published": "2026-11-18T11:30:27.391000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-12)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-12)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e7a88ff576b541608d0845f3b666ec66",
+      "published": "2026-11-11T17:45:18.328000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch USDⓈ-Margined HYPEUSDC and TRXUSDC Perpetual Contracts (2026-11-16)",
+      "summary": "Binance Futures Will Launch USDⓈ-Margined HYPEUSDC and TRXUSDC Perpetual Contracts (2026-11-16)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2d89a5966b174a2689ab2c2a15db1757",
+      "published": "2026-11-11T13:00:31.295000+08:00"
+    },
+    {
+      "source": "Fear & Greed Index",
+      "title": "恐惧贪婪指数: 6 (Extreme Fear)",
+      "summary": "当前加密市场恐惧贪婪指数为 6，分类为「Extreme Fear」。 市场处于极度恐惧状态，历史上往往是抄底机会。",
+      "link": "https://alternative.me/crypto/fear-and-greed-index/",
+      "published": "2026-12-04T08:00:00+08:00"
+    },
+    {
+      "source": "雪球加密",
+      "title": "ETF异动 | 加密货币ETF继续下挫 加密安全恐慌冲击币圈 比特币一度跌穿5.2万美元 - Moomoo",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVWJPMGlUWW8zNE4wVUVCQmJ3WFJFY0hDVWhLLVR4bUphTmtwQlJDRE82aW9CTXhxVzVSQmRUNEpwVkVlSG0wN1NJc0wxNy1FVFF6dzdYYklENjJETjMyLXVmenFBb05CanFFNlhGNzhLRXdRTmtLVGpfaDdZYmxkaTJHVDlZcFNnV2hiMHhycTc3QWRVak84U2VaOU1vd1cxQVBNNWliWE5wT1o2TXFrOWJBYlVWNFpZ?oc=5\" target=\"_blank\">ETF异动 | 加密货币ETF继续下挫 加密安全恐慌冲击币圈 比特币一度跌穿5.2万美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Moomoo</font>",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVWJPMGlUWW8zNE4wVUVCQmJ3WFJFY0hDVWhLLVR4bUphTmtwQlJDRE82aW9CTXhxVzVSQmRUNEpwVkVlSG0wN1NJc0wxNy1FVFF6dzdYYklENjJETjMyLXVmenFBb05CanFFNlhGNzhLRXdRTmtLVGpfaDdZYmxkaTJHVDlZcFNnV2hiMHhycTc3QWRVak84U2VaOU1vd1cxQVBNNWliWE5wT1o2TXFrOWJBYlVWNFpZ?oc=5",
+      "published": "Fri, 04 Dec 2026 02:33:01 GMT"
+    }
+  ]
+}
