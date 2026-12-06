@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-06",
+  "hour": "14",
+  "total": 27,
+  "fetched_at": "2026-12-06T14:00:58.700735+08:00",
+  "news": [
+    {
+      "source": "律动BlockBeats",
+      "title": "英伟达顶级GPU租赁价格首次环比下跌，马斯克回应：算力市场已严重分化",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，据 SemiAnalysis 发布数据，英伟达顶级芯片 B300 和 GB300 的租赁合同价格在 11 月出现首次环比下跌，跌幅达 10%，引发市场对 AI 算力需求见顶的担忧。然而马斯克随后回应称，不能仅凭单一均价判断供需，当前算力市场已明显分裂为两个截然不同的定价体系：配备高质量高速互联网络的大规模 GPU 集群租金仍在飙升，而出现价格下跌的，主要是规模在 5000 颗 GPU 以下、对网络要求不高的小型集群。</p><p><br /></p><p>SemiAnalysis 指出，此次降价主要源于三大新增供给入场：英伟达 AICP 项目推动超 600 兆瓦算力上线、SpaceX 自建 3 吉瓦基建，以及受美国出口管制新规影响释放的约 300 兆瓦存量算力，这修复了此前因长期包销而停滞的短期租赁市场。</p><p><br /></p><p>在大型算力依然短缺的背景下，马斯克直接向市场发出求租邀约。其表示，SpaceX 正迫切寻求外部租赁算力以支持旗下模型 Grok 的推理业务，从而将自有 Colossus 2 数据中心的算力百分之",
+      "link": "https://www.theblockbeats.info/flash/381284",
+      "published": "Sun, 06 Dec 2026 05:36:16 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "CZ评Espresso抗量子比特币方案：三步之内必有解药",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，CZ 评「Espresso 演示抗量子比特币交易」：三步之内必有解药（When there is a problem, there is a solution.）</p><p><br /></p><p>今日，耶鲁大学计算机科学教授 Ben Fisch、纽约大学的 Benedikt Bünz 等前沿加密研究实验室 Espresso Systems 人员发布论文《Practical Quantum Safe Bitcoin》（实用抗量子比特币），称提出了首个真正实用、且无需修改比特币协议即可使用的量子安全交易构造。按该方案，在约 124 位经典伪造安全性下，花费比特币的交易在普通 Apple M3 笔记本电脑上平均可在不到 20 秒内完成签名，在 NVIDIA RTX 5090 上平均略高于 2 秒。研究团队表示，已通过向比特币主网提交交易验证了相关构造。</p>",
+      "link": "https://www.theblockbeats.info/flash/381283",
+      "published": "Sun, 06 Dec 2026 05:10:49 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "前沿加密实验室Espresso演示抗量子比特币交易：无需修改协议，普通笔记本不足20秒即可签名",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，耶鲁大学计算机科学教授 Ben Fisch、纽约大学的 Benedikt Bünz 等前沿加密研究实验室 Espresso Systems 人员发布论文《Practical Quantum Safe Bitcoin》（实用抗量子比特币），称提出了首个真正实用、且无需修改比特币协议即可使用的量子安全交易构造。按该方案，在约 124 位经典伪造安全性下，花费比特币的交易在普通 Apple M3 笔记本电脑上平均可在不到 20 秒内完成签名，在 NVIDIA RTX 5090 上平均略高于 2 秒。研究团队表示，已通过向比特币主网提交交易验证了相关构造。</p><p><br /></p><p>论文给出两种构造。PQSB-legacy 可达到约 124 位经典伪造安全性，相关主网花费交易为非标准交易，由 MARA Pool 打包。PQSB-segwit 与 SegWit 兼容，交易可通过常规比特币网络广播并被打包进区块，无需与矿工另行安排。该方案采用基于哈希的一次性签名，这类锁定只能使用一次。未花费币大约有 150 位安全性，也可按不同安全级",
+      "link": "https://www.theblockbeats.info/flash/381281",
+      "published": "Sun, 06 Dec 2026 04:46:10 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "X使用量持续创下历史新高，美国用户人均使用时长年内升近40%",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，马斯克发文表示，X 的使用量持续创下历史新高。其同时引用了 a16z 的帖文。据 SensorTower 截至 11 月 24 日数据，X 是今年美国人使用时长明显增加的唯一大型社交应用。自 1 月以来，X 的人均使用时长已上升近 40%，而 Instagram、YouTube 和 TikTok 基本持平。</p>",
+      "link": "https://www.theblockbeats.info/flash/381279",
+      "published": "Sun, 06 Dec 2026 04:34:27 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "不必恐慌！11800枚「中本聪时代」比特币苏醒后未再次移动，推测为有组织资产迁移",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，截至今日 12:00（北京时间），11800 枚「中本聪时代」的比特币虽然苏醒，但转入新地址后一枚都没有再次移动。这批 BTC 均为 2009 年 12 月至 2010 年 6 月挖出的区块奖励，每笔 50 枚。其中 12 月 3 日 18 笔，900 枚 BTC；12 月 4 日 81 笔，4,050 枚 BTC；12 月 5 日 94 笔，4,700 枚 BTC；12 月 6 日上午 43 笔，2,150 枚 BTC。累计 236 笔转账，其中 230 笔交易结构完全一致，分别转入 236 个不同的新地址。</p><p><br /></p><p>最关键的是，截至目前这 236 个收款地址无一发生二次转移，没有转出、没有归集，也未发现可核实的交易平台标签。从链上行为来看，这批转账更像是有组织的资产迁移，尚未发现抛售迹象。至于是否出于密码学安全考虑，目前仍无法确认。</p><p><br /></p><p>另外，「中本聪时代」指的是挖矿年份，并不意味着这些比特币属于中本聪。远古钱包苏醒 ≠ 中本聪回归 ≠ 私钥被破解 ≠ 抛售。市场与社",
+      "link": "https://www.theblockbeats.info/flash/381278",
+      "published": "Sun, 06 Dec 2026 04:26:02 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "慢雾余弦：应对量子威胁过程陡峭但未来看好，行业正聚焦比特币如何挺过危机",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，慢雾创始人余弦发文表示，如果 P-256 真的变得脆弱，Chrome 将从 2027 年 3 月 15 日起不再信任这类 CA 证书，大家也会怀疑比特币等加密货币使用的 secp256k1 是否存在相似威胁。但其强调，目前没有任何证明，都只是推测，FUD 最容易从这种推测中出现，典型心理是「你看别人都这样，你也迟早这样」。余弦指出，如果只要是 256 位椭圆曲线都存在这类威胁，那主流加密货币基本都将难以幸免，没有可以隔岸观火的。</p><p><br /></p><p>余弦称，如果要唱衰其他币种，例如某些隐私币，可以从资金风险和隐私不再成立等多个角度着手，但现在所有人的注意力都在比特币上。原因很简单，戴着王冠的比特币如果出了问题，这个行业就会面临巨大灾难，信心重建将是非常漫长的过程。所有人都在看比特币如何增强信心、如何挺过这次信任危机。需要庆幸的是，这不是当下就会发生的威胁利用，可能还有足够时间来应对。过程很陡峭，但未来很看好。</p>",
+      "link": "https://www.theblockbeats.info/flash/381277",
+      "published": "Sun, 06 Dec 2026 04:09:46 GMT"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "summary": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "link": "https://www.binance.com/zh-CN/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
+      "published": "2026-12-03T14:00:04.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "summary": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2751a27fb79f41968a3273d535b6158c",
+      "published": "2026-12-02T17:51:19.981000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3a0a137ca77d4871a5be98734ae76653",
+      "published": "2026-12-02T17:30:15.455000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "summary": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "link": "https://www.binance.com/zh-CN/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
+      "published": "2026-12-02T14:52:55.665000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6656520f1f3444b1a29716254ea2c41d",
+      "published": "2026-12-01T10:30:09.007000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "summary": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
+      "published": "2026-11-30T21:30:04.265000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "summary": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/af27d587264a480d85166b57f3460868",
+      "published": "2026-11-30T11:30:18.860000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "summary": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/515fd08935bd4b9c92096f0e1a18dc8c",
+      "published": "2026-11-30T10:30:18.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/81280e617df24bf7a35ac5f109b1065a",
+      "published": "2026-11-26T14:15:09.831000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "summary": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/bbad3eb0d13f4a90954a38797b9077de",
+      "published": "2026-11-25T11:30:04.814000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/94eb40096c2d44179a3e48fd4e5bf3d4",
+      "published": "2026-11-25T11:00:08.231000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "summary": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b3eb06ad744b4398911a103d94d288c6",
+      "published": "2026-11-23T22:17:00.744000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/5947f1c3a2904daab60fa896fe0fafea",
+      "published": "2026-11-20T14:15:30.908000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "summary": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/c4a6afb79b32434a88e826b9632242c0",
+      "published": "2026-11-20T01:10:04.122000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
+      "summary": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/830c320848af4257812d5b6e99e031f9",
+      "published": "2026-11-20T00:52:15.297000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e881bca4de484755b172ec53141bd422",
+      "published": "2026-11-18T14:15:24.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+      "summary": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e559d54271c748e080ba4180d453ea1b",
+      "published": "2026-11-18T11:45:27.288000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert - 2026-11-18",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert - 2026-11-18",
+      "link": "https://www.binance.com/zh-CN/support/announcement/a3ffb6df9de942a9bb40e19f904041e6",
+      "published": "2026-11-18T11:30:27.391000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-12)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-12)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e7a88ff576b541608d0845f3b666ec66",
+      "published": "2026-11-11T17:45:18.328000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch USDⓈ-Margined HYPEUSDC and TRXUSDC Perpetual Contracts (2026-11-16)",
+      "summary": "Binance Futures Will Launch USDⓈ-Margined HYPEUSDC and TRXUSDC Perpetual Contracts (2026-11-16)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2d89a5966b174a2689ab2c2a15db1757",
+      "published": "2026-11-11T13:00:31.295000+08:00"
+    },
+    {
+      "source": "Fear & Greed Index",
+      "title": "恐惧贪婪指数: 8 (Extreme Fear)",
+      "summary": "当前加密市场恐惧贪婪指数为 8，分类为「Extreme Fear」。 市场处于极度恐惧状态，历史上往往是抄底机会。",
+      "link": "https://alternative.me/crypto/fear-and-greed-index/",
+      "published": "2026-12-06T08:00:00+08:00"
+    }
+  ]
+}
