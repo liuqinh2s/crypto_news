@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-06",
+  "hour": "18",
+  "total": 45,
+  "fetched_at": "2026-12-06T18:01:01.510188+08:00",
+  "news": [
+    {
+      "source": "金色财经",
+      "title": "MiniMax创始人：M4大模型应该是现在国内最好的模型",
+      "summary": "【MiniMax创始人：M4大模型应该是现在国内最好的模型】金色财经报道，12月6日，MiniMax创始人闫俊杰表示，新发布的M4大模型应该是现在国内最好的模型。但公司内部的评分只做到了50分，还有提升空间。他表示，MiniMax过去一年投入了大量精力，构建AI原生基建，包括集群、沙盒系统、存储系统等，以支撑大模型研发和业务应用，在国内有限的算力条件下，训练最大量级的模型。目前国内非常缺乏HBM，希望系统设计尽可能少依赖HBM，为此MiniMax发明了稀疏注意力机制MSA，并把KV的计算放到了SSD里。此外，MiniMax很早就跑通了异构算力，不同的专家模型可以跑在不同的算力上，在强化学习方面几乎不会受到算力的困扰。",
+      "link": "https://jinse.com.cn/lives/544542.html",
+      "published": "Sun, 06 Dec 2026 09:49:57 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Espresso CEO：抗量子BTC交易签名速度提升3万倍且无需GPU，用户无需等待协议升级",
+      "summary": "【Espresso CEO：抗量子BTC交易签名速度提升3万倍且无需GPU，用户无需等待协议升级】金色财经报道，12月6日，Espresso Systems 首席执行官 Ben Fisch发文表示，基于该公司新推出的后量子安全协议PQSB，若使用比特币25%的区块空间，预计约64天即可将占比特币总价值99.6%的UTXO迁移至抗量子地址；若使用全部区块空间，则约需两周。该估算存在一定误差，且不包括可能永远不会转移的休眠或丢失比特币。 \nBen Fisch介绍，从原生SegWit地址向PQSB地址转账的交易大小为122 vB，与转入Taproot地址相同；PQSB地址之间的转账则需要1,072 vB，约为普通比特币交易的9.7倍。比特币每天约有1.44亿vB区块空间，按25%计算，每天可用于迁移的空间约为3,600万vB。Galaxy Research此前估计，约1,710万个UTXO包含了比特币总价值的99.6%，其迁移分析采用的平均交易大小约为135 vB。Ben Fisch根据公开的UTXO类型分布独立计算后，得出的单个UTXO迁移成本约为142至167 vB；若每个新输出合并三个",
+      "link": "https://jinse.com.cn/lives/544541.html",
+      "published": "Sun, 06 Dec 2026 09:32:11 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Ansem：比特币即便再经历一年熊市，也不会动摇长期看好立场",
+      "summary": "【Ansem：比特币即便再经历一年熊市，也不会动摇长期看好立场】金色财经报道，12月6日，知名交易员Ansem发文表示，即使比特币在2027年跌至3万至4万美元，并在该区间持续盘整一年，也不会改变其长期看好比特币的立场。他认为，漫长的熊市并不会否定比特币具备价值的基本属性，其对比特币的投资逻辑始终着眼于单一市场周期之外。<p>原文链接: <a href=\"https://x.com/blknoiz06/status/2129502822412726519\">https://x.com/blknoiz06/status/2129502822412726519</a></p>",
+      "link": "https://jinse.com.cn/lives/544540.html",
+      "published": "Sun, 06 Dec 2026 09:08:19 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "CryptoQuant创始人：加密社区重新凝聚，市场氛围类似历次周期底部",
+      "summary": "【CryptoQuant创始人：加密社区重新凝聚，市场氛围类似历次周期底部】金色财经报道，12月6日，CryptoQuant创始人Ki Young Ju发文表示，加密社区（CT）似乎再次团结起来，许多他关注的行业元老（OG）都在表示，投资者会后悔在当前价位卖出，这种市场氛围是自己此前只在市场周期底部见过的。<p>原文链接: <a href=\"https://x.com/ki_young_ju/status/2129501049044033584\">https://x.com/ki_young_ju/status/2129501049044033584</a></p>",
+      "link": "https://jinse.com.cn/lives/544539.html",
+      "published": "Sun, 06 Dec 2026 09:07:02 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "SK海力士明年将暂停生产24GB LPDDR5X",
+      "summary": "【SK海力士明年将暂停生产24GB LPDDR5X】金色财经报道，12月6日，据韩国《每日经济新闻》6日援引韩国半导体行业消息，SK海力士决定明年不再生产其于2023年率先在全球实现量产的24GB LPDDR5X DRAM。随着DRAM价格上涨，智能手机搭载的LPDDR成本负担不断加重，公司客户因此决定不再推出价格高昂的24GB内存手机。 \nSK海力士表示：“移动端24GB封装产品将根据客户需求进行供应。目前智能手机市场的主流产品搭载的是12至16GB LPDDR。”由于相关技术已经成熟，如果客户提出要求，SK海力士随时可以恢复量产。不过，鉴于DRAM价格高企已严重侵蚀智能手机厂商的盈利能力，市场预计恢复量产并不容易。",
+      "link": "https://jinse.com.cn/lives/544538.html",
+      "published": "Sun, 06 Dec 2026 09:03:12 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "ZODL反对Zcash持币者量子安全投票：安全决策不应由投票决定",
+      "summary": "【ZODL反对Zcash持币者量子安全投票：安全决策不应由投票决定】金色财经报道，12月6日，Zcash开发团队ZODL发布声明，明确反对12月5日发起的独立持币者投票，称持币者情绪不能成为安全事件响应或密码学决策的授权依据，安全关键工程决策应建立在独立技术评估之上，而非取决于投票结果。 \n此次投票涉及三项安全措施：采用基于SPHINCS的后量子签名方案保护透明交易；在有可信证据表明存在潜在密码学漏洞时，临时暂停Ironwood资金池交易；在网络升级中关闭Sapling资金池的存款功能。ZODL表示支持这三项措施的实质内容，但反对通过持币者投票决定相关技术方案。密码学方案是否安全，应由密码学专家经过严格分析和独立审查后判断；是否暂停资金池，也应依据可信的漏洞证据及技术团队协调决定。 \nZODL强调，持币者根据ZIP 1016拥有资金分配等事项的决策权，但不具备决定安全关键工程事项或应急响应措施的权限。此次投票结果不具备约束Zcash现有安全响应机制的决策效力，也不能代表整个Zcash社区达成共识。ZODL表示，其工程师正与生态内其他技术团队全速推进Zcash后量子安全升级，相关工作不会",
+      "link": "https://jinse.com.cn/lives/544537.html",
+      "published": "Sun, 06 Dec 2026 09:00:20 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "分析师：比特币本轮最大回撤已达67.2%，接近2022年熊市跌幅",
+      "summary": "【分析师：比特币本轮最大回撤已达67.2%，接近2022年熊市跌幅】金色财经报道，12月6日，加密分析师Darkfost发文表示，随着本轮调整加剧，比特币按日收盘价计算的回撤幅度已达64.2%，盘中最大跌幅曾较此前历史高点（ATH）低67.2%。比特币目前正接近此前几轮熊市的回撤水平。历史数据显示，2022年、2019年、2015年和2011年比特币最大回撤幅度分别为75.3%、82.6%、82.5%和92.3%。 \nDarkfost补充指出，随着比特币市值增长，历次熊市的回撤幅度总体趋于收窄，但本轮周期与此前周期的相似性正在增加。<p>原文链接: <a href=\"https://x.com/Darkfost_Coc/status/2129494332394651653\">https://x.com/Darkfost_Coc/status/2129494332394651653</a></p>",
+      "link": "https://jinse.com.cn/lives/544535.html",
+      "published": "Sun, 06 Dec 2026 08:34:36 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "渣打银行今日遭遇大范围数字银行服务中断",
+      "summary": "【渣打银行今日遭遇大范围数字银行服务中断】金色财经报道，12月6日，渣打银行的数字银行服务出现长达数小时的中断，影响了其在亚洲和非洲各地的客户。该行在中国香港、印度、巴基斯坦、新加坡、肯尼亚和博茨瓦纳等市场的网站上发布了关于数字服务维护的通知，但未说明中断的原因或预计持续时间。在新加坡和印度等地，该行出现的服务中断问题成为了故障监测网站Downdetector上报告最多的事件。目前尚不清楚各地出现的服务中断之间是否存在关联；一些客户已在社交媒体上表达了他们的不满。",
+      "link": "https://jinse.com.cn/lives/544534.html",
+      "published": "Sun, 06 Dec 2026 08:20:22 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "市场消息：抗量子比特币交易已在四大主流矿池挖出区块中出现",
+      "summary": "<figure><img alt=\"326\" src=\"https://img.jinse.com.cn/jinse_1796545020265416213_live-rb.png\" /></figure>【市场消息：抗量子比特币交易已在四大主流矿池挖出区块中出现】金色财经报道，12月6日，据Solid Intel披露，四家主流比特币矿池挖出的区块中，已开始出现具备抗量子安全特性的比特币交易，显示抗量子交易正在逐步进入比特币网络。<p>原文链接: <a href=\"https://x.com/solidintel_x/status/2129488347584454982\">https://x.com/solidintel_x/status/2129488347584454982</a></p>",
+      "link": "https://jinse.com.cn/lives/544533.html",
+      "published": "Sun, 06 Dec 2026 08:14:03 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Hyperliquid最大多头两个月亏损1.337亿美元，持仓由盈利1.167亿美元转为亏损",
+      "summary": "【Hyperliquid最大多头两个月亏损1.337亿美元，持仓由盈利1.167亿美元转为亏损】金色财经报道，12月6日，据链上分析师余烬监测，Hyperliquid最大多头过去两个月累计亏损约1.337亿美元。该账户10月初曾实现约1.167亿美元盈利，目前已转为亏损约1700万美元。 \n目前，该账户仍持有价值约1.107亿美元的多头仓位，浮亏高达8825万美元。这些多单均于8月开仓，其中BTC多单开仓均价为81,424美元，ETH多单开仓均价为2,470美元。<p>原文链接: <a href=\"https://x.com/EmberCN/status/2129488477830140040\">https://x.com/EmberCN/status/2129488477830140040</a></p>",
+      "link": "https://jinse.com.cn/lives/544532.html",
+      "published": "Sun, 06 Dec 2026 08:12:18 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Bitwise CEO：已在4.3万美元价位附近买入BTC",
+      "summary": "【Bitwise CEO：已在4.3万美元价位附近买入BTC】金色财经报道，12月6日，Bitwise 首席执行官 Hunter Horsley发文表示，今日已在约4.3万美元的比特币价位买入BTC，并称希望未来回顾时，能够为今天的这一决定感到自豪。<p>原文链接: <a href=\"https://x.com/HHorsley/status/2129350599703699644\">https://x.com/HHorsley/status/2129350599703699644</a></p>",
+      "link": "https://jinse.com.cn/lives/544531.html",
+      "published": "Sun, 06 Dec 2026 08:07:16 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "数据：沉睡超7年地址本周总计转移38,955枚BTC，仅约2%流向交易平台",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，CryptoQuant 联合创始人兼 CEO Ki Young Ju 发文表示，其已建立一个数据看板，用于追踪人工智能驱动的量子计算技术对比特币构成的潜在威胁。本周，沉睡超过 7 年的比特币转移总量达到 38,955 枚，仅有约 2% 流向交易平台。这一现象可能意味着比特币持有者已经开始进行钱包迁移，以应对未来量子计算技术可能带来的安全风险。</p>",
+      "link": "https://www.theblockbeats.info/flash/381304",
+      "published": "Sun, 06 Dec 2026 09:40:41 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Ansem：比特币未来若下探3万美元并横盘仍将长期看好",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，知名交易员 Ansem 发文表示，即使比特币在 2027 年跌到 3 万至 4 万美元，并在该区间横盘整理一年，也不会改变其长期看好比特币的立场。</p><p><br /></p><p>熊市持续时间延长并不意味着比特币的核心价值基础发生改变，其长期投资逻辑始终不局限于单一市场周期。</p>",
+      "link": "https://www.theblockbeats.info/flash/381303",
+      "published": "Sun, 06 Dec 2026 09:24:56 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "摩尔线程：2万卡全功能GPU产品已全部交付并完成集群点亮",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，摩尔线程公告，公司全功能 GPU 产品 MTT S5000 首次在单体智算集群层面实现 20000 卡交付，相关订单涉及产品已全部完成交付。</p><p><br /></p><p>近期公司收到终端客户反馈，由上述产品搭建的 GPU 智算集群已全部成功上架、点亮，后续将主要用于大模型训练，并可支持模型推理等任务。本次交付是公司智算 GPU 产品截至目前实现的单体智算集群层面最大规模批量交付。</p>",
+      "link": "https://www.theblockbeats.info/flash/381302",
+      "published": "Sun, 06 Dec 2026 09:18:24 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "消息人士：Bitcoin Core开发者正研究软分叉升级方案，不涉及冻结未迁移BTC",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，Brink 联合创始人 Mike Schmidt 发文表示，Bitcoin Core 开发者正在研究通过软分叉修改协议，为比特币引入基于哈希的签名方案。目前相关工作均不涉及冻结尚未迁移的比特币。</p><p><br /></p><p>在比特币转向后量子方案后，如何处理中本聪地址中的约 100 万枚、约占供应量 5% 的比特币成为主要开放问题。</p>",
+      "link": "https://www.theblockbeats.info/flash/381301",
+      "published": "Sun, 06 Dec 2026 09:14:45 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "ZODL反对将持币者投票作为Zcash安全决策依据，强调应由技术团队独立评估",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，Zcash 核心开发团队 ZODL 发布声明，回应 12 月 5 日由 Zakura 发起的 Zcash 持币者投票。该投票涉及三项潜在安全措施：为透明交易采用基于 SPHINCS 的后量子签名方案、在出现可信潜在漏洞证据时暂时暂停 Ironwood 池交易，以及在网络升级中禁用 Sapling 池存款。ZODL 表示，其支持上述三项措施的实质内容，但并不认可此次投票，也未同意将这些涉及技术安全的问题交由持币者投票决定。</p><p><br /></p><p>ZODL 强调，持币者有权了解协议安全状况并表达自身关切，但不应被赋予决定安全关键型工程事项或应急响应措施的权限。密码学方案是否可靠，需要经过专业分析和独立专家审查，而非依靠一般性意见判断；在出现潜在漏洞时，技术团队也应根据实际风险独立评估并协调实施应对措施。ZODL 指出，Zcash 此前已建立成熟的安全事件响应机制，在近期 Orchard 池安全事件中，技术团队及生态合作伙伴无需等待持币者批准，便完成了相关协调和应急处理。</p><p><br /></p><p>ZODL 认为",
+      "link": "https://www.theblockbeats.info/flash/381300",
+      "published": "Sun, 06 Dec 2026 09:03:38 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "SK海力士明年将暂停生产24GB LPDDR5X客户转向12GB至16GB规格",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，据韩国《每日经济新闻》6 日援引韩国半导体行业消息报道，SK 海力士决定明年不再生产其于 2023 年率先在全球实现量产的 24GB LPDDR5X DRAM。随着 DRAM 价格上涨，智能手机搭载的 LPDDR 成本负担不断加重，公司客户因此决定不再推出价格高昂的 24GB 内存手机。</p><p><br /></p><p>SK 海力士表示：「移动端 24GB 封装产品将根据客户需求进行供应。目前智能手机市场的主流产品搭载的是 12 至 16GB LPDDR。」由于相关技术已经成熟，如果客户提出要求，SK 海力士随时可以恢复量产。不过，鉴于 DRAM 价格高企已严重侵蚀智能手机厂商的盈利能力，市场预计恢复量产并不容易。</p>",
+      "link": "https://www.theblockbeats.info/flash/381298",
+      "published": "Sun, 06 Dec 2026 08:50:44 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "分析：比特币距前高回落67.2%，历次熊市最大跌幅呈收窄趋势",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，加密分析师 Darkfost 发文表示，随着本轮市场回调加剧，比特币较此前历史高点的跌幅进一步扩大。按日收盘价计算，比特币距前高跌幅已达 64.2%，盘中最大跌幅则达到 67.2%。</p><p><br /></p><p>从历史周期来看，比特币本轮回调幅度正逐渐接近此前几轮熊市水平。2011 年、2015 年、2019 年和 2022 年熊市期间，BTC 较历史高点的最大跌幅分别为 92.3%、82.5%、82.6% 和 75.3%。随着比特币市值不断增长，其历次熊市的最大跌幅整体呈收窄趋势。本轮周期与以往周期之间的差异正在逐渐缩小。</p>",
+      "link": "https://www.theblockbeats.info/flash/381297",
+      "published": "Sun, 06 Dec 2026 08:47:50 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "量子恐慌以来马斯克五次为比特币站台，最新认同BTC「极其安全」",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，在马斯克今日发文认同比特币「极其安全」后，近日马斯克已五次为比特币站台。</p><p><br /></p><p>12 月 3 日，马斯克引用 Grok 关于「比特币眼下并未完蛋、币暂时安全」的回答，并调侃称「Ur btc is safe (for now)」（你的比特币目前是安全的）。</p><p><br /></p><p>12 月 4 日上午，在特斯拉年度股东大会上，有股东问是否再买入比特币。马斯克称须谨慎提供投资建议，但猜测比特币「长期未来是好的」，并称比特币是「人为设计的稀缺性」，而且「做得极其好」。</p><p><br /></p><p>12 月 4 日下午，马斯克发帖称，人工智能和超级智能带来的密码学安全风险上升，但「你的银行账户或加密货币没有即时风险」。</p><p><br /></p><p>12 月 5 日，马斯克回复并转发 Tyler Winklevoss 的帖文，回应「满分」表情包。Tyler 原文称，除非投资者不相信比特币能在未来 6 至 12 个月升级加密方案，否则没有理由在一个月内跌去约 40%；一旦比特币社区",
+      "link": "https://www.theblockbeats.info/flash/381296",
+      "published": "Sun, 06 Dec 2026 08:27:19 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Espresso抗量子比特币交易已出现在四大主流矿池区块中",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，四大主流矿池挖出区块中，已出现 Espresso 今日公开演示的抗量子比特币交易。PQSB Explorer 显示，比特币主网已索引至区块 978,983，在区块 978,971 至 978,983 区间，可见 Foundry USA、F2Pool、AntPool 和 ViaBTC 打包的实用量子安全比特币（PQSB）交易，合计 7 笔，其中区块 978,971 由 Foundry USA 打包并包含 2 笔，其余所示区块各含 1 笔。</p><p><br /></p><p>今日早前，耶鲁大学计算机科学教授 Ben Fisch、纽约大学的 Benedikt Bünz 等前沿加密研究实验室 Espresso Systems 人员发布论文《Practical Quantum Safe Bitcoin》（实用抗量子比特币），称提出了首个真正实用、且无需修改比特币协议即可使用的量子安全交易构造。按该方案，在约 124 位经典伪造安全性下，花费比特币的交易在普通 Apple M3 笔记本电脑上平均可在不到 20 秒内完成签名，在 NVIDIA",
+      "link": "https://www.theblockbeats.info/flash/381295",
+      "published": "Sun, 06 Dec 2026 08:22:38 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "近4小时15个中本聪时代比特币地址被激活，总激活量已达12550枚",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，据链上数据，今日 12:00（UTC+8）至当前发稿的 4 小时内，再度新增 15 个中本聪时代的比特币地址被激活，均内含 50 枚 BTC，休眠起始时间集中在 2009–2010 年。计入 12 月 6 日上午（0 时至 12 时）新激活的 43 笔，今日目前共计 58 个中本聪时代休眠比特币地址激活。</p><p><br /></p><p>此外，量子恐慌以来新增激活的「中本聪时代」比特币已达到 12550 枚。<a href=\"https://www.theblockbeats.info/flash/381278\" target=\"_blank\">目前该批次比特币苏醒后未再次移动，推测为有组织资产迁移，无需恐慌。</a></p><p><br /></p><p>BlockBeats 注：近期比特币远古地址频繁转账，不应仅凭币龄或标签认定为中本聪异动或矿工恐慌离场。可能是持有人出于安全考虑更换地址、升级资产保管方式，转移到更不容易受到潜在量子计算攻击的地址，一般来说若选择抛售则直接向交易平台转移更为常见。早期比特币地址常将公钥直接记录",
+      "link": "https://www.theblockbeats.info/flash/381294",
+      "published": "Sun, 06 Dec 2026 08:17:31 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Bitwise CEO：今日在4.3万美元买入一些比特币",
+      "summary": "<p>BlockBeats 消息，12 月 6 日，Bitwise 首席执行官 Hunter Horsley 发文表示，今日已在 4.3 万美元买入一些比特币，希望将来可以说，自己曾在这个价格买入。</p>",
+      "link": "https://www.theblockbeats.info/flash/381293",
+      "published": "Sun, 06 Dec 2026 08:13:08 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin holders lock in a record $4 billion in single-day losses - Yahoo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFU1YUxZQUdMNVZ1ME8zNGVTLUd4cXlCLVVrXzJNUEt0YXZOUTI5b1JkVlB2c2JJbjF2MzFFSzhObHNxZW9QbjJ5aC1JNFBtWkc1WjVfb3MtYWdEbmFmZ0JnRlRMbFhnZm5QT3ExRzZhWDVLZExrRXlnYlBsSi1PZ2lIblM0MlJzeGFkczFMT2JxSEtVQk1Ha0Fn?oc=5\" target=\"_blank\">Bitcoin holders lock in a record $4 billion in single-day losses</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFU1YUxZQUdMNVZ1ME8zNGVTLUd4cXlCLVVrXzJNUEt0YXZOUTI5b1JkVlB2c2JJbjF2MzFFSzhObHNxZW9QbjJ5aC1JNFBtWkc1WjVfb3MtYWdEbmFmZ0JnRlRMbFhnZm5QT3ExRzZhWDVLZExrRXlnYlBsSi1PZ2lIblM0MlJzeGFkczFMT2JxSEtVQk1Ha0Fn?oc=5",
+      "published": "Sun, 06 Dec 2026 08:14:21 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "This Week's Key Economic and Crypto Events: Fed FOMC Rate Decision, US CPI - bloomingbit",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sN3VCV1Voa1dYeUxCX1ZDNlY2R18walUyd1ZHZkhyYndCb2gzZWMybUFHeWxXdHNzSlFEU1dWNEpfMDBuTVYwdmVPWWNMN1BIRVY4TA?oc=5\" target=\"_blank\">This Week's Key Economic and Crypto Events: Fed FOMC Rate Decision, US CPI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">bloomingbit</font>",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sN3VCV1Voa1dYeUxCX1ZDNlY2R18walUyd1ZHZkhyYndCb2gzZWMybUFHeWxXdHNzSlFEU1dWNEpfMDBuTVYwdmVPWWNMN1BIRVY4TA?oc=5",
+      "published": "Sun, 06 Dec 2026 08:50:19 GMT"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "summary": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "link": "https://www.binance.com/zh-CN/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
+      "published": "2026-12-03T14:00:04.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "summary": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2751a27fb79f41968a3273d535b6158c",
+      "published": "2026-12-02T17:51:19.981000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3a0a137ca77d4871a5be98734ae76653",
+      "published": "2026-12-02T17:30:15.455000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "summary": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "link": "https://www.binance.com/zh-CN/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
+      "published": "2026-12-02T14:52:55.665000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6656520f1f3444b1a29716254ea2c41d",
+      "published": "2026-12-01T10:30:09.007000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "summary": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
+      "published": "2026-11-30T21:30:04.265000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "summary": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/af27d587264a480d85166b57f3460868",
+      "published": "2026-11-30T11:30:18.860000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "summary": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/515fd08935bd4b9c92096f0e1a18dc8c",
+      "published": "2026-11-30T10:30:18.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/81280e617df24bf7a35ac5f109b1065a",
+      "published": "2026-11-26T14:15:09.831000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "summary": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/bbad3eb0d13f4a90954a38797b9077de",
+      "published": "2026-11-25T11:30:04.814000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/94eb40096c2d44179a3e48fd4e5bf3d4",
+      "published": "2026-11-25T11:00:08.231000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "summary": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b3eb06ad744b4398911a103d94d288c6",
+      "published": "2026-11-23T22:17:00.744000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/5947f1c3a2904daab60fa896fe0fafea",
+      "published": "2026-11-20T14:15:30.908000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "summary": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/c4a6afb79b32434a88e826b9632242c0",
+      "published": "2026-11-20T01:10:04.122000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
+      "summary": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/830c320848af4257812d5b6e99e031f9",
+      "published": "2026-11-20T00:52:15.297000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e881bca4de484755b172ec53141bd422",
+      "published": "2026-11-18T14:15:24.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+      "summary": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e559d54271c748e080ba4180d453ea1b",
+      "published": "2026-11-18T11:45:27.288000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert - 2026-11-18",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert - 2026-11-18",
+      "link": "https://www.binance.com/zh-CN/support/announcement/a3ffb6df9de942a9bb40e19f904041e6",
+      "published": "2026-11-18T11:30:27.391000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-12)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-12)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e7a88ff576b541608d0845f3b666ec66",
+      "published": "2026-11-11T17:45:18.328000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch USDⓈ-Margined HYPEUSDC and TRXUSDC Perpetual Contracts (2026-11-16)",
+      "summary": "Binance Futures Will Launch USDⓈ-Margined HYPEUSDC and TRXUSDC Perpetual Contracts (2026-11-16)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2d89a5966b174a2689ab2c2a15db1757",
+      "published": "2026-11-11T13:00:31.295000+08:00"
+    },
+    {
+      "source": "Fear & Greed Index",
+      "title": "恐惧贪婪指数: 8 (Extreme Fear)",
+      "summary": "当前加密市场恐惧贪婪指数为 8，分类为「Extreme Fear」。 市场处于极度恐惧状态，历史上往往是抄底机会。",
+      "link": "https://alternative.me/crypto/fear-and-greed-index/",
+      "published": "2026-12-06T08:00:00+08:00"
+    }
+  ]
+}
