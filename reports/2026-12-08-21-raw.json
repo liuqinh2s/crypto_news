@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-08",
+  "hour": "21",
+  "total": 66,
+  "fetched_at": "2026-12-08T21:01:07.133446+08:00",
+  "news": [
+    {
+      "source": "Decrypt",
+      "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+      "summary": "The European Commission says KuCoin has been \"significantly frustrating\" sanctions, a day after Austria's regulator halted its EU operations.",
+      "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+      "published": "Tue, 08 Dec 2026 11:59:29 +0000"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Qivalis begins euro stablecoin rollout on Ethereum with select partners\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9APH1YG5SCG3XJ6CMVBM2TS/hi-stablecoins-are-dominating-the-market-ahead-of-halving-and-market-uncertainty2.jpg\" /></p><p>Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.</",
+      "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 12:33:11 +0000"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"EU weighs KuCoin transaction ban in new Russia sanctions package\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ANYAM2B7EFV6PZC0VSRPZ5/kucoin-eu-blocked.png\" /></p><p>Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions.</p>",
+      "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 12:11:06 +0000"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Tether计划战略投资Ethena Labs",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，据官方消息，Tether 计划战略投资 Ethena Labs。</p>",
+      "link": "https://www.theblockbeats.info/flash/381746",
+      "published": "Tue, 08 Dec 2026 13:01:00 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "以太坊启动更大规模后量子验证者测试",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，以太坊开发者于今日启动后量子开发测试网 pq-devnet-2，测试使用抗量子签名后，网络能否及时处理验证者投票并完成区块最终确认。该网络已开始出块并实现最终确认，启动当天区块浏览器显示共有 65536 个活跃验证者。测试方案包含 182 个节点及八种共识客户端，较此前 10000 个验证者、20 个节点的设计扩大规模。</p><p><br /></p><p>该测试网从启动时即采用基于哈希的 leanXMSS 签名方案。由于其签名体积更大，且无法像以太坊现行 BLS 签名一样直接聚合，开发者使用 leanVM 为一批签名生成有效性证明，其他节点可验证该证明，无需逐一验证签名。团队还计划在相同验证者及节点配置下，增加两个采用不同证明传播方式的测试网络，以比较性能并识别瓶颈。此次测试属于开发实验，不涉及以太坊主网变更。以太坊基金会提出的 2027 年底前实现后量子安全目标，并非已确认的主网激活日期。</p>",
+      "link": "https://www.theblockbeats.info/flash/381743",
+      "published": "Tue, 08 Dec 2026 12:42:30 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "PlanB：比特币暴跌为新投资者提供入场机会，并淘汰短线投机者",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，知名加密分析师 PlanB 发文表示，「比特币暴跌具有重要意义，因为这能为新投资者提供入场机会。比特币价格在 12 万美元上方时，许多投资者会觉得自己已经错过机会，而跌至 4 万美元则会让他们看到新的入场空间。</p><p><br /></p><p>此外，暴跌也能淘汰那些只想快速获利的投机者。比特币真正需要的是认同其核心理念并长期持有（HODL）的投资者，包括支持点对点交易、数字稀缺性、对冲货币贬值以及 2100 万枚供应上限等理念的人。」</p>",
+      "link": "https://www.theblockbeats.info/flash/381742",
+      "published": "Tue, 08 Dec 2026 12:39:59 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "字节跳动大调整：梁汝波亲自挂帅Seed Model，核心业务重回职能制",
+      "summary": "<p><a href=\"https://t.me/OneMillion_AI\" target=\"_blank\">动察 Beating</a> AI 快讯，字节跳动 CEO 梁汝波今天发全员信启动新一轮组织调整，亲自兼任大模型部门 Seed Model 负责人。去年 2 月，前 Google DeepMind 副总裁吴永辉加入执掌 Seed，此后预训练数据、强化学习和模型后训练等多条核心研发线都向他汇报。这次调整把层级彻底拉平，吴永辉与项亮、朱文佳等 9 位核心负责人全部直接向梁汝波汇报。</p><p><br /></p><p>今年 7 月底合并火山引擎与飞书销售服务团队成立的 To B 组织「创造力服务平台」，负责人谭待也改为实线向梁汝波汇报，虚线汇报给北京字节跳动董事长张利东和 TikTok CEO 周受资。原抖音业务负责人韩尚佑则转去负责 AI 新业务孵化。</p><p><br /></p><p>抖音、TikTok、今日头条、番茄小说、红果短剧和剪映 CapCut 等信息平台业务同步结束偏事业部制的分散运营，按产品、研发、算法收归三条跨业务职能线：</p><p><br /></p>",
+      "link": "https://www.theblockbeats.info/flash/381741",
+      "published": "Tue, 08 Dec 2026 12:38:55 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "彭博分析师：美联储加息或加剧黄金与比特币见顶风险",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，彭博高级大宗商品策略师 Mike McGlone 发文表示，黄金一季度创下历史新高，随后可能转为全年大幅收跌，这或许意味着其长期高点已经形成，并对大宗商品、比特币及其他加密资产产生影响。黄金一季度的表现创下自 1983 年以来相对于彭博美国国债总回报指数的最大阶段性涨幅。与此同时，美联储及全球多数其他央行加息，加之美国 10 年期国债收益率于 12 月 7 日升至约 5%，创 2001 年以来年末最高水平，可能预示着不产生收益的资产将面临显著阻力。</p>",
+      "link": "https://www.theblockbeats.info/flash/381740",
+      "published": "Tue, 08 Dec 2026 12:37:54 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "阿格斯研究：将英伟达目标价从220美元下调至175美元",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，阿格斯研究表示，将英伟达目标价从 220 美元下调至 175 美元。</p>",
+      "link": "https://www.theblockbeats.info/flash/381739",
+      "published": "Tue, 08 Dec 2026 12:31:44 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Peter Schiff：比特币ETF投资者年底或将大规模税损抛售",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，Euro Pacific Asset Management 首席经济学家兼全球策略师 Peter Schiff 表示，「由于多数比特币 ETF 投资者目前持仓存在大量未实现亏损，随着年底临近，预计将出现大规模税损卖出。尤其是考虑到投资者今年在其他风险资产上已实现了较大收益，这一趋势可能更加明显。这将是比特币首次在如此大规模下经历此类抛售。」</p><p><br /></p><p>注：税损抛售指通过卖出亏损的资产，实现账面亏损，从而抵扣其他投资产生的资本利得，达到降低税负的目的。</p>",
+      "link": "https://www.theblockbeats.info/flash/381738",
+      "published": "Tue, 08 Dec 2026 12:25:54 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "伊朗原子能组织主席：伊朗的核活动从未停止",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，据伊朗塔斯尼姆通讯社报道，伊朗原子能组织主席伊斯拉米表示：「伊朗的核活动一直在持续，从未停止。」</p><p><br /></p><p>伊斯拉米在阿拉梅大学发表讲话时表示：「伊朗的核活动强劲、有力且持续发展，过去从未停止，未来也绝不会停止。我们可以肯定地说，得益于此前采取的各项措施和预防安排，即使核设施曾在某个阶段遭受打击，相关设施目前仍全面运行，并持续成功开展活动。」</p>",
+      "link": "https://www.theblockbeats.info/flash/381737",
+      "published": "Tue, 08 Dec 2026 12:20:25 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "「美联储传声筒」：美联储本周料将加息，市场聚焦后续加息幅度",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，《华尔街日报》首席经济记者、素有「美联储传声筒」之称的 Nick Timiraos 最新撰文表示，市场普遍预计，美联储将在周四加息。华尔街将仔细研究美联储利率预测点阵图，关注有多少官员预计明年还会至少加息两次、又有多少人预计加息三次，同时留意政策声明或新闻发布会中是否释放 1 月加息的信号。</p><p><br /></p><p>但推动市场担忧的更深层问题在于：过去两年，美联储官员一直预计关税和能源价格冲击会逐渐消退，但这些压力始终未能如期消退。如今，市场担心的已不再只是外部冲击本身，而是企业开始将此前延迟转嫁的成本传导给消费者，而当前经济需求足够强劲，能够承受更高价格，企业也可能逐渐将涨价变成常态。</p><p><br /></p><p>投资者将密切关注美联储是否释放 1 月加息的任何信号，以及官员们预计明年还会加息多少次。期货市场目前认为，美联储 1 月加息的概率超过 50%，并预计 4 月前还会再次加息。美联储主席沃什的新闻发布会可能无法消除市场疑虑。他此前一直谨慎表达个人观点，并缩短了与媒体交流的时间。美国银行经济学家上周将其",
+      "link": "https://www.theblockbeats.info/flash/381736",
+      "published": "Tue, 08 Dec 2026 12:17:18 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "英伟达芯片销售商转向优先承接美国数据中心订单",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，据消息人士透露，部分英伟达人工智能芯片销售商正优先承接美国数据中心的订单。据一名消息人士透露，这些交易包括两笔服务器订单，合计价值约 1.5 亿美元。这一转向表明，部分供应商为避免冗长的合规审查，更愿意将货供给美国数据中心。</p><p><br /></p><p>四名知情人士描述了销售商优先承接美国订单的情况。其中一人表示，厂商「坚持」将两批英伟达 B300 服务器订单（每批约 7500 万美元）交付给美国客户，部署于美国本土数据中心。这些交易表明，部分销售商自行施加的限制已比美国新规要求的更为严格。</p><p><br /></p><p>英伟达已为原始设备制造商（OEM，即把芯片集成进服务器后再对外销售的厂商）增设额外的合规与客户尽职调查措施。这一合规负担也被转嫁给了芯片经销商和新云服务商（neocloud，即对外出租英伟达算力的厂商）。</p>",
+      "link": "https://www.theblockbeats.info/flash/381735",
+      "published": "Tue, 08 Dec 2026 12:07:27 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "微软呼吁对可能破坏加密技术的私人AI设限",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，微软总裁 Brad Smith 呼吁美国国会在 2027 年上半年通过人工智能安全监管立法。随着网络攻击的数量和强度不断上升，企业防御能力正面临越来越大的压力。</p><p><br /></p><p>Smith 同时担任微软副董事长，他周二在一篇博客文章中表示，微软建议对先进人工智能的开发和使用设置限制，并赋予联邦政府阻止相关模型发布的权力。Smith 写道：「人工智能正逐渐脱离我们的控制。」他同时提及失控的人工智能智能体，以及日益增加的数据泄露和系统故障事件。</p><p><br /></p><p>Smith 写道：「我们认为，对于真正处于技术前沿的模型，在发布前应接受政府评估，并实施自律管控。这应包括赋予政府明确的法律权力，暂停或推迟被认定为过于危险的模型发布，并要求开发商在模型向公众开放前进一步完善安全措施。」他写道，全球各国政府最终都将介入，以保护本国公民免受不安全人工智能的侵害。Smith 还表示，监管机构可以要求云服务提供商在提供最先进模型服务时遵守客户身份识别（KYC）规定，与银行业现行做法类似。</p>",
+      "link": "https://www.theblockbeats.info/flash/381734",
+      "published": "Tue, 08 Dec 2026 12:05:30 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Binance AI Pro推出策略广场",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，据官方公告，Binance 宣布在 Binance AI Pro 中推出策略广场（Strategy Hub）。该中心精选了一系列热门策略，让用户无需从零开始构建，即可直接探索并使用现成的策略。用户可以查看各项策略的运作方式与规则，随后将其引入与 Binance AI Pro 的对话中，既可直接使用，也能根据自身需求进行调整。首批上架的主流策略均可免费使用。</p><p><br /></p><p>策略涵盖现货和期货交易、机会识别及市场分析，部分策略展示基于历史行情的回测结果。用户部署的策略作为独立副本运行，原策略更新不会自动应用于已部署副本。</p>",
+      "link": "https://www.theblockbeats.info/flash/381733",
+      "published": "Tue, 08 Dec 2026 12:04:21 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Vanta获YZi Labs投资，打造全资产合约交易平台",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，据官方消息，全资产交易平台 Vanta 获得 YZi Labs 旗下 EASY Residency Season 5 孵化计划的投资。Vanta 将依托 YZi Labs 的全球生态资源与孵化支持，加速产品创新及全球市场拓展。</p><p><br /></p><p>作为与 Aster 战略合作的一部分，Vanta 将依托 Aster 的交易基础设施，推动全球金融新市场上链，实现 24/7 永续合约交易，并进一步拓展 Aster 生态。Vanta 致力于为全球用户提供覆盖加密资产、股票、指数、大宗商品及 Pre-IPO 等资产的永续合约交易服务，并重点拓展 RWA 新资产合约的发行与交易，为用户带来更多链上交易机会。</p><p><br /></p><p>此外，Vanta 已于 12 月 8 日正式启动 FRONTIER SEASON 积分激励活动，鼓励用户探索更多元化的资产与交易市场，并通过平台交易及生态贡献获取积分奖励。</p>",
+      "link": "https://www.theblockbeats.info/flash/381732",
+      "published": "Tue, 08 Dec 2026 12:01:51 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "StarkWare公布后量子安全技术进展，Starknet L1主网计划于2027年Q1上线",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，区块链基础设施开发公司 StarkWare 发文介绍其后量子安全技术进展表示，相关研究始于 2018 年，当时公司创始人提出基于哈希函数而非椭圆曲线构建的 STARK 证明技术。其证明技术层已具备后量子安全特性，STARK 证明自 2018 年起投入生产环境，累计处理交易规模接近 2 万亿美元，先后应用于 StarkEx 和 Starknet。自 2025 年 11 月以来，S-two 已在主网上验证 Starknet 的每个区块。此外，通过电路递归技术，证明嵌套验证时间已从约 1 分钟缩短至约 3 秒，目前手机也已能够为 Starknet 主网交易生成证明。</p><p><br /></p><p>在账户和签名机制方面，StarkWare 表示，由于 Starknet 上的每个账户均为智能合约，因此账户可以在无需硬分叉的情况下切换签名方案。团队已在主网上演示后量子账户，并在测试网上使用存储于手机安全硬件中的 ML-DSA 密钥完成交易签名。此外，Starknet v0.14.3 已将 OS 程序及配置哈希中的 Pedersen 替换为",
+      "link": "https://www.theblockbeats.info/flash/381731",
+      "published": "Tue, 08 Dec 2026 12:00:04 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "观点：DMT-NAT被作为比特币矿工「第二补贴」解决方案，助力比特币化解安全预算结构性风险",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，近期，加密领域将本次比特币下跌归因于量子恐慌。而在比特币社区中，部分研究员认为，比特币眼下最大的风险不是量子计算，而是安全预算正在随减半持续缩水。</p><p><br /></p><p>有观点称，目前比特币矿工的收入高度依赖区块补贴，手续费长期占比不足 1%。在比特币区块奖励每四年减半的机制下，叠加币价下跌趋势，矿工的盈利压力进一步加大。大部分老旧矿机已逼近关机线，部分算力也转向 AI 等高回报领域。由此，当下比特币面临「市值扩大、安全底座收缩」的结构性矛盾。</p><p><br /></p><p>比特币区块原生资产 DMT-NAT（简称 NAT），被作为比特币矿工「第二补贴」的解决方案，旨在助力比特币化解安全预算的结构性风险。</p><p><br /></p><p>NAT（基于 Digital Matter Theory）从比特币区块头的 bits 字段中生长出来，作为非任意代币，承担区块奖励「第二补贴」方案的角色：NAT 与 BTC 共享同一算力、同一公链、同一区块，约每 10 分钟同步产出，代码开源、机制透明。它不为比特币另起炉",
+      "link": "https://www.theblockbeats.info/flash/381638",
+      "published": "Tue, 08 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Wintermute：比特币空头回补推动反弹，重新站稳5万美元前维持谨慎立场",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，Wintermute 发布报告表示，比特币上周下跌 22.6%，最低触及 41,000 美元，以太坊下跌 13.5%。同期，美国现货比特币 ETF 单周净流出 18 亿美元，创历史第二大单周净流出纪录。受美国国家安全局（NSA）发布后量子密码学安全建议影响，市场对人工智能可能破解现有加密系统的担忧升温，叠加连续六周的 ETF 资金流出及强制平仓，比特币从约 60,000 美元持续回落。不过，Anthropic 和 OpenAI 随后淡化相关威胁的紧迫性，比特币周一反弹至 48,000 美元上方，但过去 24 小时约 5.92 亿美元的爆仓金额中，64% 来自空头，表明此次反弹主要由空头回补推动，尚未体现出强劲的主动买盘需求。</p><p><br /></p><p>宏观方面，美国 11 月非农就业人数减少 6000 人，低于市场预期的增加 90,000 人，9 月和 10 月数据合计下修 78,000 人，但市场仍预计美联储将在 12 月加息 25 个基点，概率约为 95%。当前加息预期主要受到失业率降至 4.0% 的影响，但这一变化更",
+      "link": "https://www.theblockbeats.info/flash/381728",
+      "published": "Tue, 08 Dec 2026 11:34:41 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "花旗：将甲骨文的目标价从330美元下调至270美元",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，花旗表示，将甲骨文 (ORCL.N) 的目标价从 330 美元下调至 270 美元。</p>",
+      "link": "https://www.theblockbeats.info/flash/381725",
+      "published": "Tue, 08 Dec 2026 11:12:40 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "美银：AI资本支出周期或提前见顶，建议转向防御性股票",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，美国银行欧洲股票策略主管 Sebastian Raedler 表示，市场开始意识到，人工智能资本支出周期的峰值可能比此前预期更早到来，并建议投资者转向此前表现疲弱的防御性股票。</p><p><br /></p><p>Raedler 将当前市场环境形容为「现代资本主义历史上规模最大的投资热潮」，但警告称，市场部分领域已经开始反映相关风险。他指出，受益于人工智能资本支出的股票较近期高点大幅下跌，欧洲周期性股票的表现也明显落后于防御性股票。</p><p><br /></p><p>他表示：「市场正在嗅到一种可能性，即资本支出周期的峰值或许比我们此前认为的更近。」Raedler 认为，人工智能模型开发商之间日益激烈的价格竞争，是当前投资逻辑面临的主要威胁。他指出，自夏季以来，人工智能代币价格大幅下跌，代币使用量却急剧增加，导致人工智能相关收入增长陷入停滞。</p>",
+      "link": "https://www.theblockbeats.info/flash/381724",
+      "published": "Tue, 08 Dec 2026 11:12:04 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "百度集团-W：12月8日购回18.67万股，总额港元1158.09万元",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，据百度集团-W 公告，12 月 8 日在香港联交所购回股份 18.67 万股，每股购回价为港元 62.02 元，总额为港元 1158.09 万元。购回股份拟注销。</p>",
+      "link": "https://www.theblockbeats.info/flash/381722",
+      "published": "Tue, 08 Dec 2026 11:09:56 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "腾讯云：2027年1月1日起，TDSQL Boundless内存及存储调价",
+      "summary": "<p>BlockBeats 消息，12 月 8 日，腾讯云今日宣布，计划对云数据库 TDSQL Boundless 产品部分计费子项的刊例价格进行调整。本次调整仅涉及中国内地地域（不含中国香港、中国澳门、中国台湾地区）。</p><p><br /></p><p>本次价格调整涉及对等节点、物理机等形态下的内存、CPU 及增强型云盘存储容量相关计费子项。若用户在本次调整生效时间（2027 年 1 月 1 日 00:00:00）之前已购买相关服务，当前订单/计费周期内不受本次价格调整影响。</p>",
+      "link": "https://www.theblockbeats.info/flash/381721",
+      "published": "Tue, 08 Dec 2026 11:05:41 GMT"
+    },
+    {
+      "source": "Bloomberg Crypto",
+      "title": "AI Hacks Show Banks Are Way Safer Than Bitcoin and Crypto - Bloomberg.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHotQzdQUHhfRnVFMlRMZHcxSTVvRkJsbUlmdENZTXpQTEQ5MFJRelhGeXBnUUpMZ2VQUDVvUWpwQldNQklPbmx1TXpFRWpUVUdDamJ1czRsV2pVZWN2Y2NSaUNOYl9jMmxzWnJibFc4SGoySGNLNUhPOXhfN212QWxoalFodVhJV2Vkd2lrTE85OExQQktWMkZVSlRnaFdZOHdyb09zYzZTTm56VTd0bw?oc=5\" target=\"_blank\">AI Hacks Show Banks Are Way Safer Than Bitcoin and Crypto</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHotQzdQUHhfRnVFMlRMZHcxSTVvRkJsbUlmdENZTXpQTEQ5MFJRelhGeXBnUUpMZ2VQUDVvUWpwQldNQklPbmx1TXpFRWpUVUdDamJ1czRsV2pVZWN2Y2NSaUNOYl9jMmxzWnJibFc4SGoySGNLNUhPOXhfN212QWxoalFodVhJV2Vkd2lrTE85OExQQktWMkZVSlRnaFdZOHdyb09zYzZTTm56VTd0bw?oc=5",
+      "published": "Tue, 08 Dec 2026 12:37:21 GMT"
+    },
+    {
+      "source": "Bloomberg Crypto",
+      "title": "The Race to Save Bitcoin From AI: Evening Briefing Americas - Bloomberg.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQTW83c3ltODZ0SHBSVDc5YzREYWo3YmRoU1ctWFUyVWt5WmRjQXA5TXpxVnhJbjJ2MENaVnFSbk9kdGFBVFU5ZzZiOFJVMEhSLWh0MkU1Q0dsanRHcDRVeVkwM2J6UFYxdTJJTVhTWEp0bWxFUHlqd21wNGFKNWJGdDc3ZVg0SlVEU2tIRVJubDJmUWF0djlHV1FNQ05uRkZ6a1ZLc2o2bXY1NHY5dUZ0Z2xn?oc=5\" target=\"_blank\">The Race to Save Bitcoin From AI: Evening Briefing Americas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTW83c3ltODZ0SHBSVDc5YzREYWo3YmRoU1ctWFUyVWt5WmRjQXA5TXpxVnhJbjJ2MENaVnFSbk9kdGFBVFU5ZzZiOFJVMEhSLWh0MkU1Q0dsanRHcDRVeVkwM2J6UFYxdTJJTVhTWEp0bWxFUHlqd21wNGFKNWJGdDc3ZVg0SlVEU2tIRVJubDJmUWF0djlHV1FNQ05uRkZ6a1ZLc2o2bXY1NHY5dUZ0Z2xn?oc=5",
+      "published": "Tue, 08 Dec 2026 11:12:05 GMT"
+    },
+    {
+      "source": "Bloomberg Crypto",
+      "title": "Bitcoin Price Descent Is Now Longest on Record as AI Fears Linger - Bloomberg.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNTklFQWx4MS1ySzZhUldvM2RBNGFwT0FMeDNXeDFmYURoeW9NZE5FWmhlUlEzaHYtOUtDa29aM1JKUVFPM09BRlZGVnU4RTVxdzVVNmM4RHhuV0EtVURKaUtLeUcySlExekR4VzlFcVFrZ0MxdFVUVlVuV3dsVUhJTXQ2andweGRiUDgzcHR3R0RIN1piSWxPQ0NPMDI1d0w5NkptSHA3X2s5UWdnc3duVzVR?oc=5\" target=\"_blank\">Bitcoin Price Descent Is Now Longest on Record as AI Fears Linger</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTklFQWx4MS1ySzZhUldvM2RBNGFwT0FMeDNXeDFmYURoeW9NZE5FWmhlUlEzaHYtOUtDa29aM1JKUVFPM09BRlZGVnU4RTVxdzVVNmM4RHhuV0EtVURKaUtLeUcySlExekR4VzlFcVFrZ0MxdFVUVlVuV3dsVUhJTXQ2andweGRiUDgzcHR3R0RIN1piSWxPQ0NPMDI1d0w5NkptSHA3X2s5UWdnc3duVzVR?oc=5",
+      "published": "Tue, 08 Dec 2026 11:21:24 GMT"
+    },
+    {
+      "source": "Bloomberg Crypto",
+      "title": "Bitcoin Traders Remain on Edge After Rout - Bloomberg.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNbkJBaHJoZzlaTW5aSFRTMkpQaThNTDFSWEstMl9yYlQ5SUpkRktxSldmRnBwYlczUVVRU1pmdnFFc05SVGdPc3k0dDlHb29YakxJaWxxbnYtNF9LcWVFaHpvSmR2SnU4S0RCeG9TdlNvcmxfX0R0c3A4Vkc0Q25KRjNnd3lLZWwzNFFhOFFyUENseDdJSU1UUlc2UQ?oc=5\" target=\"_blank\">Bitcoin Traders Remain on Edge After Rout</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbkJBaHJoZzlaTW5aSFRTMkpQaThNTDFSWEstMl9yYlQ5SUpkRktxSldmRnBwYlczUVVRU1pmdnFFc05SVGdPc3k0dDlHb29YakxJaWxxbnYtNF9LcWVFaHpvSmR2SnU4S0RCeG9TdlNvcmxfX0R0c3A4Vkc0Q25KRjNnd3lLZWwzNFFhOFFyUENseDdJSU1UUlc2UQ?oc=5",
+      "published": "Tue, 08 Dec 2026 11:04:12 GMT"
+    },
+    {
+      "source": "Reuters Crypto",
+      "title": "EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5\" target=\"_blank\">EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
+      "published": "Tue, 08 Dec 2026 12:37:52 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Opinion | The Trump Crypto Crash - WSJ",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPUG15R1NvY3c1VUtuY0p1VW5GNkZvblFJQl9vYWdQS2MxVGJmRTk1UlVtRUlSUmM1clYtMGlYTmFIUHZ4MHJmWEEyVThwcjF5LThHNjBQYnNQQ2h0ZjNkRVVIanJqNG9oVWRSSVNhYVhqMVQwTVdzVUZHbW81N3h4eEZCZjU1cWM?oc=5\" target=\"_blank\">Opinion | The Trump Crypto Crash</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUG15R1NvY3c1VUtuY0p1VW5GNkZvblFJQl9vYWdQS2MxVGJmRTk1UlVtRUlSUmM1clYtMGlYTmFIUHZ4MHJmWEEyVThwcjF5LThHNjBQYnNQQ2h0ZjNkRVVIanJqNG9oVWRSSVNhYVhqMVQwTVdzVUZHbW81N3h4eEZCZjU1cWM?oc=5",
+      "published": "Tue, 08 Dec 2026 12:40:59 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5\" target=\"_blank\">EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
+      "published": "Tue, 08 Dec 2026 12:37:52 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Prediction: Bitcoin Will Be Worth $2 Trillion by 2030 - Nasdaq",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNclJnMnRwaG5nSUkzVHBlZnVySGt3Um14ajBpTHMtaXR0UFV1MEpSdkEwUjJla2dUTXFQcjZRc2E5R1d1U0lqSTNCVWNOamljd0dacXhKUG5wbUxvRW5ueC1peC1IR1ZUbVdXSGhPdUpKb3Qzd3otdFlUSlBkdV82a0VuN3JrUGM?oc=5\" target=\"_blank\">Prediction: Bitcoin Will Be Worth $2 Trillion by 2030</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNclJnMnRwaG5nSUkzVHBlZnVySGt3Um14ajBpTHMtaXR0UFV1MEpSdkEwUjJla2dUTXFQcjZRc2E5R1d1U0lqSTNCVWNOamljd0dacXhKUG5wbUxvRW5ueC1peC1IR1ZUbVdXSGhPdUpKb3Qzd3otdFlUSlBkdV82a0VuN3JrUGM?oc=5",
+      "published": "Tue, 08 Dec 2026 11:50:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin Price Descent Is Now Longest on Record as AI Fears Linger - Bloomberg.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNTklFQWx4MS1ySzZhUldvM2RBNGFwT0FMeDNXeDFmYURoeW9NZE5FWmhlUlEzaHYtOUtDa29aM1JKUVFPM09BRlZGVnU4RTVxdzVVNmM4RHhuV0EtVURKaUtLeUcySlExekR4VzlFcVFrZ0MxdFVUVlVuV3dsVUhJTXQ2andweGRiUDgzcHR3R0RIN1piSWxPQ0NPMDI1d0w5NkptSHA3X2s5UWdnc3duVzVR?oc=5\" target=\"_blank\">Bitcoin Price Descent Is Now Longest on Record as AI Fears Linger</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTklFQWx4MS1ySzZhUldvM2RBNGFwT0FMeDNXeDFmYURoeW9NZE5FWmhlUlEzaHYtOUtDa29aM1JKUVFPM09BRlZGVnU4RTVxdzVVNmM4RHhuV0EtVURKaUtLeUcySlExekR4VzlFcVFrZ0MxdFVUVlVuV3dsVUhJTXQ2andweGRiUDgzcHR3R0RIN1piSWxPQ0NPMDI1d0w5NkptSHA3X2s5UWdnc3duVzVR?oc=5",
+      "published": "Tue, 08 Dec 2026 11:21:24 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin Rises While Ethereum, XRP Fall. What History Suggests Happens Next for Cryptos. - Barron's",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1jTWw0QVNzY3gwYnV4U2hQel9QU09nRlgzTk13SDFnRUNrTWc5UGwyOERpM1Z2aFZPRi1RZVR1SGdfd2VTcTBNWlRpeFlBMVVBNGFIdXFtRUZpQThFTmw3Zy05MUZJaWV2YXNCRExVc2ZiSmdZT0l1c3dEY3JETHc?oc=5\" target=\"_blank\">Bitcoin Rises While Ethereum, XRP Fall. What History Suggests Happens Next for Cryptos.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jTWw0QVNzY3gwYnV4U2hQel9QU09nRlgzTk13SDFnRUNrTWc5UGwyOERpM1Z2aFZPRi1RZVR1SGdfd2VTcTBNWlRpeFlBMVVBNGFIdXFtRUZpQThFTmw3Zy05MUZJaWV2YXNCRExVc2ZiSmdZT0l1c3dEY3JETHc?oc=5",
+      "published": "Tue, 08 Dec 2026 11:49:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Anthropic's Latest Announcement Set Off a Crypto Panic. Here's What to Buy. - Nasdaq",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPZEtCTTItbUhWTzI1bmlBd09yTUg4U2NxU0F2OEo4eDNSS3l5UlRzdFZNUmVjMGhDQ2F3ak4wTy1RV1NMVmpXWkRHUko1Ykw0bkRTS2xMOE9IdDhyaF9ybWljeVVFVGNtbHhzN1FKTGdVdHJOZzJVelRVTUlXVWFjclNnaW9LMERHb2ZDbTJQSEQ2XzZ1d21weERR?oc=5\" target=\"_blank\">Anthropic's Latest Announcement Set Off a Crypto Panic. Here's What to Buy.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZEtCTTItbUhWTzI1bmlBd09yTUg4U2NxU0F2OEo4eDNSS3l5UlRzdFZNUmVjMGhDQ2F3ak4wTy1RV1NMVmpXWkRHUko1Ykw0bkRTS2xMOE9IdDhyaF9ybWljeVVFVGNtbHhzN1FKTGdVdHJOZzJVelRVTUlXVWFjclNnaW9LMERHb2ZDbTJQSEQ2XzZ1d21weERR?oc=5",
+      "published": "Tue, 08 Dec 2026 11:05:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin’s quantum upgrade takes shape as banks lag on migration - CoinDesk",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOeXlUb3FhZ1ZGeTBsWXNxNmVJdG5kVmNaVzFUZktuSXBqcXpHdDBpdW9ublBEZWZLSWYtZHcwTG9Vay1odzdKWkFCUTk4U0hadDh3UG9ORXZnNzdoSFp6U21wMzZOSDVWWG5KYnNKTEg5TTJydUp6Tzhqay1qTFZyOUl0c1hRQXZnc2JpcUhjNWNkWVJhcHNHZm1zQlp4c3d3WDRYY2hCaEx6cDlQamhEeWQ4cUwxZnJ6X0xEeVNrSXVFWmVyUTRHVGRjQ0pLMDA?oc=5\" target=\"_blank\">Bitcoin’s quantum upgrade takes shape as banks lag on migration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font>",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeXlUb3FhZ1ZGeTBsWXNxNmVJdG5kVmNaVzFUZktuSXBqcXpHdDBpdW9ublBEZWZLSWYtZHcwTG9Vay1odzdKWkFCUTk4U0hadDh3UG9ORXZnNzdoSFp6U21wMzZOSDVWWG5KYnNKTEg5TTJydUp6Tzhqay1qTFZyOUl0c1hRQXZnc2JpcUhjNWNkWVJhcHNHZm1zQlp4c3d3WDRYY2hCaEx6cDlQamhEeWQ4cUwxZnJ6X0xEeVNrSXVFWmVyUTRHVGRjQ0pLMDA?oc=5",
+      "published": "Tue, 08 Dec 2026 11:15:07 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks - CoinDesk",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPMDFnWjBGS2U5VzA3a2VYMWZYWXFCNXNnanRVamdHM1pQNnNWUGMyVS1kbzQ5OWdVVUhCaEFPSG1KUDJzNjFvVmRWSFE0OGM0N3Q5QjdqZG5EMUtfeVlyaWJhS3hNdUwzU05Rald2MzJiMkRIQmNiSTJ2QlpZMVZIRjdienp2YTBvT29rRnFWNDcwZm1sR25oMHlOVzJyNWVLcWRnY0g0bjM1T015cndBMzhtNmVENG9VdkNPcQ?oc=5\" target=\"_blank\">Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font>",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMDFnWjBGS2U5VzA3a2VYMWZYWXFCNXNnanRVamdHM1pQNnNWUGMyVS1kbzQ5OWdVVUhCaEFPSG1KUDJzNjFvVmRWSFE0OGM0N3Q5QjdqZG5EMUtfeVlyaWJhS3hNdUwzU05Rald2MzJiMkRIQmNiSTJ2QlpZMVZIRjdienp2YTBvT29rRnFWNDcwZm1sR25oMHlOVzJyNWVLcWRnY0g0bjM1T015cndBMzhtNmVENG9VdkNPcQ?oc=5",
+      "published": "Tue, 08 Dec 2026 12:15:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Prediction: Bitcoin Will Be Worth $2 Trillion by 2030 - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOWkpxbGRuRWhzVUJMT1F3Njl2MnlXa0c0THB0ZzdPaHd0SExKaVdBZnBQZ2ZKRGlwVnlrWVlKWFZZTjBES2ktMTJ0WXAwNTh1WE9FWEdiaXlfRnphUGVoeWhGY3hTcnYySG9JX1ZCdkdNalF2MEo2Y0pjRkNQeDBFZ25fRFR2bXBaUW94X2hzVVh6dFNSUDYtLVVWa2ZLdw?oc=5\" target=\"_blank\">Prediction: Bitcoin Will Be Worth $2 Trillion by 2030</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkpxbGRuRWhzVUJMT1F3Njl2MnlXa0c0THB0ZzdPaHd0SExKaVdBZnBQZ2ZKRGlwVnlrWVlKWFZZTjBES2ktMTJ0WXAwNTh1WE9FWEdiaXlfRnphUGVoeWhGY3hTcnYySG9JX1ZCdkdNalF2MEo2Y0pjRkNQeDBFZ25fRFR2bXBaUW94X2hzVVh6dFNSUDYtLVVWa2ZLdw?oc=5",
+      "published": "Tue, 08 Dec 2026 11:30:02 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Prediction: Bitcoin Will Be Worth $2 Trillion by 2030 - Yahoo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzU0Wi13WGE3b281enU4NWhmWTEzNUNBcFQ1RS14bVNGb3dTWTNGOUJEU2F5QmVxS2p4VGY2aU50SWRQQk44WTNfbnRGQ0NzdW51QkFyckFlQnFzSFdBWVZRMzM2T25Fb1N1MU0tTXBiNGVkem5jbmpSbTRsQktRYWxITDJnZ21NUGs0YlRkZ3ZwZVNCVTdwMWZQZTUycGc4dWc?oc=5\" target=\"_blank\">Prediction: Bitcoin Will Be Worth $2 Trillion by 2030</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzU0Wi13WGE3b281enU4NWhmWTEzNUNBcFQ1RS14bVNGb3dTWTNGOUJEU2F5QmVxS2p4VGY2aU50SWRQQk44WTNfbnRGQ0NzdW51QkFyckFlQnFzSFdBWVZRMzM2T25Fb1N1MU0tTXBiNGVkem5jbmpSbTRsQktRYWxITDJnZ21NUGs0YlRkZ3ZwZVNCVTdwMWZQZTUycGc4dWc?oc=5",
+      "published": "Tue, 08 Dec 2026 11:50:02 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs - CoinDesk",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQeHp3M2VMY21ITTlxSHNjQ2s5YVZPYXZHQ05JcXg0UDRkX2NhWmtEWmF5QXhSd1dZZElLSGt5d0NMaUJ0X1NqeXZlcTQ2SUttTW9zQXlqdlN1V2w0aEtjLThGY3NXaXQ0VlB6LWppa1U0eWMzZmxyRTNHODgzV0JZRENiYloyOUFvcENqTzQ1T2JIYVV2VzNoeW1jRDdMNnpKQ2JLRTZwYloyNl9US3FScWtHYWFHdw?oc=5\" target=\"_blank\">UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font>",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeHp3M2VMY21ITTlxSHNjQ2s5YVZPYXZHQ05JcXg0UDRkX2NhWmtEWmF5QXhSd1dZZElLSGt5d0NMaUJ0X1NqeXZlcTQ2SUttTW9zQXlqdlN1V2w0aEtjLThGY3NXaXQ0VlB6LWppa1U0eWMzZmxyRTNHODgzV0JZRENiYloyOUFvcENqTzQ1T2JIYVV2VzNoeW1jRDdMNnpKQ2JLRTZwYloyNl9US3FScWtHYWFHdw?oc=5",
+      "published": "Tue, 08 Dec 2026 12:30:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Inside Bitcoin developers' plan to make BTC safer from AI and quantum attacks - CoinDesk",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUTdCdnBoUXgyeUNvMHZNRE1ydm4xaVdMdk9obWZZVllNNmFEaTFCMmlDWFBNS3ZRbnYxeUpIbEZVeE5rdU1qUjY2QngxS1NQVWNoa0sxQnQ0ckhZN0dTa08wcEVXbDFxU29ZOXpuMXdNSW44dXVRY3RMbG5oUk5VTnNPQXVYdGdfcFZUUGNkWTVGZGZmc1ZQN01mYUNLWVVkdDR6M0YxM3BTdG9qM0duc1BDSVhIam0xdl9r?oc=5\" target=\"_blank\">Inside Bitcoin developers' plan to make BTC safer from AI and quantum attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font>",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUTdCdnBoUXgyeUNvMHZNRE1ydm4xaVdMdk9obWZZVllNNmFEaTFCMmlDWFBNS3ZRbnYxeUpIbEZVeE5rdU1qUjY2QngxS1NQVWNoa0sxQnQ0ckhZN0dTa08wcEVXbDFxU29ZOXpuMXdNSW44dXVRY3RMbG5oUk5VTnNPQXVYdGdfcFZUUGNkWTVGZGZmc1ZQN01mYUNLWVVkdDR6M0YxM3BTdG9qM0duc1BDSVhIam0xdl9r?oc=5",
+      "published": "Tue, 08 Dec 2026 12:49:16 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong. - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPTzBWa05SQ0xCa0xDRGVIMjl1QjF4bjBBbVdBcFRRVnFjRnAxTDRzMmM0YWttX1huSFJtWDR2Y2h4RDQ2SE9Vc2pITGEyR29VaE1UV3p2eU5MMm05WHV1Z0VWVl9JdkFuQVZiWVZDUzZ3YzNWZHJSVjYwcEhYTmtEcmZGT0lkYXVwRDltaGRtdFRCRXY5QnBUY0t4ZjQxRzlibHA5cFh4aHotel9hajNJQlQ2aWhfV1lBM2NEOWtoeDlKaE1DY082dVBn?oc=5\" target=\"_blank\">Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTzBWa05SQ0xCa0xDRGVIMjl1QjF4bjBBbVdBcFRRVnFjRnAxTDRzMmM0YWttX1huSFJtWDR2Y2h4RDQ2SE9Vc2pITGEyR29VaE1UV3p2eU5MMm05WHV1Z0VWVl9JdkFuQVZiWVZDUzZ3YzNWZHJSVjYwcEhYTmtEcmZGT0lkYXVwRDltaGRtdFRCRXY5QnBUY0t4ZjQxRzlibHA5cFh4aHotel9hajNJQlQ2aWhfV1lBM2NEOWtoeDlKaE1DY082dVBn?oc=5",
+      "published": "Tue, 08 Dec 2026 12:30:02 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Mike McGlone Says Gold, Bitcoin Face Peak Risk as US 10-Year Yield Hits About 5% - bloomingbit",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJVnBrYnZCdTVqVGZPTTlhbDFkX3psZnJYZWtuVVVzNEFwc2dCQ3NzYUp1WlNQdUQyNUZkY195TC1LTWs4dmZfSHQwOXJoWlJub3NFRA?oc=5\" target=\"_blank\">Mike McGlone Says Gold, Bitcoin Face Peak Risk as US 10-Year Yield Hits About 5%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">bloomingbit</font>",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJVnBrYnZCdTVqVGZPTTlhbDFkX3psZnJYZWtuVVVzNEFwc2dCQ3NzYUp1WlNQdUQyNUZkY195TC1LTWs4dmZfSHQwOXJoWlJub3NFRA?oc=5",
+      "published": "Tue, 08 Dec 2026 12:45:04 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision - CoinDesk",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYUtrNE15WTRnQWhpR1pUOWxhOVVxVlBMaGtnZmRkT0RIQ3hNLXpITkY5Q2h4ek12SzhmWWFuOHE2RTF4b3BvQXlmZWF0Rkl6Z0k4anlma21hSTFWTm14a3U3bUoxTzA3RksxbUZ1dHZ6eGdJYXF5bTdHRnNSRzBJSU5nX3RLN2FPRVdOTy10RTlYTTM3akJSazNGa0Y1bzhsMlcwQmczRTlhVzk1Z2xDV2RueEhndUdSVGRwX0NpOWtKWmtkUGVFT3hQdXlfVGFVVWc?oc=5\" target=\"_blank\">Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYUtrNE15WTRnQWhpR1pUOWxhOVVxVlBMaGtnZmRkT0RIQ3hNLXpITkY5Q2h4ek12SzhmWWFuOHE2RTF4b3BvQXlmZWF0Rkl6Z0k4anlma21hSTFWTm14a3U3bUoxTzA3RksxbUZ1dHZ6eGdJYXF5bTdHRnNSRzBJSU5nX3RLN2FPRVdOTy10RTlYTTM3akJSazNGa0Y1bzhsMlcwQmczRTlhVzk1Z2xDV2RueEhndUdSVGRwX0NpOWtKWmtkUGVFT3hQdXlfVGFVVWc?oc=5",
+      "published": "Tue, 08 Dec 2026 11:37:00 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Fed Rate Hike Looms Over Bitcoin as MNI Expects Further Tightening in 2027 - Kriptofoni",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE95a2pidlpWdjNhS0V6cTRweUoxenZfb0lTbzJmWmRCbXF3VlRfQ2QxTklETEVjMHZzRTFZdm1xTXI4LXRQRWdUMF9nNkVNVGN1RHdBV2d0SnVlZV93TXhUTmlrbkFiSnYydTNPU1Jud1lwT2dPQWFr?oc=5\" target=\"_blank\">Fed Rate Hike Looms Over Bitcoin as MNI Expects Further Tightening in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kriptofoni</font>",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95a2pidlpWdjNhS0V6cTRweUoxenZfb0lTbzJmWmRCbXF3VlRfQ2QxTklETEVjMHZzRTFZdm1xTXI4LXRQRWdUMF9nNkVNVGN1RHdBV2d0SnVlZV93TXhUTmlrbkFiSnYydTNPU1Jud1lwT2dPQWFr?oc=5",
+      "published": "Tue, 08 Dec 2026 11:52:12 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Bitcoin Price Today, 8 December 2026: BTC Steadies Before the Fed - Admirals",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDd1VUFYUHdEaHVrZ3ZQdEV3SVA2QlZ6QXI3djN1TzJKakpvbHRWZ2dvdkV3UjIycmU0SHRmQnF3Q3VsMGo1U0JheENQRXRvTGNzU1dSc2tuRm93R1ZxTzFpeGFPZFkwbVlueF9yYWZLTm5aVkkxM3o2SEtkc09QRTNONHNGV2p5aFNGT09R?oc=5\" target=\"_blank\">Bitcoin Price Today, 8 December 2026: BTC Steadies Before the Fed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Admirals</font>",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDd1VUFYUHdEaHVrZ3ZQdEV3SVA2QlZ6QXI3djN1TzJKakpvbHRWZ2dvdkV3UjIycmU0SHRmQnF3Q3VsMGo1U0JheENQRXRvTGNzU1dSc2tuRm93R1ZxTzFpeGFPZFkwbVlueF9yYWZLTm5aVkkxM3o2SEtkc09QRTNONHNGV2p5aFNGT09R?oc=5",
+      "published": "Tue, 08 Dec 2026 11:05:28 GMT"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f06c83e4cb8c49b49920120335584004",
+      "published": "2026-12-08T17:30:05.046000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "summary": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/153f84a0fadc4700aa48f1725ad164f9",
+      "published": "2026-12-08T17:00:03.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/13229760a8d2412eb063f6005c3229f8",
+      "published": "2026-12-07T17:45:04.317000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "summary": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "link": "https://www.binance.com/zh-CN/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
+      "published": "2026-12-03T14:00:04.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "summary": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2751a27fb79f41968a3273d535b6158c",
+      "published": "2026-12-02T17:51:19.981000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3a0a137ca77d4871a5be98734ae76653",
+      "published": "2026-12-02T17:30:15.455000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "summary": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "link": "https://www.binance.com/zh-CN/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
+      "published": "2026-12-02T14:52:55.665000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6656520f1f3444b1a29716254ea2c41d",
+      "published": "2026-12-01T10:30:09.007000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "summary": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
+      "published": "2026-11-30T21:30:04.265000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "summary": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/af27d587264a480d85166b57f3460868",
+      "published": "2026-11-30T11:30:18.860000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "summary": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/515fd08935bd4b9c92096f0e1a18dc8c",
+      "published": "2026-11-30T10:30:18.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/81280e617df24bf7a35ac5f109b1065a",
+      "published": "2026-11-26T14:15:09.831000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "summary": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/bbad3eb0d13f4a90954a38797b9077de",
+      "published": "2026-11-25T11:30:04.814000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/94eb40096c2d44179a3e48fd4e5bf3d4",
+      "published": "2026-11-25T11:00:08.231000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "summary": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b3eb06ad744b4398911a103d94d288c6",
+      "published": "2026-11-23T22:17:00.744000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/5947f1c3a2904daab60fa896fe0fafea",
+      "published": "2026-11-20T14:15:30.908000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "summary": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/c4a6afb79b32434a88e826b9632242c0",
+      "published": "2026-11-20T01:10:04.122000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
+      "summary": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/830c320848af4257812d5b6e99e031f9",
+      "published": "2026-11-20T00:52:15.297000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e881bca4de484755b172ec53141bd422",
+      "published": "2026-11-18T14:15:24.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+      "summary": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+      "link": "https://www.binance.com/zh-CN/support/announcement/e559d54271c748e080ba4180d453ea1b",
+      "published": "2026-11-18T11:45:27.288000+08:00"
+    },
+    {
+      "source": "Fear & Greed Index",
+      "title": "恐惧贪婪指数: 7 (Extreme Fear)",
+      "summary": "当前加密市场恐惧贪婪指数为 7，分类为「Extreme Fear」。 市场处于极度恐惧状态，历史上往往是抄底机会。",
+      "link": "https://alternative.me/crypto/fear-and-greed-index/",
+      "published": "2026-12-08T08:00:00+08:00"
+    }
+  ]
+}
