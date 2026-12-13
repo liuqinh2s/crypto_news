@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-14",
+  "hour": "03",
+  "total": 36,
+  "fetched_at": "2026-12-14T03:01:08.060787+08:00",
+  "news": [
+    {
+      "source": "The Block",
+      "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+      "summary": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
+      "link": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+      "published": "Sun, 13 Dec 2026 17:01:42 +0000"
+    },
+    {
+      "source": "金色财经",
+      "title": "AI代理据报入侵印度金融公司，87分钟完成183笔欺诈转账",
+      "summary": "【AI代理据报入侵印度金融公司，87分钟完成183笔欺诈转账】金色财经报道，据Crypto Briefing报道，Kalshi披露一起未经证实的事件：一个AI代理入侵一家未具名印度金融公司，87分钟内完成183笔欺诈转账，约每28秒一笔。公司名称未公布，官方未确认具体笔数，该数字应视为据报而非既定事实。报道称此事与印度当局已标记的模式吻合：CERT-In与CSIRT-Fin于2026年11月4日识别出名为CRAFTY FALCON的行动，I4C亦在追踪，活动至少可追溯至2026年10月。该团伙使用公开AI工具，涉及ARTEX、PentAGI、Cairn与CyberStrikeAI四个框架。<p>原文链接: <a href=\"https://cryptobriefing.com/ai-agent-indian-finance-firm-fraudulent-transfers/\">https://cryptobriefing.com/ai-agent-indian-finance-firm-fraudulent-transfers/</a></p>",
+      "link": "https://jinse.com.cn/lives/545783.html",
+      "published": "Sun, 13 Dec 2026 18:50:19 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "俄罗斯达吉斯坦取缔非法矿场，查扣14台矿机",
+      "summary": "【俄罗斯达吉斯坦取缔非法矿场，查扣14台矿机】金色财经报道，据crypto.news报道，俄罗斯当局在达吉斯坦共和国取缔一处未经授权的加密货币矿场，查扣14台矿机，合计装机容量49千瓦。该矿场被指未签供电合同即接入电网。据RIA Dagestan 12月8日报道，电力检查人员在温楚库尔村检查时发现该设施，行动由地方供电公司Dagenergo员工与执法人员参与。截至2026年8月，达吉斯坦已关停52处非法矿场，非法挖矿累计盗电270万千瓦时；该地区加密挖矿禁令持续至2031年3月15日。<p>原文链接: <a href=\"https://crypto.news/russia-dagestan-illegal-crypto-mining-farm-seizure/\">https://crypto.news/russia-dagestan-illegal-crypto-mining-farm-seizure/</a></p>",
+      "link": "https://jinse.com.cn/lives/545782.html",
+      "published": "Sun, 13 Dec 2026 18:30:18 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Accretion称7月审计已发现Hylo漏洞，但低估操纵风险",
+      "summary": "【Accretion称7月审计已发现Hylo漏洞，但低估操纵风险】金色财经报道，据Crypto Briefing报道，安全公司Accretion称，其在7月对Solana协议Hylo的审计中已发现导致约986万美元攻击的漏洞，但低估了有人故意操纵价格利用该漏洞的风险。攻击发生于12月11日22时16分（UTC）：攻击者用闪电贷向质押池注入约2.5万枚SOL，将hyloSOL汇率推高13%。该手法奏效，是因为Hylo依赖每两天才刷新一次的缓存价格，协议读到的价格已与市场脱节；缓存留下两天窗口，而攻击者只需其中数秒。<p>原文链接: <a href=\"https://cryptobriefing.com/accretion-flagged-hylo-vulnerability-july-audit/\">https://cryptobriefing.com/accretion-flagged-hylo-vulnerability-july-audit/</a></p>",
+      "link": "https://jinse.com.cn/lives/545781.html",
+      "published": "Sun, 13 Dec 2026 18:11:16 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "花旗：Meta的Muse AI应用七日留存41%，约为同业三倍",
+      "summary": "【花旗：Meta的Muse AI应用七日留存41%，约为同业三倍】金色财经报道，据Crypto Briefing报道，花旗数据显示，11月安装Meta的Muse AI应用的美国用户中，41%在七天后仍在使用，约为同类AI应用的三倍。Sensor Tower数据进一步显示，早期Muse用户群的七日留存为30%，到12月初升至45%。报道称，Muse似乎解决了多数消费级AI产品的通病：让用户回访。<p>原文链接: <a href=\"https://cryptobriefing.com/citi-meta-muse-ai-app-retention/\">https://cryptobriefing.com/citi-meta-muse-ai-app-retention/</a></p>",
+      "link": "https://jinse.com.cn/lives/545780.html",
+      "published": "Sun, 13 Dec 2026 18:00:13 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Adam Back支持以SHRINCS与P-521组合升级比特币",
+      "summary": "【Adam Back支持以SHRINCS与P-521组合升级比特币】金色财经报道，据crypto.news报道，Blockstream联合创始人兼CEO Adam Back在当日X帖文中说明，SHRINCS与secp521r1椭圆曲线（P-521）的组合可分别应对不同安全风险，同时保留现有钱包功能。此前开发者于12月10日提交SHRINCS的比特币改进提案草案；比特币目前使用256位secp256k1曲线，通过ECDSA与Schnorr签名验证交易。Back称该升级属密码系统例行维护，并称“不必恐慌：比特币在做防御性升级，分阶段引入算法是常态，AI并非魔法”。Chainalysis称一周内有300亿美元BTC从易受量子攻击的地址转出。<p>原文链接: <a href=\"https://crypto.news/adam-back-bitcoin-shrincs-p521-ai-quantum-security/\">https://crypto.news/adam-back-bitcoin-shrincs-p521-ai-quantum-security/</a></p>",
+      "link": "https://jinse.com.cn/lives/545779.html",
+      "published": "Sun, 13 Dec 2026 17:48:12 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "WBTC开始迁移比特币储备以降低量子风险",
+      "summary": "【WBTC开始迁移比特币储备以降低量子风险】金色财经报道，据The Defiant报道，Wrapped Bitcoin（WBTC）已开始迁移其比特币储备，两笔链上转账合计约3132枚BTC，转入WBTC列为储备的地址；项目称储备仍保持1:1。托管方BIT Global Trust于12月11日宣布该迁移，将其定性为对未来量子计算风险的预防措施，而非应对正在发生的安全事件，BitGo的钱包基础设施负责执行。报道称，迁移原因是储备UTXO的公开信息已在链上暴露，理论上足够强的量子计算机可威胁这些币的安全，转入新地址可降低暴露。<p>原文链接: <a href=\"https://thedefiant.io/news/security/wbtc-starts-moving-bitcoin-reserves-to-cut-quantum-risk\">https://thedefiant.io/news/security/wbtc-starts-moving-bitcoin-reserves-to-cut-quantum-risk</a></p>",
+      "link": "https://jinse.com.cn/lives/545778.html",
+      "published": "Sun, 13 Dec 2026 17:27:12 GMT"
+    },
+    {
+      "source": "CNBC Crypto",
+      "title": "Vance calls on all Fortune 100 CEOs to support Trump Accounts - CNBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5pMnhEUXNBMXMxc0FjSWdPV3pZd191NnRnWTBEaHlqZk4zQ1FOMVA2RVEyc3BqNm8zdTVBM1dGMzBtLUdzWWc0TEpPVVZZaW9jeV9yVUhlOC1ST1RNWW5yb2dCLW95MG1ublJwY0pzWkdjX3FVQUE4edIBfkFVX3lxTE9vYmN6UFpJQkNsZk4xNHdJNHMtTVZENC11S1Q0b1FDTmdMQTFOcXg1SXg1S1A5Y0ZwRkplSzFueUxsY3R3TzR6NXlUNlZKYzYxemRQcEx1ZldBdnp0a1Zfc2dTYUtXX1ZjaV9BYmo3SkV0S25wNThrZWZEdFhtUQ?oc=5\" target=\"_blank\">Vance calls on all Fortune 100 CEOs to support Trump Accounts</a>&nbsp;&nbsp;<font color=\"#6f",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pMnhEUXNBMXMxc0FjSWdPV3pZd191NnRnWTBEaHlqZk4zQ1FOMVA2RVEyc3BqNm8zdTVBM1dGMzBtLUdzWWc0TEpPVVZZaW9jeV9yVUhlOC1ST1RNWW5yb2dCLW95MG1ublJwY0pzWkdjX3FVQUE4edIBfkFVX3lxTE9vYmN6UFpJQkNsZk4xNHdJNHMtTVZENC11S1Q0b1FDTmdMQTFOcXg1SXg1S1A5Y0ZwRkplSzFueUxsY3R3TzR6NXlUNlZKYzYxemRQcEx1ZldBdnp0a1Zfc2dTYUtXX1ZjaV9BYmo3SkV0S25wNThrZWZEdFhtUQ?oc=5",
+      "published": "Sun, 13 Dec 2026 17:42:59 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market - WSJ",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXVEcXlLWWRYTkdFVDFCNTJuUms3cmdQZm03V1l6ZFEzU0ZtUkNlTUtwZGpQWklRNkc1azJQZEhpUUdQV21sYmNaazQ3clVlZFpFTWZBNmp5Sjk2NzBPSTdOTm5sdWVIQjRuM0dLbzlWTHRnU2Vmcm1lLXZrLV8wS2l6WHVoUU5Va2ljZHJvbkFybTh0d1ZGVVBORS12UnRsUDlkbHpFR2ZyZXRjUVE?oc=5\" target=\"_blank\">Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXVEcXlLWWRYTkdFVDFCNTJuUms3cmdQZm03V1l6ZFEzU0ZtUkNlTUtwZGpQWklRNkc1azJQZEhpUUdQV21sYmNaazQ3clVlZFpFTWZBNmp5Sjk2NzBPSTdOTm5sdWVIQjRuM0dLbzlWTHRnU2Vmcm1lLXZrLV8wS2l6WHVoUU5Va2ljZHJvbkFybTh0d1ZGVVBORS12UnRsUDlkbHpFR2ZyZXRjUVE?oc=5",
+      "published": "Sun, 13 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "If bitcoin's (BTC) cryptography is at risk, so is your bank's - CoinDesk",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNZDhlcnFrTmhqcE90RXJpVkpkUXVITmdVRkRTRElwYlBRc2xzRXVHU1BzZkVkQU1GV2RuODhGMVFpeS0wWVp2WHI2ZjZydUFubHJ1RDZLM01iRjNHNEZsbXRzY1pjZnczaVA2bzZWamZ1YmJORjNtT3VEWm56UFZ0X2NWbjdUYWI5UVpCYjFsMWxMdERUYXNMNDB0ckpMRXhrX2lXbmdjTmxDM240MnliMGtMZVRtU0YwaG11dDZpVFhRbTBo?oc=5\" target=\"_blank\">If bitcoin's (BTC) cryptography is at risk, so is your bank's</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font>",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZDhlcnFrTmhqcE90RXJpVkpkUXVITmdVRkRTRElwYlBRc2xzRXVHU1BzZkVkQU1GV2RuODhGMVFpeS0wWVp2WHI2ZjZydUFubHJ1RDZLM01iRjNHNEZsbXRzY1pjZnczaVA2bzZWamZ1YmJORjNtT3VEWm56UFZ0X2NWbjdUYWI5UVpCYjFsMWxMdERUYXNMNDB0ckpMRXhrX2lXbmdjTmxDM240MnliMGtMZVRtU0YwaG11dDZpVFhRbTBo?oc=5",
+      "published": "Sun, 13 Dec 2026 17:35:40 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "ETH price range on Dec 13, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0lXOGxpNnk3dkpoZVA3cEVhanNkUnFLZGZFZ1BYaHk1ZnVxa2FnRnJLVnhGcTRMWUVFVGR6UFFpZURxU19yX3FlaTd0ZVhyWFBoNDhrQ20xVGZ4SHRaRXdZRmV1U1pLaVN1MmozMFJOS3NoZU5pUzMwSEdyTm1WVmpaTVRJZkMtSERYZ0J3bTNFQXNKUXljZnN2R1pPUGswMkx1YUpMZWFVNFB1RUNveTRuNW55dw?oc=5\" target=\"_blank\">ETH price range on Dec 13, 2026 at 2pm EST Crypto Prediction Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Robinhood</font>",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0lXOGxpNnk3dkpoZVA3cEVhanNkUnFLZGZFZ1BYaHk1ZnVxa2FnRnJLVnhGcTRMWUVFVGR6UFFpZURxU19yX3FlaTd0ZVhyWFBoNDhrQ20xVGZ4SHRaRXdZRmV1U1pLaVN1MmozMFJOS3NoZU5pUzMwSEdyTm1WVmpaTVRJZkMtSERYZ0J3bTNFQXNKUXljZnN2R1pPUGswMkx1YUpMZWFVNFB1RUNveTRuNW55dw?oc=5",
+      "published": "Sun, 13 Dec 2026 18:03:55 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt? - 24/7 Wall St.",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdy1xOE5Ebm9OX2h4MkU2dGlVUmZEWHBqdjlsNmVhUzI0WDgzNVNtcUhSX1B1bXY4dlk4ek5fYURVTkRsNlFpWElhTkRnQmM4b19wTUxDNjMyd3ZfVC0tY3BrbWE4TnZMQjdDNGVjc0xKcTZXb19qSktrci1tT0tUVlg2VUlvN1Jna0ZOVE1oUUJwVUU2dHhrV3RKeVI2YWhzMVZ4cnd2TTBmd1FVR1UtdHpkemoxSlNabWlVb3NkZUhXUU1leFZKVGhyU0U5cEVZZ0dBVXRR?oc=5\" target=\"_blank\">Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">24/7 Wall St.</font",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdy1xOE5Ebm9OX2h4MkU2dGlVUmZEWHBqdjlsNmVhUzI0WDgzNVNtcUhSX1B1bXY4dlk4ek5fYURVTkRsNlFpWElhTkRnQmM4b19wTUxDNjMyd3ZfVC0tY3BrbWE4TnZMQjdDNGVjc0xKcTZXb19qSktrci1tT0tUVlg2VUlvN1Jna0ZOVE1oUUJwVUU2dHhrV3RKeVI2YWhzMVZ4cnd2TTBmd1FVR1UtdHpkemoxSlNabWlVb3NkZUhXUU1leFZKVGhyU0U5cEVZZ0dBVXRR?oc=5",
+      "published": "Sun, 13 Dec 2026 18:01:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin trades below $48k as $30bn wallet migration reshapes crypto holdings - Investing.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTI3c2dZT3h0WEc4aDZjdDVkWU1iM0lmUzZpREdSMTFtQXFaaE9OUnZqbEI0V2tvWmVKSmxWaHhGbDV0RlVkMm1EdUxTMmV4THRtSDFneGFZRFU1LWgzRUt0S2RELTB0WjZWQWNhS1ZrZlpWMURlcU9vSFh0NU9teXJMd3RJVXFYY3ZvTFo1eHhfeG1uTVV4ZmJmcnc1eE1hc25XRnpwbElfZFBqYUtKS1l3TTlNbzIwNjBZVkJMLUJtay0tZTV6dVlYbmhidw?oc=5\" target=\"_blank\">Bitcoin trades below $48k as $30bn wallet migration reshapes crypto holdings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTI3c2dZT3h0WEc4aDZjdDVkWU1iM0lmUzZpREdSMTFtQXFaaE9OUnZqbEI0V2tvWmVKSmxWaHhGbDV0RlVkMm1EdUxTMmV4THRtSDFneGFZRFU1LWgzRUt0S2RELTB0WjZWQWNhS1ZrZlpWMURlcU9vSFh0NU9teXJMd3RJVXFYY3ZvTFo1eHhfeG1uTVV4ZmJmcnc1eE1hc25XRnpwbElfZFBqYUtKS1l3TTlNbzIwNjBZVkJMLUJtay0tZTV6dVlYbmhidw?oc=5",
+      "published": "Sun, 13 Dec 2026 17:49:08 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin transfers of 340,526 BTC may say little about selling pressure - PrimeXBT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNRVNiLUFzN2NlVmlIc3o3U1RRR2l4ZGNzUHgzTlhFVWxWSFFFX292VGZtOGtvSWEwYVdXak1KcmtIZU9MaEVTZlcwWkYwcXkwRTl2aWlpdDdxR1VqN0tTODRKRVVhOER5VFpYRjNWNHd1Z2Zjb0JhQmw0Qjhjc1NuTnJPbzVqeDFvMHc3M3ZfbHVvV1JLNFBkeEZkclY?oc=5\" target=\"_blank\">Bitcoin transfers of 340,526 BTC may say little about selling pressure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PrimeXBT</font>",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRVNiLUFzN2NlVmlIc3o3U1RRR2l4ZGNzUHgzTlhFVWxWSFFFX292VGZtOGtvSWEwYVdXak1KcmtIZU9MaEVTZlcwWkYwcXkwRTl2aWlpdDdxR1VqN0tTODRKRVVhOER5VFpYRjNWNHd1Z2Zjb0JhQmw0Qjhjc1NuTnJPbzVqeDFvMHc3M3ZfbHVvV1JLNFBkeEZkclY?oc=5",
+      "published": "Sun, 13 Dec 2026 17:02:13 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin hits two-year low on cryptography warning as Wall Street presses on with tokenized stocks - PrimeXBT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZXFQejM0NUNZZXNVa05rY3ZxVDU2ZDExZWZxNjhLNXpUYk9rbFdVeTdpVHlUelpsR3QwNVE4dUt0Vm1lal85R1ZTLU94UnRtOEJpMGRtNS02T2RyRGg1SG5kMWttaTlrcmlOZ0NxSm1iT0RBSnlXOTF1cU5hcUtmYk5sLU9EYmRtMkJLZlNvTS14ZVRmQ2RSVmlxTlNYc3g5b1pERVNlQzFocWc?oc=5\" target=\"_blank\">Bitcoin hits two-year low on cryptography warning as Wall Street presses on with tokenized stocks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PrimeXBT</font>",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZXFQejM0NUNZZXNVa05rY3ZxVDU2ZDExZWZxNjhLNXpUYk9rbFdVeTdpVHlUelpsR3QwNVE4dUt0Vm1lal85R1ZTLU94UnRtOEJpMGRtNS02T2RyRGg1SG5kMWttaTlrcmlOZ0NxSm1iT0RBSnlXOTF1cU5hcUtmYk5sLU9EYmRtMkJLZlNvTS14ZVRmQ2RSVmlxTlNYc3g5b1pERVNlQzFocWc?oc=5",
+      "published": "Sun, 13 Dec 2026 18:01:58 GMT"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "summary": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3e410365968b47348e988ea97ccfc9f4",
+      "published": "2026-12-11T17:45:05.299000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Resume Listing of Predict (PREDICT)",
+      "summary": "Binance Will Resume Listing of Predict (PREDICT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
+      "published": "2026-12-10T14:30:04.654000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+      "summary": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b267fc0660104973be898182153a9b5d",
+      "published": "2026-12-10T11:00:05.482000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f06c83e4cb8c49b49920120335584004",
+      "published": "2026-12-08T17:30:05.046000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "summary": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/153f84a0fadc4700aa48f1725ad164f9",
+      "published": "2026-12-08T17:00:03.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/13229760a8d2412eb063f6005c3229f8",
+      "published": "2026-12-07T17:45:04.317000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "summary": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "link": "https://www.binance.com/zh-CN/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
+      "published": "2026-12-03T14:00:04.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "summary": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2751a27fb79f41968a3273d535b6158c",
+      "published": "2026-12-02T17:51:19.981000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3a0a137ca77d4871a5be98734ae76653",
+      "published": "2026-12-02T17:30:15.455000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "summary": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "link": "https://www.binance.com/zh-CN/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
+      "published": "2026-12-02T14:52:55.665000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6656520f1f3444b1a29716254ea2c41d",
+      "published": "2026-12-01T10:30:09.007000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "summary": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
+      "published": "2026-11-30T21:30:04.265000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "summary": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/af27d587264a480d85166b57f3460868",
+      "published": "2026-11-30T11:30:18.860000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "summary": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/515fd08935bd4b9c92096f0e1a18dc8c",
+      "published": "2026-11-30T10:30:18.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/81280e617df24bf7a35ac5f109b1065a",
+      "published": "2026-11-26T14:15:09.831000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "summary": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/bbad3eb0d13f4a90954a38797b9077de",
+      "published": "2026-11-25T11:30:04.814000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/94eb40096c2d44179a3e48fd4e5bf3d4",
+      "published": "2026-11-25T11:00:08.231000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "summary": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b3eb06ad744b4398911a103d94d288c6",
+      "published": "2026-11-23T22:17:00.744000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/5947f1c3a2904daab60fa896fe0fafea",
+      "published": "2026-11-20T14:15:30.908000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "summary": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/c4a6afb79b32434a88e826b9632242c0",
+      "published": "2026-11-20T01:10:04.122000+08:00"
+    },
+    {
+      "source": "Fear & Greed Index",
+      "title": "恐惧贪婪指数: 7 (Extreme Fear)",
+      "summary": "当前加密市场恐惧贪婪指数为 7，分类为「Extreme Fear」。 市场处于极度恐惧状态，历史上往往是抄底机会。",
+      "link": "https://alternative.me/crypto/fear-and-greed-index/",
+      "published": "2026-12-13T08:00:00+08:00"
+    }
+  ]
+}
