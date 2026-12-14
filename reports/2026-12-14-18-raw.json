@@ -1,0 +1,456 @@
+{
+  "date": "2026-12-14",
+  "hour": "18",
+  "total": 64,
+  "fetched_at": "2026-12-14T18:01:05.597119+08:00",
+  "news": [
+    {
+      "source": "The Block",
+      "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
+      "summary": "Bamboo entered voluntary administration as it faces liquidity pressure from the insolvency of a service provider and a market downturn.",
+      "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+      "published": "Mon, 14 Dec 2026 08:18:02 +0000"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Worst December in 13 years? Three things to know in Bitcoin this week\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SPW0BH4VEQKEHM4MMDRJRS/hi-china-bitcoins-1280x853.webp\" /></p><p>Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.</p>",
+      "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 14 Dec 2026 08:13:59 +0000"
+    },
+    {
+      "source": "金色财经",
+      "title": "Etherscan 披露部分服务器遭 NemesIIS、IIS2Bleed 漏洞利用，影响范围仍在调查",
+      "summary": "【Etherscan 披露部分服务器遭 NemesIIS、IIS2Bleed 漏洞利用，影响范围仍在调查】金色财经报道，12月14日，区块链浏览器 Etherscan 发布安全事件公告称，针对近期披露的 NemesIIS（CVE-2026-142748）和 IIS2Bleed（CVE-2026-145705）漏洞，在基础设施审查中发现部分服务器已遭到漏洞利用，目前团队已启动修复措施，包括安装相关安全补丁、轮换安全密钥及凭证，并进一步加强基础设施安全防护，事件的具体影响范围及潜在后果仍在调查中。 \nEtherscan 同时提醒用户警惕钓鱼攻击及冒充官方的欺诈网站，并强调不会向用户索要私钥、助记词等内容。<p>原文链接: <a href=\"https://status.etherscan.io/incidents/q6ybsk24b2rw\">https://status.etherscan.io/incidents/q6ybsk24b2rw</a></p>",
+      "link": "https://jinse.com.cn/lives/545893.html",
+      "published": "Mon, 14 Dec 2026 09:59:48 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "mononaut：独立矿工清理畸形segwit输出 获得约23.35枚BTC",
+      "summary": "<figure><img alt=\"1080\" src=\"https://img.jinse.com.cn/jinse_1797242319462653291_live-rb.png\" /></figure>【mononaut：独立矿工清理畸形segwit输出 获得约23.35枚BTC】金色财经报道，12月14日，mempool.space 开发者 mononaut在 X 发文称，一名独立矿工再次挖出一个区块，其中单笔巨型交易清空了另外 24,313 个畸形的“任何人可花费”（anyone-can-spend）segwit 输出，价值 0.14枚BTC。其指出，目前仍有近 5 万个此类输出等待愿意收取的矿工清理；这些 UTXO 里只装着\"粉尘\"，但花费它们几乎不占区块权重（因为不需要签名），所以算下来，这相当于挖出一个平均费率约 13 sats/vB 的普通区块那么有利可图。 \n此前12月12日，同一位矿工单独挖出一个区块领取了 23.217枚BTC（约 113 万美元）。该笔23.217枚BTC资金12月10日被误发送至一组未定义的 segwit 版本输出，此类输出技术上属于“任何人",
+      "link": "https://jinse.com.cn/lives/545892.html",
+      "published": "Mon, 14 Dec 2026 09:59:47 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Bithumb和Coinone将FLUX列为交易警示资产并暂停充值",
+      "summary": "【Bithumb和Coinone将FLUX列为交易警示资产并暂停充值】金色财经报道，12月14日，据韩国加密交易所Bithumb和Coinone公告，两家平台均将Flux（FLUX）列为交易警示资产，充值暂停时间为今日15:00。Bithumb称，项目方未及时披露可能影响投资判断或代币价值的重大事项，预计于12月28日至31日公布延长警示、解除警示或终止交易支持的决定。Coinone称将审查约两周，其平台交易不受充值暂停影响。",
+      "link": "https://jinse.com.cn/lives/545891.html",
+      "published": "Mon, 14 Dec 2026 09:59:18 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Cloudflare 两周内流失约 15% 客户",
+      "summary": "【Cloudflare 两周内流失约 15% 客户】金色财经报道，12月14日，加密投资人 Dylan在 X 发文称，Cloudflare 在过去两周流失约 15% 的客户。其自述方法为：取 Tranco 榜单前 20,000 个网站中 11 月底使用 Cloudflare 者，本周复查同一批站点，发现 3,128 个已不再经 Cloudflare 路由，涉及 Best Buy、Lowe's、T-Mobile、Gap，以及 Helius、Winklevoss兄弟旗下的Gemini等加密公司。Dylan 称自己正在做空 Cloudflare，该交易起初源于 Cloudflare CEO Matthew Prince 言论引发的市场情绪。<p>原文链接: <a href=\"https://x.com/undercoverwhale/status/2131883075072098471\">https://x.com/undercoverwhale/status/2131883075072098471</a></p>",
+      "link": "https://jinse.com.cn/lives/545890.html",
+      "published": "Mon, 14 Dec 2026 09:41:29 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "澳大利亚加密应用Bamboo暂停提现，涉约1.06万客户",
+      "summary": "【澳大利亚加密应用Bamboo暂停提现，涉约1.06万客户】金色财经报道，12月14日，澳大利亚加密应用Bamboo暂停约10,579名客户的提现与交易，这些客户的投资估值约2,830万澳元（1,840万美元）。该平台运营方已进入自愿管理程序，此前因一家服务商破产及加密价格大跌面临流动性压力。<p>原文链接: <a href=\"https://x.com/TheBlockCo/status/2132301539368948082\">https://x.com/TheBlockCo/status/2132301539368948082</a></p>",
+      "link": "https://jinse.com.cn/lives/545889.html",
+      "published": "Mon, 14 Dec 2026 09:19:26 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Lido：Arbitrum、Optimism、Base和Linea上的直接质押功能因例行维护而暂时下线",
+      "summary": "【Lido：Arbitrum、Optimism、Base和Linea上的直接质押功能因例行维护而暂时下线】金色财经报道，12月14日，Lido 发文表示，L2 网络（Arbitrum、Optimism、Base 和 Linea）上的直接质押功能因例行维护而暂时下线。以太坊主网上的质押功能运行正常。stETH 持有者无需进行任何操作，所有用户资金均安全无虞。L2 网络上的直接质押功能很快就会恢复。<p>原文链接: <a href=\"https://x.com/LidoFinance/status/2132396057619501073\">https://x.com/LidoFinance/status/2132396057619501073</a></p>",
+      "link": "https://jinse.com.cn/lives/545888.html",
+      "published": "Mon, 14 Dec 2026 08:55:52 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "韩国Kbank与日本SBI合作探索日元稳定币跨境支付",
+      "summary": "【韩国Kbank与日本SBI合作探索日元稳定币跨境支付】金色财经报道，12月14日，韩国Kbank与日本SBI Holdings达成合作，双方将探索使用与日元挂钩的稳定币JPYSC开展跨境支付。该合作目前处于探索阶段。<p>原文链接: <a href=\"https://x.com/Cointelegraph/status/2132392959282692119\">https://x.com/Cointelegraph/status/2132392959282692119</a></p>",
+      "link": "https://jinse.com.cn/lives/545887.html",
+      "published": "Mon, 14 Dec 2026 08:46:44 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "BTC跌破47000美元",
+      "summary": "【BTC跌破47000美元】金色财经报道，行情显示，BTC跌破47000美元，现报46990.19美元，24小时跌幅达到2.99%，行情波动较大，请做好风险控制。",
+      "link": "https://jinse.com.cn/lives/545886.html",
+      "published": "Mon, 14 Dec 2026 08:37:03 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "UNI跌破4美元",
+      "summary": "【UNI跌破4美元】金色财经报道，行情显示，UNI跌破4美元，现报3.99美元，24小时跌幅达到0.25%，行情波动较大，请做好风险控制。",
+      "link": "https://jinse.com.cn/lives/545885.html",
+      "published": "Mon, 14 Dec 2026 08:34:46 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "日本松屋银座百货启动 USDC、JPYC 稳定币店内支付实证实验",
+      "summary": "【日本松屋银座百货启动 USDC、JPYC 稳定币店内支付实证实验】金色财经报道，12月14日，据 NADA NEWS 报道，Digital Garage、JCB、支付终端应用开发商 Canal Payment Service（CPS）与松屋四家公司宣布，已于 12 月 14 日在百货商店“松屋银座”部分卖场启动使用稳定币的店内支付实证实验，实验将持续至 2027 年 2 月 28 日，支持的稳定币为美元稳定币 USDC 和日元稳定币 JPYC。 \n该服务以访日游客为主要对象，日本国内用户也可使用，用户需完成线上身份验证（eKYC）。支付时，用户在 MetaMask 或 Coinbase Wallet 中出示条形码，由店内专用终端扫码完成。商家端不持有稳定币，由 JCB 接收用户的稳定币并汇总销售额，日后以法定货币支付给松屋。松屋表示，此次实验旨在验证熟悉加密资产的访日富裕阶层的支付需求。<p>原文链接: <a href=\"https://www.nadanews.com/396396/?utm_source=twitter&amp;utm_medium=ifttt\">https://",
+      "link": "https://jinse.com.cn/lives/545884.html",
+      "published": "Mon, 14 Dec 2026 08:17:50 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "现货黄金跌破3700美元关口",
+      "summary": "【现货黄金跌破3700美元关口】金色财经报道，12月14日，现货黄金跌破3700美元/盎司整数关口，现报3699.06美元，日内跌幅0.86%。",
+      "link": "https://jinse.com.cn/lives/545883.html",
+      "published": "Mon, 14 Dec 2026 08:06:14 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "白宫将于周一转录美联储理事库克的听证会",
+      "summary": "<p>BlockBeats 消息，12 月 14 日，白宫将于周一转录美联储理事库克的听证会。</p>",
+      "link": "https://www.theblockbeats.info/flash/382743",
+      "published": "Mon, 14 Dec 2026 09:59:42 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "HSK Chain接入LayerZero，提升全链资产互操作性",
+      "summary": "<p>BlockBeats 消息，12 月 14 日，据官方消息，HashKey Group 旗下机构级区块链 HSK Chain 宣布接入全链互操作性协议 LayerZero。本次集成将依托 LayerZero 的底层通信架构，实现 HSK Chain 与主流区块链网络间资产与数据的高效互通，为全球用户及机构投资者提供更低摩擦的跨链交互体验。</p><p><br /></p><p>HSK Chain 是 HashKey 旗下的机构级区块链，致力于为全球链上 Web3 技术应用提供底层架构，为稳定币技术、RWA 数据映射和机构级 DeFi 开发提供安全、兼容、可审计的技术运行框架。作为以太坊 Layer 2 区块链，HSK Chain 旨在连接传统金融与链上活动。</p>",
+      "link": "https://www.theblockbeats.info/flash/382733",
+      "published": "Mon, 14 Dec 2026 09:30:00 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "韩国央行：买入350公斤国产黄金，总持仓量升至104.75吨",
+      "summary": "<p>BlockBeats 消息，12 月 14 日，韩国央行表示，买入 350 公斤国产黄金，总持仓量升至 104.75 吨。</p>",
+      "link": "https://www.theblockbeats.info/flash/382737",
+      "published": "Mon, 14 Dec 2026 09:10:15 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "美股盘前半导体、存储与光通信板块涨跌互现，英伟达涨0.72%",
+      "summary": "<p>BlockBeats 消息，12 月 14 日，据 BIT 股票平台数据显示，美股盘前半导体与存储、光通信板块涨跌互现，加密概念普涨。</p><p><br /></p><p>半导体与存储板块：希捷科技（STX）跌 1.12%；西部数据（WDC）跌 0.19%；闪迪（SNDK）跌 0.78%；美光科技（MU）跌 0.14%；英伟达（NVDA）涨 0.72%；英特尔（INTC）涨 0.02%；超威半导体（AMD）跌 0.24%；Anthropic（ANT）跌 2.9%。</p><p><br /></p><p>加密概念股：Strategy（MSTR）涨 1.21%；Coinbase（COIN）涨 1.24%；Circle（CRCL）涨 1.41%；BitMine（BMNR）涨 2.14%；MARA 跌 0.43%。</p><p><br /></p><p>光通信板块：迈威尔（MRVL）涨 0.12%；应用光电（AAOI）跌 0.26%；Lumentum（LITE）涨 0.89%；Coherent（COHR）涨 0.65%；Ciena（CIEN）跌 0.82%；Fabrinet（FN）涨",
+      "link": "https://www.theblockbeats.info/flash/382736",
+      "published": "Mon, 14 Dec 2026 09:09:09 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "比特币还会再演踩踏下跌？紧盯几个千万级集中清算点位",
+      "summary": "<p>BlockBeats 消息，12 月 14 日，BTC 周末一度反弹至 48,700 美元，随后震荡回落，今日盘中最低触及 47,028 美元，较周末高点回撤约 3.4%，4.7 万美元关口再度告急。</p><p><br /></p><p>相较上周五，BTC 价格仅微涨约 1%，但经历周末一轮冲高回落后，多空双方的清算格局再次聚拢。一侧最厚的清算墙已逼近现价，另一侧原本最近的千万美元级清算带则缩水过半。</p><p><br /></p><p>随着多空清算风险进一步失衡，若 BTC 再度迎来剧烈波动，哪一侧将率先面临集中强平？以下拆解现价上下两侧千万美元级清算墙的最新位置、核心价带变化及不同波动幅度下的多空风险比</p>",
+      "link": "https://www.theblockbeats.info/flash/382735",
+      "published": "Mon, 14 Dec 2026 09:06:20 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "WEEX推出C2C充值×闪兑新人礼：三步领30 USDT赠金",
+      "summary": "<p>BlockBeats 消息，12 月 14 日，据 WEEX 唯客公告，现已开启 C2C 充值 × 闪兑新人专属奖励，新用户简单三步即可领取 30 USDT 奖励。活动时间：12 月 10 日 18:00 - 12 月 22 日 18:00 (UTC+8)。</p><p><br /></p><p>活动期间，新用户通过 C2C 完成首笔充值，首充后 7 天内净充值额 ≥ 100 美元，即可获得 20 USDT 赠金；完成一笔成交额 &gt; 100 美元的闪兑交易，再得 3 USDT 赠金；完成一笔成交额 &gt; 100 美元的现货交易，再得 7 USDT 赠金。</p>",
+      "link": "https://www.theblockbeats.info/flash/382734",
+      "published": "Mon, 14 Dec 2026 09:02:13 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Lido暂停L2网络质押服务例行维护，以太坊主网质押未受影响",
+      "summary": "<p>BlockBeats 消息，12 月 14 日，Lido 发文表示，由于进行例行维护，其在 Arbitrum、Optimism、Base 和 Linea 四条 Layer 2 网络上的直接质押服务暂时停止运行，预计将于短期内恢复，后续将公布进一步进展。</p><p><br /></p><p>Lido 强调，Ethereum 主网质押服务目前运行正常，stETH 持有者无需采取任何操作，所有用户资金均安全。</p>",
+      "link": "https://www.theblockbeats.info/flash/382732",
+      "published": "Mon, 14 Dec 2026 08:51:45 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "中国山西男子私接高压线为200余台比特币挖矿机供电，盗窃电力约141万度，获刑6年",
+      "summary": "<p>BlockBeats 消息，12 月 14 日，中国山西大同一名男子穆某为降低 200 余台比特币「挖矿机」运行成本，请人从高压输电线上私自接驳线路，半年时间盗窃电力约 1416823.5 度，价值人民币 789170.6 元。法院以盗窃罪判处其有期徒刑六年，并处罚金 50000 元。</p><p><br /></p><p>判决书显示，穆某（1988 年出生，大学文化）接管父亲承包的水泥厂后，于 2025 年 6 月至 12 月间购买电缆、变压器，从原为水泥厂及寺庙供电的高压支线上私接线路，为地下室挖矿机供电并从中牟利。案发后其亲属退赔全部违法所得并预缴罚金，穆某因有立功表现获减轻处罚。涉案挖矿机被依法没收上缴国库。（红星新闻）</p>",
+      "link": "https://www.theblockbeats.info/flash/382729",
+      "published": "Mon, 14 Dec 2026 08:44:35 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "三星电子拟于明年3月量产HBM4E",
+      "summary": "<p>BlockBeats 消息，12 月 14 日，据《首尔经济日报》报道，三星电子将于 3 月启动第七代高带宽内存产品 HBM4E 的大规模量产，成为全球首家实现该产品量产的存储芯片制造商。</p><p><br /></p><p>业内人士透露，三星电子已向主要合作伙伴通报生产计划，将量产时间较原定的明年上半年提前约三个月，使其与英伟达下一代超高性能人工智能加速器 Vera Rubin Ultra 的发布计划同步。</p><p><br /></p><p>三星此前在第三季度财报电话会议上表示，将于明年上半年启动 HBM4E 大规模量产，并从下半年开始全面提升产量。今年 2 月，三星率先出货全球首款第六代 HBM4 产品，此次计划再度抢先实现 HBM4E 大规模量产，以进一步巩固市场地位。</p>",
+      "link": "https://www.theblockbeats.info/flash/382728",
+      "published": "Mon, 14 Dec 2026 08:41:48 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "半年9起钱包失守事件，你的代币在风险范围内吗？",
+      "summary": "<p>BlockBeats 消息，12 月 14 日，硬件钱包厂商 Ledger 昨日表示，已收到部分用户的资产损失报告。公司已完成对近期签名漏洞的技术调查并发布修复程序，将逐案核查受影响用户的损失；截至发稿，Ledger 尚未公布赔付方案。</p><p><br /></p><p>一个月前，Binance 宣布补足 10 月底被盗的资产。那时，交易所用户看得到账户余额，等的是平台全面恢复提现。如今，部分 Ledger 用户手里的设备依然完好，但损失由谁承担仍无答案。</p><p><br /></p><p><strong>「Not your keys, not your coins.」</strong></p><p><br /></p><p>2022 年 FTX 暴雷后，大批投资者将长期持仓提进冷钱包——当月 Ledger 连续两天刷新单日销售纪录，Trezor 周销售收入环比暴涨 300%。四年过去，却接连有人遇上最难防的局面：买的是真机、通过了官方验证，甚至一次都没往外转过账，币却被人转走了。</p><p><br /></p><p>事实上，今年 7 月至今，主流硬件钱包已集中披露 9",
+      "link": "https://www.theblockbeats.info/flash/382727",
+      "published": "Mon, 14 Dec 2026 08:40:22 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "比特币跌破4.7万美元",
+      "summary": "<p>BlockBeats 消息，12 月 14 日，据 HTX 行情数据，比特币跌破 4.7 万美元，现报 46,992 美元，24 小时跌幅 2.95%。</p>",
+      "link": "https://www.theblockbeats.info/flash/382726",
+      "published": "Mon, 14 Dec 2026 08:35:47 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "网传田柯宇向凤凰网发律师函翻车：邮件末尾漏删「一个公司一个话术」改写指令",
+      "summary": "<p><a href=\"https://t.me/OneMillion_AI\" target=\"_blank\">动察 Beating</a> AI 快讯，12 月 14 日，微博科技博主「大厂青年 pro」晒出一份流出邮件截图。截图内容显示，一封发送于 12 月 12 日的邮件发往凤凰网举报中心，称受前字节跳动实习生、世界模型创业者田柯宇委托，由北京恒都律师事务所出具名誉权侵权通知与律师函。这封措辞强硬的邮件，末尾却漏删了一段模板改写指令。</p><p><br /></p><p>邮件抬头为凤凰网运营主体北京天盈九州网络技术有限公司，文中称指派李珮璠律师发函，并附带侵权链接清单与授权委托书。正文要求平台在 3 个工作日内下架涉田柯宇链接，否则追究连带责任，还援引新修订《网络安全法》提及最高千万元罚款与停业整顿。</p><p><br /></p><p>紧跟在法条警告后，邮件末尾直接贴着一段未删掉的口语交代：「这个我是给别人写的一个发邮箱的一个话术，然后我需要你按照这上面的公司，然后你把上面公司改了。然后这个博主叫做田柯宇，运营平台也改一下……一个公司一个话术，一个公司一个话术」。</p><",
+      "link": "https://www.theblockbeats.info/flash/382724",
+      "published": "Mon, 14 Dec 2026 08:30:16 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "WEEX双十二现货狂欢节：迎新双重福利，老友回归100%奖励",
+      "summary": "<p>BlockBeats 消息，12 月 14 日，据 WEEX 唯客公告，平台双十二现货狂欢节正在火热进行中，迎新双重福利，老友回归 100% 奖励，交易再赢宝石，瓜分 30,000 USDT。活动币种为 ZEC、NEAR、UNI、HYPE 及 LINK，活动时间为 12 月 11 日 16:00 - 12 月 24 日 23:59 (UTC+8)。</p><p><br /></p><p>活动期间，新用户净充值 ≥100 USDT 并选择任一活动币种进行首笔现货交易（不限交易量），即可获得 10 USDT 奖励；老用户报名后，选择任一活动币种进行现货交易（不限交易量），即可获得 5 USDT 赠金；全体用户活动币种累计现货交易量达到对应档位，即可解锁宝石（可叠加领取），瓜分 30,000 USDT 奖池。</p>",
+      "link": "https://www.theblockbeats.info/flash/382721",
+      "published": "Mon, 14 Dec 2026 08:09:12 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "火山引擎官宣Seedance新版本周亮相，接招阿里HappyWan",
+      "summary": "<p><a href=\"https://t.me/OneMillion_AI\" target=\"_blank\">动察 Beating</a> AI 快讯，火山引擎今日宣布，字节视频生成模型 Seedance 全新版本将在 12 月 16 日至 18 日上海 FORCE 原动力大会亮相。官方暂未公布版本号与定价，仅透露会期将结合《这个杀手不太冷》导演 Luc Besson 和导演许宏宇等海内外电影人的创作案例展示新能力。</p><p><br /></p><p>蓝鲸科技 12 月 11 日援引知情人士称，字节预计先推 Seedance 2.6 接招阿里，而非直接上 3.0。阿里 12 月 8 日发布的 HappyWan 支持 45 秒直出和 70 个参考素材。此前 7 月推出的 Seedance 2.5 上限为 30 秒和 50 个素材。</p><p><br /></p><p>上周业内传火山引擎要求部分平台「二选一」，首发 HappyWan 将失去后续首发权与折扣。火山引擎 12 月 10 日向蓝鲸科技否认，称 Seedance 3.0 的 API 将统一开放，无首发权与折扣计划，未提及",
+      "link": "https://www.theblockbeats.info/flash/382720",
+      "published": "Mon, 14 Dec 2026 08:07:03 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best. - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDF0ZXA0RV9sYUp0c1N4cExzZVhiekEwZks1UjJVUXZnajJKSlFnSDBzV2s3QU00WXdZc3N3RnF6Sm1LNkJwbGJvLVBKQm40OFhGUVpUSkt1NWdhbGFPd1BuemJfMlRVbW5Da1lQbzVCUGZGbFNveVhDOUNfVzFuZGFvOERsWHNncTFFeWdJYnpaZFh3ZFFRQkMxOA?oc=5\" target=\"_blank\">A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDF0ZXA0RV9sYUp0c1N4cExzZVhiekEwZks1UjJVUXZnajJKSlFnSDBzV2s3QU00WXdZc3N3RnF6Sm1LNkJwbGJvLVBKQm40OFhGUVpUSkt1NWdhbGFPd1BuemJfMlRVbW5Da1lQbzVCUGZGbFNveVhDOUNfVzFuZGFvOERsWHNncTFFeWdJYnpaZFh3ZFFRQkMxOA?oc=5",
+      "published": "Mon, 14 Dec 2026 08:14:02 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best. - Yahoo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOcUt3T3dnOWZaTGMyMS1VWDdCQWN5enhUeHZPaEZtU29mbGd1NFkzTlZRQVU1ZkNZOHR2M2o5LU5ISjJwakkyRG8wX0Fib0plby1fVUJqWDFEVm0tUkVVRlJEZDRLUEhKaHE4X0UzNXFTamFGWkY1NWNGTXJENGlUWERQU0RLa0RfREs4ZUw4QkFIQQ?oc=5\" target=\"_blank\">A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcUt3T3dnOWZaTGMyMS1VWDdCQWN5enhUeHZPaEZtU29mbGd1NFkzTlZRQVU1ZkNZOHR2M2o5LU5ISjJwakkyRG8wX0Fib0plby1fVUJqWDFEVm0tUkVVRlJEZDRLUEhKaHE4X0UzNXFTamFGWkY1NWNGTXJENGlUWERQU0RLa0RfREs4ZUw4QkFIQQ?oc=5",
+      "published": "Mon, 14 Dec 2026 08:34:02 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitwise Borsa Italiana: 10 Crypto ETPs for Retail Jan. 11 - shattered.io",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQUGZZWGtrWWdvRk13VzBsRHhEVlY2ZGdpUG02QTZrSU1yN0hCUFJURm8yYkxLTUM4MnVlNzVRRGd3RzZkaHhoelh6N09heUlVOXU0NTRjR2tyaGhHMlgycmNPRDJmVEt6al9Id1JnYWwtRFNfVW04cFNlU1ZTT051R1NwWU1TU3YycndzU3RBQktkSWRWMExyQ1hSVW4?oc=5\" target=\"_blank\">Bitwise Borsa Italiana: 10 Crypto ETPs for Retail Jan. 11</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUGZZWGtrWWdvRk13VzBsRHhEVlY2ZGdpUG02QTZrSU1yN0hCUFJURm8yYkxLTUM4MnVlNzVRRGd3RzZkaHhoelh6N09heUlVOXU0NTRjR2tyaGhHMlgycmNPRDJmVEt6al9Id1JnYWwtRFNfVW04cFNlU1ZTT051R1NwWU1TU3YycndzU3RBQktkSWRWMExyQ1hSVW4?oc=5",
+      "published": "Mon, 14 Dec 2026 09:06:26 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "AI chip debt reaches $232 billion as bitcoin falls below $47,000 - CoinDesk",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQS2JaeVItdnJ5elkzSVd2WUJBS3h2NmR2aUkwUG5Hek5oN2c4enFUd3BWYmtndDJFLUVrdUc3WkxHd2Q2Sl9JVnlMVFVLSjI1UnVGaE52TXVSM3RJU1JoRGZkSUJRWlpkdkliQUtwMU9NU3FqV0tOTjl3T1Y1am04d2dSWi11YTJZdDlPRDBKeldhQlNyczR2bnp1S0VndmhpaW1yX29OR0h5LUtmOUk0?oc=5\" target=\"_blank\">AI chip debt reaches $232 billion as bitcoin falls below $47,000</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font>",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS2JaeVItdnJ5elkzSVd2WUJBS3h2NmR2aUkwUG5Hek5oN2c4enFUd3BWYmtndDJFLUVrdUc3WkxHd2Q2Sl9JVnlMVFVLSjI1UnVGaE52TXVSM3RJU1JoRGZkSUJRWlpkdkliQUtwMU9NU3FqV0tOTjl3T1Y1am04d2dSWi11YTJZdDlPRDBKeldhQlNyczR2bnp1S0VndmhpaW1yX29OR0h5LUtmOUk0?oc=5",
+      "published": "Mon, 14 Dec 2026 09:14:58 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "ETH price range on Dec 14, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEh2Ry1nNjhEcjYzc055WVBpTjFTc3gtOWFsc1NrT2ozaU40VDZXN0lzZ0huVEpHUmgzNUd1c2VTeUY1TDF5aXdZWmJONVdqSVd2QjlpZXZ3TEtMbXVtYjlvTW1OUTN2SWpSZnNUX0V4TUg3c0ptRUpBaU80S0Q4OVpUcXVmLXZaVU1pbXVlS3RyVmtZSWF3UGFrTnc1b1pUWWhsN2lTSUdNTzFBRUphS243ZGhGZw?oc=5\" target=\"_blank\">ETH price range on Dec 14, 2026 at 5am EST Crypto Prediction Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Robinhood</font>",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEh2Ry1nNjhEcjYzc055WVBpTjFTc3gtOWFsc1NrT2ozaU40VDZXN0lzZ0huVEpHUmgzNUd1c2VTeUY1TDF5aXdZWmJONVdqSVd2QjlpZXZ3TEtMbXVtYjlvTW1OUTN2SWpSZnNUX0V4TUg3c0ptRUpBaU80S0Q4OVpUcXVmLXZaVU1pbXVlS3RyVmtZSWF3UGFrTnc1b1pUWWhsN2lTSUdNTzFBRUphS243ZGhGZw?oc=5",
+      "published": "Mon, 14 Dec 2026 09:02:18 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Dormant Bitcoin Wallet Moves $186M After Six Years - Bitcoin Foundation",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNUXBxU0s1TjA3cWNkcU9PNUFDR2pHT0EzV1pxeExfOWN0NmtCb3psSUFQaGtaczhBY0NLWVhRUjU3OWFYVnB6Y0pOTFRJLTdqc2xJVDhvcmp1TXlOWC1FZm5uUW1Sa3ZjbG5tNzhSeGtUMmxXS1NlV2sxbmM3UEhXWTlNVFZzOEJkNHV4Y2lnS1pkdm5wcUdqS1JFNDhDcDlmQlR5WExxYXZ2cC0t?oc=5\" target=\"_blank\">Dormant Bitcoin Wallet Moves $186M After Six Years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bitcoin Foundation</font>",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUXBxU0s1TjA3cWNkcU9PNUFDR2pHT0EzV1pxeExfOWN0NmtCb3psSUFQaGtaczhBY0NLWVhRUjU3OWFYVnB6Y0pOTFRJLTdqc2xJVDhvcmp1TXlOWC1FZm5uUW1Sa3ZjbG5tNzhSeGtUMmxXS1NlV2sxbmM3UEhXWTlNVFZzOEJkNHV4Y2lnS1pkdm5wcUdqS1JFNDhDcDlmQlR5WExxYXZ2cC0t?oc=5",
+      "published": "Mon, 14 Dec 2026 08:04:23 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Lido temporarily suspends direct staking on four Ethereum layer-2 networks as mainnet remains unaffected - Crypto News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBwSWcwcmhtd1JNMEV1TF9WQXkzSjRLY2ViNm4xaVFxT2lnZkJmVDhCeG01UVVxYUhIc2RTckFVNGNyUlhGbGhKSDhCbUFuQV9vN3hvVHk4UG5na0RvTlBHQ3VzbUUxaklTbko5Ql9TQXFZU1RwR2hPbWNFZ3NBQQ?oc=5\" target=\"_blank\">Lido temporarily suspends direct staking on four Ethereum layer-2 networks as mainnet remains unaffected</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto News</font>",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwSWcwcmhtd1JNMEV1TF9WQXkzSjRLY2ViNm4xaVFxT2lnZkJmVDhCeG01UVVxYUhIc2RTckFVNGNyUlhGbGhKSDhCbUFuQV9vN3hvVHk4UG5na0RvTlBHQ3VzbUUxaklTbko5Ql9TQXFZU1RwR2hPbWNFZ3NBQQ?oc=5",
+      "published": "Mon, 14 Dec 2026 09:23:10 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "GameStop sells all its Bitcoin, reviving doubts over the treasury model - PrimeXBT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNRUU5NWZXaHFHVnNHZVVPaGFaWFF1YkFvSzBoRE9sSWJZVDdlVnVHZ1o3NTk1dGFWZjJrT3paSE5ET3NHQ3lwZXlkVjExdzRTT1MwOXpJSWM0OUdRbDAweWk3cEx0aTc3UnpVZDh6LVduTlpyWlBUZzZDbjlSaDJkMm1mdzNjU2JOR2JmQ1pncS1NNTZhaWdFMnRGTE9oQQ?oc=5\" target=\"_blank\">GameStop sells all its Bitcoin, reviving doubts over the treasury model</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PrimeXBT</font>",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRUU5NWZXaHFHVnNHZVVPaGFaWFF1YkFvSzBoRE9sSWJZVDdlVnVHZ1o3NTk1dGFWZjJrT3paSE5ET3NHQ3lwZXlkVjExdzRTT1MwOXpJSWM0OUdRbDAweWk3cEx0aTc3UnpVZDh6LVduTlpyWlBUZzZDbjlSaDJkMm1mdzNjU2JOR2JmQ1pncS1NNTZhaWdFMnRGTE9oQQ?oc=5",
+      "published": "Mon, 14 Dec 2026 08:01:58 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Fidelity Drives $571 Million Weekly Inflow Into US Spot Bitcoin ETFs - PrimeXBT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0dmT0g4M2tsYWtuanlJWkZTYVVSOW9aNVFXX2lyT2hSNHhBNUI2QlVXTjBtNFRiVFNISnViYlF6THlYZGh3LW5KWExUUHVVWW9ZUkMxSjdfUVVOVm9Ca0RRaE1SY3FjNHFVbk15SFU5X0syV0FrZE5BOXBuRXF6QzZSVGx3N1pPR1dXUjE0UnA2cnY0SEJvNXl3?oc=5\" target=\"_blank\">Fidelity Drives $571 Million Weekly Inflow Into US Spot Bitcoin ETFs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PrimeXBT</font>",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0dmT0g4M2tsYWtuanlJWkZTYVVSOW9aNVFXX2lyT2hSNHhBNUI2QlVXTjBtNFRiVFNISnViYlF6THlYZGh3LW5KWExUUHVVWW9ZUkMxSjdfUVVOVm9Ca0RRaE1SY3FjNHFVbk15SFU5X0syV0FrZE5BOXBuRXF6QzZSVGx3N1pPR1dXUjE0UnA2cnY0SEJvNXl3?oc=5",
+      "published": "Mon, 14 Dec 2026 09:02:10 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "French Bitcoin treasury firm Capital B keeps buying as paper losses exceed 50% - Crypto News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1rQkVydWFUblJ5Vkw2WGZpRDdIc1VsSWVocVpfTl92RkRzcXNTWXYtcjJPU3g2R0t4b09RSFB6ZmZWMkNDbTVRNmNnVkJyQ0FwbjhwOW9UU2Z1MGsxS0hVS21fVkdRZjZuUVBWc3NBR3d2N2pKOUE3VzhTcmZqQVU?oc=5\" target=\"_blank\">French Bitcoin treasury firm Capital B keeps buying as paper losses exceed 50%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto News</font>",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rQkVydWFUblJ5Vkw2WGZpRDdIc1VsSWVocVpfTl92RkRzcXNTWXYtcjJPU3g2R0t4b09RSFB6ZmZWMkNDbTVRNmNnVkJyQ0FwbjhwOW9UU2Z1MGsxS0hVS21fVkdRZjZuUVBWc3NBR3d2N2pKOUE3VzhTcmZqQVU?oc=5",
+      "published": "Mon, 14 Dec 2026 08:45:51 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Worst December in 13 years? Three things to know in Bitcoin this week - TradingView",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNTVVIZlJId0Y4emFuWXQ3aVFsdnRYYk80NHZ1bWk5Yk13T2hZMTJ5Z1JWaHF5STdZUnJ2RDE0UmwySDNsRFZYVkhaREZMT3A2U0ZSUlkyS3hJeUxrSDZnc1NINUdnbzNVQ293LXpRQXJFMzBhVXFsRmQ2R2FoMkVkdjFyQlI5eEdzVnFIMl9sOHU3RDJ5c3o0eFBiRWIzNmhtZkdXclJSNEdPbXpmY3dUMjc2VGRWMkJwdWRlRkotODNXQUNoeWVNOEU5dGM?oc=5\" target=\"_blank\">Worst December in 13 years? Three things to know in Bitcoin this week</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTVVIZlJId0Y4emFuWXQ3aVFsdnRYYk80NHZ1bWk5Yk13T2hZMTJ5Z1JWaHF5STdZUnJ2RDE0UmwySDNsRFZYVkhaREZMT3A2U0ZSUlkyS3hJeUxrSDZnc1NINUdnbzNVQ293LXpRQXJFMzBhVXFsRmQ2R2FoMkVkdjFyQlI5eEdzVnFIMl9sOHU3RDJ5c3o0eFBiRWIzNmhtZkdXclJSNEdPbXpmY3dUMjc2VGRWMkJwdWRlRkotODNXQUNoeWVNOEU5dGM?oc=5",
+      "published": "Mon, 14 Dec 2026 08:13:59 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment? - TradingView",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLVdNaG8tQ1QtQjlRdG9MeEZhdGF3LXFiaW1sMHhlN3FFUURfOENqVHRPdmFRQ3lXY2ttS2tjejlmcGdhMVFHSGxTd29mU2tXTkRRbFJVdUNrNlpwQ1FBRmtmakZkLWdOd0QyT2F6QnVlUklmajZXWmU4by1zS29TOVhscnZncmJUYTRreTRmbUV0STR2Z3lmMDBKTVh2YUViMERfMTdnN1VhUkwxM3p4d2x3elBMUGdBSTBQQ09UZWh6dw?oc=5\" target=\"_blank\">Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLVdNaG8tQ1QtQjlRdG9MeEZhdGF3LXFiaW1sMHhlN3FFUURfOENqVHRPdmFRQ3lXY2ttS2tjejlmcGdhMVFHSGxTd29mU2tXTkRRbFJVdUNrNlpwQ1FBRmtmakZkLWdOd0QyT2F6QnVlUklmajZXWmU4by1zS29TOVhscnZncmJUYTRreTRmbUV0STR2Z3lmMDBKTVh2YUViMERfMTdnN1VhUkwxM3p4d2x3elBMUGdBSTBQQ09UZWh6dw?oc=5",
+      "published": "Mon, 14 Dec 2026 08:14:01 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December - BeInCrypto",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5RNWhXaWtLejJGcGdjU3ZlVmJwdnVoamlCRkMzbEtqZWx4YS01NzExTnUtVlBzMXVYN1p2R3oxUlV2ZV8zeENjc0doQkgxZVZ5NEdUNng4dGpPdzRpdzh3VWQxMUpXWXpzejJF?oc=5\" target=\"_blank\">Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BeInCrypto</font>",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RNWhXaWtLejJGcGdjU3ZlVmJwdnVoamlCRkMzbEtqZWx4YS01NzExTnUtVlBzMXVYN1p2R3oxUlV2ZV8zeENjc0doQkgxZVZ5NEdUNng4dGpPdzRpdzh3VWQxMUpXWXpzejJF?oc=5",
+      "published": "Mon, 14 Dec 2026 09:41:50 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Bitcoin Futures Open Interest on Binance Plunges 62% to $5.69B, a 27-Month Low - BigGo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5sU1BpOFpDbGlJUXVSWG9EcVA3RlAtUXMtT18xTWxsSEViQVIxTzU4dUE5TFJyTlBUbVJ3Ukw0RWprU1RUenJndG41UXBVZlZZa2tYUG1CTVFpYUdnUXlTOHlaVWp6cGppTExZV1pDWXlPTUpqMXc?oc=5\" target=\"_blank\">Bitcoin Futures Open Interest on Binance Plunges 62% to $5.69B, a 27-Month Low</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sU1BpOFpDbGlJUXVSWG9EcVA3RlAtUXMtT18xTWxsSEViQVIxTzU4dUE5TFJyTlBUbVJ3Ukw0RWprU1RUenJndG41UXBVZlZZa2tYUG1CTVFpYUdnUXlTOHlaVWp6cGppTExZV1pDWXlPTUpqMXc?oc=5",
+      "published": "Mon, 14 Dec 2026 08:35:00 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Bitcoin faces a new Fed independence test as Trump renews pressure on Lisa Cook - CryptoSlate",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFU4dHNvRWRFZGJnOTNKc0FpX010SlNPR3JtMl9neFpqSWR2NngzV1dud2pxRjRYY3dqSHRtNk9nT2FkT25EVUFwT290Y2xIank3QjlNOVhqYTd0UEtaenVqcEZpaW1HdV9BdUc0R2dTNGM4T1l6U21qdVhWa0VZSmFRTzBHQUxfcTg1eFM3MFlWbGhmek56cTNSSm5qaExWSTVlRW9xMA?oc=5\" target=\"_blank\">Bitcoin faces a new Fed independence test as Trump renews pressure on Lisa Cook</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CryptoSlate</font>",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFU4dHNvRWRFZGJnOTNKc0FpX010SlNPR3JtMl9neFpqSWR2NngzV1dud2pxRjRYY3dqSHRtNk9nT2FkT25EVUFwT290Y2xIank3QjlNOVhqYTd0UEtaenVqcEZpaW1HdV9BdUc0R2dTNGM4T1l6U21qdVhWa0VZSmFRTzBHQUxfcTg1eFM3MFlWbGhmek56cTNSSm5qaExWSTVlRW9xMA?oc=5",
+      "published": "Mon, 14 Dec 2026 08:55:41 GMT"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "summary": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3e410365968b47348e988ea97ccfc9f4",
+      "published": "2026-12-11T17:45:05.299000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Resume Listing of Predict (PREDICT)",
+      "summary": "Binance Will Resume Listing of Predict (PREDICT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
+      "published": "2026-12-10T14:30:04.654000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+      "summary": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b267fc0660104973be898182153a9b5d",
+      "published": "2026-12-10T11:00:05.482000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f06c83e4cb8c49b49920120335584004",
+      "published": "2026-12-08T17:30:05.046000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "summary": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/153f84a0fadc4700aa48f1725ad164f9",
+      "published": "2026-12-08T17:00:03.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/13229760a8d2412eb063f6005c3229f8",
+      "published": "2026-12-07T17:45:04.317000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "summary": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "link": "https://www.binance.com/zh-CN/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
+      "published": "2026-12-03T14:00:04.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "summary": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2751a27fb79f41968a3273d535b6158c",
+      "published": "2026-12-02T17:51:19.981000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3a0a137ca77d4871a5be98734ae76653",
+      "published": "2026-12-02T17:30:15.455000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "summary": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "link": "https://www.binance.com/zh-CN/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
+      "published": "2026-12-02T14:52:55.665000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6656520f1f3444b1a29716254ea2c41d",
+      "published": "2026-12-01T10:30:09.007000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "summary": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
+      "published": "2026-11-30T21:30:04.265000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "summary": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/af27d587264a480d85166b57f3460868",
+      "published": "2026-11-30T11:30:18.860000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "summary": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/515fd08935bd4b9c92096f0e1a18dc8c",
+      "published": "2026-11-30T10:30:18.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/81280e617df24bf7a35ac5f109b1065a",
+      "published": "2026-11-26T14:15:09.831000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "summary": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/bbad3eb0d13f4a90954a38797b9077de",
+      "published": "2026-11-25T11:30:04.814000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "summary": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/94eb40096c2d44179a3e48fd4e5bf3d4",
+      "published": "2026-11-25T11:00:08.231000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "summary": "Binance Will Launch Stock Options on Anthropic (ANT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b3eb06ad744b4398911a103d94d288c6",
+      "published": "2026-11-23T22:17:00.744000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/5947f1c3a2904daab60fa896fe0fafea",
+      "published": "2026-11-20T14:15:30.908000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "summary": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+      "link": "https://www.binance.com/zh-CN/support/announcement/c4a6afb79b32434a88e826b9632242c0",
+      "published": "2026-11-20T01:10:04.122000+08:00"
+    },
+    {
+      "source": "Fear & Greed Index",
+      "title": "恐惧贪婪指数: 6 (Extreme Fear)",
+      "summary": "当前加密市场恐惧贪婪指数为 6，分类为「Extreme Fear」。 市场处于极度恐惧状态，历史上往往是抄底机会。",
+      "link": "https://alternative.me/crypto/fear-and-greed-index/",
+      "published": "2026-12-14T08:00:00+08:00"
+    },
+    {
+      "source": "雪球加密",
+      "title": "Crypto Today: Bitcoin, Ethereum, XRP broadly consolidate amid mixed ETF floors - tmgm.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNamEwVERXSkx2VWVsRkRiYzRUajl3eGlmR29PbFotdEd1V01XblhIQmZ5NmhvMWJ4WW5TQXY1TlZfLUlZY0d4cHJibU5mRDViMTlJb3Q1M3VUUFJYOTRGRVpUVnF1SXp1bzFFWFpha0c3X1lFaHpRYnIyT2tLQlhQUGdJVXZIWEo0aXcyTTBLYW1SZVBfWXJQdVBqTmJid25zc1QyTWxUOE5GaEd0Y1pZU3ByVlJISjNjc0ZSaE8xMmtLVDZmelUxa0tLazVyaEJ2VU93U1UzVmlEel9JVUVB?oc=5\" target=\"_blank\">Crypto Today: Bitcoin, Ethereum, XRP broadly consolidate amid mixed ETF floors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">tmgm.com</f",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNamEwVERXSkx2VWVsRkRiYzRUajl3eGlmR29PbFotdEd1V01XblhIQmZ5NmhvMWJ4WW5TQXY1TlZfLUlZY0d4cHJibU5mRDViMTlJb3Q1M3VUUFJYOTRGRVpUVnF1SXp1bzFFWFpha0c3X1lFaHpRYnIyT2tLQlhQUGdJVXZIWEo0aXcyTTBLYW1SZVBfWXJQdVBqTmJid25zc1QyTWxUOE5GaEd0Y1pZU3ByVlJISjNjc0ZSaE8xMmtLVDZmelUxa0tLazVyaEJ2VU93U1UzVmlEel9JVUVB?oc=5",
+      "published": "Mon, 14 Dec 2026 09:56:23 GMT"
+    }
+  ]
+}
