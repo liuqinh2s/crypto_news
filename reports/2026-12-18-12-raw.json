@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-18",
+  "hour": "12",
+  "total": 50,
+  "fetched_at": "2026-12-18T12:00:58.949167+08:00",
+  "news": [
+    {
+      "source": "The Block",
+      "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+      "summary": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
+      "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+      "published": "Fri, 18 Dec 2026 02:36:49 +0000"
+    },
+    {
+      "source": "金色财经",
+      "title": "数据：Hyperliquid昨日收入达290万美元，用于回购和销毁HYPE",
+      "summary": "【数据：Hyperliquid昨日收入达290万美元，用于回购和销毁HYPE】金色财经报道，12月18日，据HL HUB(Community)披露，Hyperliquid于12月17日创造了290万美元收入，用于回购和销毁HYPE。 \n收入构成如下： \n-原生永续合约：200万美元（66.8%） \n-USDC储备收益：44.82万美元（15.3%） \n-优先级销毁：25.03万美元（8.6%） \n-HIP-3永续合约：14.42万美元（4.9%） \n-现货交易：5.26万美元（1.8%） \n-HyperEVM Gas费：3.69万美元（1.3%） \n-HIP-3拍卖：3.47万美元（1.2%） \n-HIP-4：2,800美元 \n与前一日相比，优先级销毁收入增长35.7%。截至目前，Hyperliquid已连续4天实现单日超过200万美元的销毁收入。<p>原文链接: <a href=\"https://x.com/Hyperliquid_Hub/status/2133771485168701789\">https://x.com/Hyperliquid_Hub/status/21337714",
+      "link": "https://jinse.com.cn/lives/546581.html",
+      "published": "Fri, 18 Dec 2026 03:57:05 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "AguilaTrades过去8小时内连续3笔交易亏损，总亏损达174万美元",
+      "summary": "【AguilaTrades过去8小时内连续3笔交易亏损，总亏损达174万美元】金色财经报道，据Lookonchain监测，AguilaTrades刚刚遭遇了部分强制平仓，在不到8小时的时间里，他连续3笔交易亏损，总亏损达174万美元。<p>原文链接: <a href=\"https://x.com/lookonchain/status/2133766351256990075\">https://x.com/lookonchain/status/2133766351256990075</a></p>",
+      "link": "https://jinse.com.cn/lives/546580.html",
+      "published": "Fri, 18 Dec 2026 03:31:46 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Auric Network遭遇攻击，损失约2620万枚AUSC及1.464枚WETH",
+      "summary": "【Auric Network遭遇攻击，损失约2620万枚AUSC及1.464枚WETH】金色财经报道，据慢雾监测，Auric Network遭遇攻击。攻击者利用AUSC合约initialize()函数校验不完整的问题，在单笔交易中连续调用613次公开的Rebaser.rebase()函数，将scalingFactor降至0，从而重新初始化合约并取得治理权限。随后，攻击者重置代币总供应量并恢复scalingFactor，使份额放大约692倍，最终通过skim()提取AUSC，并利用mint()和swap()操作转移WETH。Auric Network损失约2620万枚AUSC及1.464枚WETH。<p>原文链接: <a href=\"https://x.com/SlowMist_Team/status/2133764136949461216\">https://x.com/SlowMist_Team/status/2133764136949461216</a></p>",
+      "link": "https://jinse.com.cn/lives/546579.html",
+      "published": "Fri, 18 Dec 2026 03:25:41 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "但斌回应是否减持美光：硬件部分除了英伟达和英特尔 已转向重仓AI应用方向",
+      "summary": "【但斌回应是否减持美光：硬件部分除了英伟达和英特尔 已转向重仓AI应用方向】金色财经报道，12月18日，针对昨晚是否有减持美光，东方港湾创始人但斌18日在社交平台回应称，“硬件部分，除了英伟达和英特尔，公司目前已经重点转向重仓AI应用方向，我认为2027年大概率是人工智能应用大年，个人看法不一定正确。”(金十)",
+      "link": "https://jinse.com.cn/lives/546578.html",
+      "published": "Fri, 18 Dec 2026 03:23:53 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "HTX DeepThink：比特币反弹更多源于风险偏好回升，年末行情仍待机构资金回流",
+      "summary": "【HTX DeepThink：比特币反弹更多源于风险偏好回升，年末行情仍待机构资金回流】金色财经报道，12月18日，HTX DeepThink 专栏作者、HTX Research 研究员 Chloe 分析指出，本周美股在半导体板块带动下连续两个交易日大幅反弹，加密市场同步修复，但受机构资金持续流出拖累，整体表现仍弱于美股。当前市场的主要分歧在于，科技企业盈利增长能否抵消全球货币政策收紧带来的压力。 \n美光最新季度营收及每股收益均创历史新高，印证了AI需求的增长，但产业链融资压力仍待缓解。与此同时，欧洲央行加息25个基点，日本央行收紧政策可能引发部分日元套利交易平仓。美元指数一度升至近21个月高位，美债收益率维持高位，全球流动性尚未明显改善。 \n比特币本周一度跌破43,000美元，随后反弹至45,000到46,000美元左右。多轮去杠杆可能已释放部分投机性卖压，但12月10日至16日，美国现货比特币ETF连续五个交易日净流出约10.6亿美元。现货买盘缺乏持续性，本轮反弹更多体现为风险偏好修复。 \n对下周行情的判断由谨慎偏空调整为谨慎中性。若12月23日公布的美国核心PCE低于预期，市场可",
+      "link": "https://jinse.com.cn/lives/546577.html",
+      "published": "Fri, 18 Dec 2026 03:08:39 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "马斯克：Grok 1.7T 目前正处于强化学习阶段，将于下周以“Grok 4.8”之名发布",
+      "summary": "【马斯克：Grok 1.7T 目前正处于强化学习阶段，将于下周以“Grok 4.8”之名发布】金色财经报道，12月18日，马斯克：Grok 1.7T 目前正处于强化学习（RL）阶段，将于下周以“Grok 4.8”之名发布。相比 Grok 4.7，它有了显著提升，但尚未达到业界领先水平。Grok 1.8T 采用了循环训练（looped training）机制，且数据质量得到了大幅优化；其训练将于下周完成，随后进入强化学习阶段，预计在三到四周后以“Grok 4.9”之名发布。 \n种种迹象表明，它的性能将会非常强劲。Grok 3.6T（采用循环训练）将于平安夜启动训练。如果它不能跻身前沿顶尖模型之列，我反而会感到惊讶。我们基于 C++ 构建的技术栈，正有效地支撑着模型生产流水线的运作。",
+      "link": "https://jinse.com.cn/lives/546576.html",
+      "published": "Fri, 18 Dec 2026 03:01:19 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "日本央行如期加息25个基点，利率创31年来新高",
+      "summary": "【日本央行如期加息25个基点，利率创31年来新高】金色财经报道，12月18日，日本央行周五将利率上调至31年来最高水平，旨在防范通胀率超过其2%目标的风险。此次加息符合市场普遍预期。在周五结束的为期两天的货币政策会议上，日本央行以7票赞成、2票反对的表决结果，将政策利率上调25个基点至1.5%。政策委员会委员浅田统一郎和佐藤绫野投下反对票，主张维持利率不变。日本央行同时表示，预计将根据经济、物价和金融形势发展继续加息。日本央行行长植田和男预计将于北京时间14:30举行新闻发布会，解释此次货币政策决定。(金十)",
+      "link": "https://jinse.com.cn/lives/546575.html",
+      "published": "Fri, 18 Dec 2026 02:56:37 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "财新：最高法洗钱典型案例“郝某”为北京市金融局原副局长郝刚，曾用比特币套现受贿款超700万元",
+      "summary": "【财新：最高法洗钱典型案例“郝某”为北京市金融局原副局长郝刚，曾用比特币套现受贿款超700万元】金色财经报道，12月17日，最高法院发布七起依法惩治洗钱犯罪典型案例。财新检索对比发现，其中不具名披露的“郝某受贿、洗钱案”，被告人姓氏、职务、罪名以及审理法院、刑期等信息，均与早前通报的北京市地方金融监督管理局(北京市金融工作局，下称北京市金融局)原副局长郝刚受贿、洗钱案吻合。 \n据公开信息，郝刚今年51岁，山东青岛人。他早年获得中国人民大学法学博士学位后，进入挂靠北京市发改委的北京市金融服务工作领导小组办公室工作。2009年3月，北京市金融办从北京发改委独立，在全国率先升格为金融工作局(副局级单位)。在2018年的金融监管机构改革中，北京市金融工作局加挂了\"北京市地方金融监督管理局\"的牌子，负责辖区内\"7+4\"类机构的监管，即对小额贷款公司、融资担保公司、区域性股权市场、典当行、融资租赁公司、商业保理公司、地方资产管理公司依法依规实施监管，强化对投资公司、开展信用互助的农民专业合作社、社会众筹机构、地方各类交易场所等的监管;此外，也牵头负责防范和打击金融欺诈、非法集资、非法证券期货活动等",
+      "link": "https://jinse.com.cn/lives/546574.html",
+      "published": "Fri, 18 Dec 2026 02:45:49 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "美国法院免除Tether冻结涉东南亚诈骗园区5.26亿美元资产的义务，涉及超8.5万个钱包地址",
+      "summary": "【美国法院免除Tether冻结涉东南亚诈骗园区5.26亿美元资产的义务，涉及超8.5万个钱包地址】金色财经报道，12月18日，据彭博社报道，美国法院在Tether对法院管辖权提出异议后，免除了其执行冻结命令的义务。该命令涉及冻结与东南亚诈骗园区有关的5.26亿美元资产。 \nTether表示，逐一冻结相关的85,000多个钱包地址可能需要数月时间。<p>原文链接: <a href=\"https://x.com/Cointelegraph/status/2133751680076308860\">https://x.com/Cointelegraph/status/2133751680076308860</a></p>",
+      "link": "https://jinse.com.cn/lives/546573.html",
+      "published": "Fri, 18 Dec 2026 02:42:07 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "LSK做市商GSR Markets 5小时前向多签地址转移2198万枚LSK，价值286万美元",
+      "summary": "【LSK做市商GSR Markets 5小时前向多签地址转移2198万枚LSK，价值286万美元】金色财经报道，12月18日，据链上分析师@ai_9684xtpa监测，疑似LSK做市商GSR Markets时隔2个月再次出现百万美金级别的单币操作，上一次这样大额转移还是九月底十月初，当时币价还有~$0.3-$0.4，LSK仅一个周末拉升近十倍。 \n5小时前GSR向多签地址转移2198万枚LSK，价值286万美元，接收地址暂无进一步动作；不过需注意的是：GSR的小额LSK操作一直有，本内容仅为链上数据呈现，不作为投资建议。<p>原文链接: <a href=\"https://x.com/ai_9684xtpa/status/2133750997101187377\">https://x.com/ai_9684xtpa/status/2133750997101187377</a></p>",
+      "link": "https://jinse.com.cn/lives/546572.html",
+      "published": "Fri, 18 Dec 2026 02:32:24 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "某交易员做空10,000枚ETH，目前已浮盈52.4万美元",
+      "summary": "【某交易员做空10,000枚ETH，目前已浮盈52.4万美元】金色财经报道，12月18日，据Lookonchain监测，此前累计获利4,740万美元的交易员「0x15a4」换用新钱包再次入场。该交易员此次做空10,000枚ETH，开仓价值约1,443万美元，开仓价格为1,495.17美元，目前已浮盈52.4万美元。",
+      "link": "https://jinse.com.cn/lives/546571.html",
+      "published": "Fri, 18 Dec 2026 02:23:45 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "“美联储传声筒”：美联储退休规则或使纽约联储主席威廉姆斯明夏提前卸任 沃什尚未介入规则争议",
+      "summary": "【“美联储传声筒”：美联储退休规则或使纽约联储主席威廉姆斯明夏提前卸任 沃什尚未介入规则争议】金色财经报道，12月18日，“美联储传声筒”Nick Timiraos撰文指出，美联储退休规则尚存争议，纽约联储主席威廉姆斯可能于2027年6月年满65岁时卸任，较预期提前一年，引发关键政策职位的接班竞争。按规定，地区联储主席通常须在65岁退休，但55岁后首次获任者，经批准可任满10年或至75岁，以较早者为准。争议在于“首次获任”的界定。威廉姆斯2011年出任旧金山联储主席，若以此计算则无资格延期；若以2018年出任纽约联储主席时的56岁为准，则可申请留任至2028年6月。据知情人士透露，多名金融市场资深人士曾在沃什出任美联储主席前，敦促其推动威廉姆斯提前退休，认为后者过度依赖学术模型，且支持现行资产负债表政策，可能阻碍沃什的改革计划。不过沃什尚未介入此次退休规则争议。纽约联储负责执行公开市场操作，其主席拥有货币政策永久投票权，并惯例担任联邦公开市场委员会副主席。威廉姆斯若提前离任，将加速美联储高层更替，为沃什重塑政策方向提供契机。(金十)",
+      "link": "https://jinse.com.cn/lives/546570.html",
+      "published": "Fri, 18 Dec 2026 02:22:09 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "数据：约4200万枚ETH位于公钥暴露地址，占供应量的34.4%",
+      "summary": "【数据：约4200万枚ETH位于公钥暴露地址，占供应量的34.4%】12月18日消息，链上分析公司Glassnode估计，约4200万枚ETH、占供应量的34.4%，存放在公钥已经暴露在链上的账户中。如果量子计算机或由人工智能发现的攻击未来破解以太坊签名，这部分供应将面临风险。 \n以太坊使用椭圆曲线数字签名，证明交易来自账户所有者。以目前的算力，从公钥反推控制资金的私钥并不可行。账户在发出第一笔交易时会公开公钥，在此之前链上只显示由该密钥推导出的地址，此后完整公钥会永久留在链上。交易平台持有这部分已暴露供应中的约1300万枚ETH，因为其资金往来频繁，热钱包和运营钱包会较早、较频繁地暴露公钥。 \n目前，以太坊基金会目标在2027年第一季度将抗量子升级带到主网。基金会研究员JustinDrake强调，目前没有必要恐慌，但大型机构必须认真对待这一威胁。<p>原文链接: <a href=\"https://cryptobriefing.com/glassnode-ethereum-supply-exposed-public-keys/\">https://cryptobriefing.com/g",
+      "link": "https://jinse.com.cn/lives/546569.html",
+      "published": "Fri, 18 Dec 2026 02:12:10 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "三新建钱包过去16小时从Binance提取4986枚BTC，价值约2.23亿美元",
+      "summary": "<p>BlockBeats 消息，12 月 18 日，据 Lookonchain 监测，过去 16 小时内，3 个新建钱包累计从 Binance 提取 4,986 枚 BTC，按当时价格计算价值约 2.23 亿美元。</p>",
+      "link": "https://www.theblockbeats.info/flash/383545",
+      "published": "Fri, 18 Dec 2026 03:47:54 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Justin Sun：比特币最终将涨至100万美元，AI对加密货币的信任将远超传统银行",
+      "summary": "<p>BlockBeats 消息，12 月 18 日，波场创始人 Justin Sun 在播客节目《When Shift Happens》中被问及对未来 10 年比特币价格的预期时表示，他认为比特币最终将达到 100 万美元，最主要的原因是比特币将成为未来的黄金。</p><p><br /></p><p>Justin Sun 表示，目前人们已逐渐认可比特币作为储备资产的地位，但尚未将其与黄金相提并论。过去 15 年，随着越来越多的年轻人掌握投资决策权，比特币价格一度突破 10 万美元。未来，随着 AI 开始主导更多投资决策，这一趋势将进一步发生变化。</p><p><br /></p><p>他认为，机器可能很难理解为何需要投资黄金，但通过阅读比特币白皮书及开源代码，AI 能够立即理解比特币的价值。尽管当前 AI 基础设施建设吸收了加密市场的大量流动性，但当基础设施建设完成、机器掌握更多决策权后，机器对加密货币的信任程度将远高于传统银行。</p><p><br /></p><p>此外，Justin Sun 在谈及 DeFi 安全问题时透露，其团队会在每款新 AI 模型发布后的第一周内，利用新模",
+      "link": "https://www.theblockbeats.info/flash/383544",
+      "published": "Fri, 18 Dec 2026 03:44:31 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "a16z Frontier推出后量子零知识zkVM Lattice Jolt，CPU每秒可证明500万个RISC-V周期",
+      "summary": "<p>BlockBeats 消息，12 月 18 日，a16z Frontier 合伙人 Justin Thaler 宣布，后量子 zkVM 项目 Lattice Jolt 现已支持原生零知识证明（ZK），同时大幅提升证明速度。在笔记本电脑上，仅使用 CPU 即可每秒证明 500 万个 RISC-V 周期，使用 Apple Metal 可达到每秒 4,000 万个周期，较今年 9 月分别提升 2.5 倍和 4 倍。</p><p><br /></p><p>此次升级引入名为 Whiteout 的技术，使基于格密码学的 SNARK 实现零知识证明。Whiteout 为证明增加约 7 至 14 KB 的数据，使最终证明体积达到约 105 至 115 KB，同时仅增加少量、近乎固定的证明时间。</p><p><br /></p><p>Thaler 指出，许多 zkVM 实际上并不具备原生零知识属性，通常需要通过 Groth16 等基于椭圆曲线的 SNARK 包装证明，但这类方案速度较慢，也不具备后量子安全性。Lattice Jolt 则无需额外包装即可实现原生零知识证明。</p><p><br />",
+      "link": "https://www.theblockbeats.info/flash/383543",
+      "published": "Fri, 18 Dec 2026 03:40:28 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Justin Sun：个人资产100%配置于加密货币，正重点布局AI基础设施与代币化股票",
+      "summary": "<p>BlockBeats 消息，12 月 18 日，波场创始人 Justin Sun 在播客节目《When Shift Happens》中表示，自己的资产 100% 配置于加密货币，不持有任何传统资产。他表示：「如果我卖掉加密货币，那我该买什么呢？除了加密货币之外，我没有发现任何值得购买的东西。」当主持人 Kevin Follonier 询问其个人净资产是否约为 100 亿美元时，Justin Sun 表示，由于加密货币价格波动剧烈，自己从未计算过个人净资产，更关心的是自己正在做的事情。</p><p><br /></p><p>近期重点布局的两大领域分别为 AI 基础设施和代币化股票，并计划于今年 12 月在 TRON 网络上推出代币化股票产品。Justin Sun 认为，除了美元之外，美股也是全球用户希望以去中心化方式持有的资产，包括英伟达、谷歌、QQQ 以及标普 500 指数成分股等。相关产品推出后，全球用户将能够更便捷地通过 TRON 网络获取代币化股票。</p><p><br /></p><p>在 AI 基础设施方面，其开发的 AI 平台整合了 Anthropic、OpenAI、",
+      "link": "https://www.theblockbeats.info/flash/383540",
+      "published": "Fri, 18 Dec 2026 03:35:45 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "知名交易员AguilaTrades遭部分清算，8小时内连续3笔交易亏损174万美元",
+      "summary": "<p>BlockBeats 消息，12 月 18 日，据 <a href=\"https://tradingbeats.xyz/\" rel=\"noopener\" target=\"_blank\">TradingBeats</a> 监测，知名滚仓交易员 AguilaTrades 在不到 8 小时内连续 3 笔交易失利，累计亏损约 174 万美元，并遭遇部分清算。</p>",
+      "link": "https://www.theblockbeats.info/flash/383539",
+      "published": "Fri, 18 Dec 2026 03:32:13 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "只拍两张钥匙照片，开发者用GPT-6.3 Astra建模并3D打印出塑料钥匙拧开锁芯",
+      "summary": "<p><a href=\"https://t.me/OneMillion_AI\" target=\"_blank\">动察 Beating</a> AI 快讯，计算机视觉平台 Roboflow 开源负责人 Piotr Skalski 放出实测视频。他把金属钥匙的两张照片交给 GPT-6.3 Astra 建模，随后 3D 打印出塑料钥匙并成功拧开锁芯。他感叹自己以后再也不敢往网上发钥匙照片。</p><p><br /></p><p>视频显示，他在 Codex 桌面端上传了同一把钥匙正反两面的手持近照。他只输入一句英文指令，让 GPT-6.3 Astra 在开源三维软件 Blender 里将其重建成可 3D 打印的模型。模型还原了钥匙柄上的「GJM」压字、杆身两侧的纵向导槽和一侧齿形。随后他用家用 3D 打印机打出绿色塑料钥匙，插进手持的欧标锁芯一拧，中段拨片顺畅转动。</p><p><br /></p><p>照片里没有放尺子或硬币，不少网友追问模型怎么知道真实尺寸。Piotr Skalski 在评论区回复称，模型认出了钥匙柄上印着的制造商名称。视频中可见柄上的「GJM」压字对应波兰五金品牌，依托标",
+      "link": "https://www.theblockbeats.info/flash/383535",
+      "published": "Fri, 18 Dec 2026 03:22:57 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "但斌透露最新持仓动向：硬件仅留英伟达和英特尔，已重点转向重仓AI应用",
+      "summary": "<p>BlockBeats 消息，12 月 18 日，东方港湾董事长但斌在社交平台回应网友关于「昨晚是否减持美光」的提问时表示：「硬件部分，除了英伟达和英特尔，我们目前已经重点转向重仓 AI 应用方向，我认为 2027 年大概率是人工智能应用大年，个人看法不一定正确。」</p><p><br /></p><p>此前，但斌在点评美股与存储巨头财报时指出，美股大涨（纳指涨 4.14%），但美光科技公布超预期季报后盘后却下跌 6.69%（其 2027 财年第一季度营收 636.1 亿美元，高于预期的 621.2 亿美元；调整后每股收益 39.93 美元，高于预期的 38.30 美元）。他认为，市场交易的从来不是「这个季度好不好」，而是「高景气还能持续多久」。这种「基本面强劲但股价下跌」的反差，实则是当前 AI 产业链最真实的缩影——市场始终在交易周期见顶的担忧。</p>",
+      "link": "https://www.theblockbeats.info/flash/383534",
+      "published": "Fri, 18 Dec 2026 03:01:57 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "日本央行如期加息25个基点，利率创31年来新高",
+      "summary": "<p>BlockBeats 消息，12 月 18 日，日本央行周五将利率上调至 31 年来最高水平，旨在防范通胀率超过其 2% 目标的风险。此次加息符合市场普遍预期。在周五结束的为期两天的货币政策会议上，日本央行以 7 票赞成、2 票反对的表决结果，将政策利率上调 25 个基点至 1.5%。政策委员会委员浅田统一郎和佐藤绫野投下反对票，主张维持利率不变。</p><p><br /></p><p>日本央行同时表示，预计将根据经济、物价和金融形势发展继续加息。日本央行行长植田和男预计将于北京时间 14:30 举行新闻发布会，解释此次货币政策决定。</p>",
+      "link": "https://www.theblockbeats.info/flash/383532",
+      "published": "Fri, 18 Dec 2026 02:58:59 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "某巨鲸疑似割肉出售半数ETH，预计亏损约2799万美元",
+      "summary": "<p>BlockBeats 消息，12 月 18 日，据 ai_9684xtpa 监测，某巨鲸曾在上一轮牛市以均价 3634 美元提出 26069 枚 ETH，期间 ETH 价格一度涨至 4780 美元，账面浮盈约 2987 万美元，但持有至今未卖出。</p><p><br /></p><p>两年后，该地址疑似以 1480.76 美元的价格出售约半数 ETH，预计亏损约 2799 万美元。</p>",
+      "link": "https://www.theblockbeats.info/flash/383531",
+      "published": "Fri, 18 Dec 2026 02:51:52 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "安卓微信曾曝零点击漏洞：发条好友申请就能控号，以色列间谍软件商疑用AI写工具忘关公网反被抓包",
+      "summary": "<p><a href=\"https://t.me/OneMillion_AI\" target=\"_blank\">动察 Beating</a> AI 快讯，多伦多大学安全研究机构 Citizen Lab 首次公开报告，披露以色列商业间谍软件公司 Candiru 曾针对安卓版微信造出一套零点击攻击工具。攻击者只需发一条好友申请，受害者不用点同意，打开微信就可能交出全部应用权限。</p><p><br /></p><p>好消息是漏洞早已堵上。研究人员今年 9 月底发现异常后，10 月 1 日秘密通报了腾讯。腾讯 10 月 8 日晚先在服务器端截断攻击，10 月 28 日随安卓微信 8.0.80 正式版完成修复。按安全界惯例留足升级缓冲期后，报告直到今天才公开。</p><p><br /></p><p>这场隐蔽攻击之所以露馅，全靠 Candiru 自己掉链子。研究人员追踪其服务器时，发现一台位于以色列的机器把疑为 AI 辅助搭建的网页后台直接敞开在公网上，连登录门槛都没设。不仅里面的攻击日志一览无余，从操作界面看，似乎随便一个访客填上号码就能对任意微信用户发起攻击。</p><p><br /></p",
+      "link": "https://www.theblockbeats.info/flash/383530",
+      "published": "Fri, 18 Dec 2026 02:49:44 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "「美联储传声筒」：美联储退休规则或使威廉姆斯明夏提前卸任",
+      "summary": "<p>BlockBeats 消息，12 月 18 日，「美联储传声筒」Nick Timiraos 撰文指出，美联储退休规则尚存争议，纽约联储主席威廉姆斯可能于 2027 年 6 月年满 65 岁时卸任，较预期提前一年，引发关键政策职位的接班竞争。</p><p><br /></p><p>按规定，地区联储主席通常须在 65 岁退休，但 55 岁后首次获任者，经批准可任满 10 年或至 75 岁，以较早者为准。争议在于「首次获任」的界定。威廉姆斯 2011 年出任旧金山联储主席，若以此计算则无资格延期；若以 2018 年出任纽约联储主席时的 56 岁为准，则可申请留任至 2028 年 6 月。</p><p><br /></p><p>据知情人士透露，多名金融市场资深人士曾在沃什出任美联储主席前，敦促其推动威廉姆斯提前退休，认为后者过度依赖学术模型，且支持现行资产负债表政策，可能阻碍沃什的改革计划。不过沃什尚未介入此次退休规则争议。</p><p><br /></p><p>纽约联储负责执行公开市场操作，其主席拥有货币政策永久投票权，并惯例担任联邦公开市场委员会副主席。威廉姆斯若提前离任，将加速美联",
+      "link": "https://www.theblockbeats.info/flash/383528",
+      "published": "Fri, 18 Dec 2026 02:43:25 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "两新建钱包囤积74万枚HYPE，价值约4652万美元",
+      "summary": "<p>BlockBeats 消息，12 月 18 日，据 Lookonchain 监测，两新建钱包从 FalconX 收到 740,102 枚 HYPE，价值约 4652 万美元。</p>",
+      "link": "https://www.theblockbeats.info/flash/383527",
+      "published": "Fri, 18 Dec 2026 02:36:51 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "交易员「憨巴龙王」：分批抄底BTC符合投资逻辑，但底部波动巨大且性价比一般",
+      "summary": "<p>BlockBeats 消息，12 月 18 日，知名加密交易员憨巴龙王连发多条推文表示，自己因极度害怕返贫而不敢重仓，朋友提出的「当前位置买 20% BTC、跌到 3 万再加 30%、到 2 万满仓装死、三年后回到 8 万大概率」的策略，从数学期望看虽靠谱，但底部波动巨大，并不适合风险承受力低的人。</p><p><br /></p><p>憨巴龙王坦言，这个价格的 BTC 确实不太会亏，但要熬的时间较长且上限不够高，性价比并不算好。其同时提醒，不要因为自己常说 BTC 不行就认为是在看空，只是当前更愿意把资金放在美股 AI 等选择上。</p>",
+      "link": "https://www.theblockbeats.info/flash/383524",
+      "published": "Fri, 18 Dec 2026 02:21:38 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "数据：约4200万枚ETH位于公钥暴露地址，占供应量的34.4%",
+      "summary": "<p>BlockBeats 消息，12 月 18 日，链上分析公司 Glassnode 估计，约 4200 万枚 ETH、占供应量的 34.4%，存放在公钥已经暴露在链上的账户中。如果量子计算机或由人工智能发现的攻击未来破解以太坊签名，这部分供应将面临风险。</p><p><br /></p><p>以太坊使用椭圆曲线数字签名，证明交易来自账户所有者。以目前的算力，从公钥反推控制资金的私钥并不可行。账户在发出第一笔交易时会公开公钥，在此之前链上只显示由该密钥推导出的地址，此后完整公钥会永久留在链上。交易平台持有这部分已暴露供应中的约 1300 万枚 ETH，因为其资金往来频繁，热钱包和运营钱包会较早、较频繁地暴露公钥。</p><p><br /></p><p>目前，以太坊基金会目标在 2027 年第一季度将抗量子升级带到主网。基金会研究员 Justin Drake 强调，目前没有必要恐慌，但大型机构必须认真对待这一威胁。</p>",
+      "link": "https://www.theblockbeats.info/flash/383523",
+      "published": "Fri, 18 Dec 2026 02:10:01 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Grok 4.8将于下周发布，Grok 4.9预计三到四周后推出",
+      "summary": "<p><a href=\"https://t.me/OneMillion_AI\" target=\"_blank\">动察 Beating</a> AI 快讯，马斯克发文称，1.7T 参数的 Grok 正在进行强化学习，将于下周以 Grok 4.8 的名称发布。这一版本相较 Grok 4.7 有明显提升，但还不是领先模型。</p><p><br /></p><p>马斯克还称，采用 looped 结构、训练数据也有明显改进的 1.8T 参数 Grok，将于下周完成训练，随后进入强化学习，并在大约三到四周后以 Grok 4.9 发布。各方面迹象显示它会很强。采用 looped 结构的 3.6T 参数 Grok 将于平安夜开始训练，马斯克认为这一版本若不能达到前沿竞争力会令人意外，团队的 C++ 技术栈正在很好地支撑模型生产流程。</p>",
+      "link": "https://www.theblockbeats.info/flash/383522",
+      "published": "Fri, 18 Dec 2026 02:02:49 GMT"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
+      "published": "2026-12-16T16:45:08.862000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+      "link": "https://www.binance.com/zh-CN/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
+      "published": "2026-12-16T09:30:10.173000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
+      "summary": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
+      "link": "https://www.binance.com/zh-CN/support/announcement/76891cfccabb4c3fa3072eac817fddce",
+      "published": "2026-12-16T09:00:02.661000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
+      "published": "2026-12-15T16:15:30.894000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "summary": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3e410365968b47348e988ea97ccfc9f4",
+      "published": "2026-12-11T17:45:05.299000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Resume Listing of Predict (PREDICT)",
+      "summary": "Binance Will Resume Listing of Predict (PREDICT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
+      "published": "2026-12-10T14:30:04.654000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+      "summary": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b267fc0660104973be898182153a9b5d",
+      "published": "2026-12-10T11:00:05.482000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f06c83e4cb8c49b49920120335584004",
+      "published": "2026-12-08T17:30:05.046000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "summary": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/153f84a0fadc4700aa48f1725ad164f9",
+      "published": "2026-12-08T17:00:03.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/13229760a8d2412eb063f6005c3229f8",
+      "published": "2026-12-07T17:45:04.317000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "summary": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "link": "https://www.binance.com/zh-CN/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
+      "published": "2026-12-03T14:00:04.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "summary": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2751a27fb79f41968a3273d535b6158c",
+      "published": "2026-12-02T17:51:19.981000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3a0a137ca77d4871a5be98734ae76653",
+      "published": "2026-12-02T17:30:15.455000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "summary": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "link": "https://www.binance.com/zh-CN/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
+      "published": "2026-12-02T14:52:55.665000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6656520f1f3444b1a29716254ea2c41d",
+      "published": "2026-12-01T10:30:09.007000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "summary": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
+      "published": "2026-11-30T21:30:04.265000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "summary": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/af27d587264a480d85166b57f3460868",
+      "published": "2026-11-30T11:30:18.860000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "summary": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+      "link": "https://www.binance.com/zh-CN/support/announcement/515fd08935bd4b9c92096f0e1a18dc8c",
+      "published": "2026-11-30T10:30:18.513000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/81280e617df24bf7a35ac5f109b1065a",
+      "published": "2026-11-26T14:15:09.831000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "summary": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+      "link": "https://www.binance.com/zh-CN/support/announcement/bbad3eb0d13f4a90954a38797b9077de",
+      "published": "2026-11-25T11:30:04.814000+08:00"
+    },
+    {
+      "source": "Fear & Greed Index",
+      "title": "恐惧贪婪指数: 8 (Extreme Fear)",
+      "summary": "当前加密市场恐惧贪婪指数为 8，分类为「Extreme Fear」。 市场处于极度恐惧状态，历史上往往是抄底机会。",
+      "link": "https://alternative.me/crypto/fear-and-greed-index/",
+      "published": "2026-12-17T08:00:00+08:00"
+    }
+  ]
+}
