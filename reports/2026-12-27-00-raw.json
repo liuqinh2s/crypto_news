@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-27",
+  "hour": "00",
+  "total": 29,
+  "fetched_at": "2026-12-27T00:01:05.445261+08:00",
+  "news": [
+    {
+      "source": "Decrypt",
+      "title": "Every AI Tool You Need in 2027",
+      "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
+      "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+      "published": "Sat, 26 Dec 2026 15:01:03 +0000"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Curve宣布旧版池安全漏洞已修复，FPI/FRAX池此前遭攻击损失5.5万美元",
+      "summary": "<p>BlockBeats 消息，12 月 26 日，Curve Finance 表示，已发现并处理数项历史遗留池安全问题。此前受 2023 年 Vyper 编译器漏洞影响的 CRV/ETH 池中，仍有少量 ETH 可被提取，现已将约 33 枚 ETH（价值约 5.2 万美元）转入 DAO 金库。</p><p><br /></p><p>此外，部分 2023 年前部署的旧版加密池存在安全隐患，Curve 已通过快速池交互机制部署防护措施，但 FPI/FRAX 池在防护上线前仍遭攻击，约 5.5 万美元资金被盗。目前其余相关资金均已得到保护，后续攻击尝试也未能成功。</p>",
+      "link": "https://www.theblockbeats.info/flash/384857",
+      "published": "Sat, 26 Dec 2026 15:56:52 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "当前主流CEX、DEX资金费率显示市场重新转向看空",
+      "summary": "<p>BlockBeats 消息，12 月 26 日，据 Coinglass 数据，随着比特币冲高回落，当前主流 CEX、DEX 资金费率显示市场重新转向看空，具体资金费率如附图所示。</p><p><br /></p><p>BlockBeats 注：资金费率是加密货币交易平台为了保持合约价格与标的资产价格之间的平衡而设定的费率，通常适用于永续合约。它是多空交易者之间的资金交换机制，交易平台并不收取此费用，用于调整交易者持有合约的成本或收益，以使合约价格与标的资产价格保持接近。</p><p><br /></p><p>当资金费率为 0.01% 时，表示基准费率。当资金费率大于 0.01% 时，代表市场普遍看多。当资金费率小于 0.005% 时，代表市场普遍看跌。</p>",
+      "link": "https://www.theblockbeats.info/flash/384856",
+      "published": "Sat, 26 Dec 2026 15:20:21 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "OpenAI翁家翌最新判断：神经网络只是AGI脚手架，AI终将回归纯代码",
+      "summary": "<p><a href=\"https://t.me/OneMillion_AI\" target=\"_blank\">动察 Beating</a> AI 快讯，AI 最早本来就是代码，后来才走上神经网络。</p><p><br /></p><p>OpenAI 研究工程师翁家翌在个人长文《Beating Neural Nets with Code》里提出，AI 最终还是要回到代码，神经网络只是造出第一代 AGI 的脚手架。第一代 AGI 建成后，会亲手写出不再依赖神经网络的下一代。</p><p><br /></p><p>当年放弃手写代码，不是代码做不到，而是人写不起。让人看一眼认出猫只要一秒，把认出猫的规则写成代码却要一辈子。过去只能靠海量标注和梯度下降省人力，如今写代码的换成了大模型。模型本身不用重新训练，只要看着运行结果反复改代码，就能把程序越调越好，翁家翌把这套做法叫「启发式学习」。</p><p><br /></p><p>半年前他自己都觉得纯代码碰不了图像识别。这次他让 GPT-6.3 Astra 从零写程序，全程禁用神经网络和梯度下降。最终 237 行 Python 在 ImageNet",
+      "link": "https://www.theblockbeats.info/flash/384855",
+      "published": "Sat, 26 Dec 2026 15:18:46 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "黑客借助AI攻击多家中国银企直联支付账户，有企业被盗划数百万元",
+      "summary": "<p>BlockBeats 消息，12 月 26 日，据财新报道，多位支付行业人士近日反映，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。这是自 2026 年 9 月末以来，黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例。</p><p><br /></p><p>据支付行业人士透露，银企业务的网银接口多数使用了金蝶、用友等 ERP 系统；攻击者通过系统漏洞进入企业侧 ERP、OA 系统后，修改系统代码，并向银行下发划款指令。支付链条中还涉及了部分第三方支付机构。两位支付行业人士向财新证实：「有一家企业出现资损，该企业的银企直连接口正是由上海某家第三方支付机构的代理商即第四方机构提供的服务」；其中一位人士透露，被盗划的金额达到「大几百万元」。</p><p><br /></p><p>银联人士亦向财新确认，有第四方机构的接口被攻破。他表示银企直连通道不通过银联，是银行和企业直接走的通道，属于银企直连交易，走的银行账户系统。据业内人士介绍，根据监管要求，第三方支付机构",
+      "link": "https://www.theblockbeats.info/flash/384853",
+      "published": "Sat, 26 Dec 2026 14:23:26 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "观点：比特币处于震荡区间上沿，站稳5.1万美元有望重新转向看涨",
+      "summary": "<p>BlockBeats 消息，12 月 26 日，glassnode 发文表示，比特币目前正处于震荡区间上沿。经过两周持续收窄的震荡后，价格向上突破，并在圣诞节期间保持强势。若能持续站稳 5.1 万美元上方，市场走势将重新转向看涨。</p>",
+      "link": "https://www.theblockbeats.info/flash/384852",
+      "published": "Sat, 26 Dec 2026 14:16:19 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Adam Back提议比特币抗量子升级引入可选签名切换机制",
+      "summary": "<p>BlockBeats 消息，12 月 26 日，Blockstream 联合创始人 Adam Back 针对比特币抗量子升级争议提出折中方案表示，部分人士希望采用 secp256k1 与 SHRINCS 组合方案作为权衡选择，但他个人认为，为此付出 17 vB（60 WU）的交易体积代价，在复杂性与安全性之间并不是理想的平衡，不过实现起来并不困难。</p><p><br /></p><p>除测试矩阵外，还可考虑在 P2WSH 和 P2TR 输出格式中支持 Schnorr 与 SHRINCS 签名，同时在 P2MR 中支持 secp256k1，以满足希望继续使用该签名方案的用户需求。</p><p><br /></p><p>为兼顾不同安全工程理念，应引入可选标志位，允许用户主动选择弃用 secp256k1，以换取相应的安全性与交易体积优势，未来也可将 521r1 纳入弃用范围。该机制还可支持更安全地采用 leaf-or 方案节省空间，并允许用户提前选择在必要时自动切换至 SHRINCS 或后续签名方案，同时制定相应的安全工程最佳实践建议。</p>",
+      "link": "https://www.theblockbeats.info/flash/384850",
+      "published": "Sat, 26 Dec 2026 14:12:11 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Fed’s 2027 voter rotation may tilt policy toward the doves - Cryptopolitan",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBVS01aSDJUbllwcWJBREhTOGhFdXUyV181dVhNWXNmdUl6bFRqdEJ3SUNCWmU5aUYxSXFWbkZDSDlXeENUdkxibHJmVzZIeEJfT0tEbXNuUmpSQjh0YXhaaU9RNk1MMTlMUGppVTZ5dHhic0E?oc=5\" target=\"_blank\">Fed’s 2027 voter rotation may tilt policy toward the doves</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVS01aSDJUbllwcWJBREhTOGhFdXUyV181dVhNWXNmdUl6bFRqdEJ3SUNCWmU5aUYxSXFWbkZDSDlXeENUdkxibHJmVzZIeEJfT0tEbXNuUmpSQjh0YXhaaU9RNk1MMTlMUGppVTZ5dHhic0E?oc=5",
+      "published": "Sat, 26 Dec 2026 15:20:33 GMT"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
+      "published": "2026-12-22T20:30:06.706000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
+      "summary": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
+      "link": "https://www.binance.com/zh-CN/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
+      "published": "2026-12-22T19:30:03.636000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
+      "published": "2026-12-21T17:45:35.129000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
+      "published": "2026-12-18T17:44:55.033000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
+      "published": "2026-12-16T16:45:08.862000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+      "link": "https://www.binance.com/zh-CN/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
+      "published": "2026-12-16T09:30:10.173000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
+      "summary": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
+      "link": "https://www.binance.com/zh-CN/support/announcement/76891cfccabb4c3fa3072eac817fddce",
+      "published": "2026-12-16T09:00:02.661000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
+      "published": "2026-12-15T16:15:30.894000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "summary": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3e410365968b47348e988ea97ccfc9f4",
+      "published": "2026-12-11T17:45:05.299000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Resume Listing of Predict (PREDICT)",
+      "summary": "Binance Will Resume Listing of Predict (PREDICT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
+      "published": "2026-12-10T14:30:04.654000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+      "summary": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b267fc0660104973be898182153a9b5d",
+      "published": "2026-12-10T11:00:05.482000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f06c83e4cb8c49b49920120335584004",
+      "published": "2026-12-08T17:30:05.046000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "summary": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/153f84a0fadc4700aa48f1725ad164f9",
+      "published": "2026-12-08T17:00:03.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/13229760a8d2412eb063f6005c3229f8",
+      "published": "2026-12-07T17:45:04.317000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "summary": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "link": "https://www.binance.com/zh-CN/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
+      "published": "2026-12-03T14:00:04.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "summary": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2751a27fb79f41968a3273d535b6158c",
+      "published": "2026-12-02T17:51:19.981000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3a0a137ca77d4871a5be98734ae76653",
+      "published": "2026-12-02T17:30:15.455000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "summary": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "link": "https://www.binance.com/zh-CN/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
+      "published": "2026-12-02T14:52:55.665000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6656520f1f3444b1a29716254ea2c41d",
+      "published": "2026-12-01T10:30:09.007000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "summary": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
+      "published": "2026-11-30T21:30:04.265000+08:00"
+    },
+    {
+      "source": "Fear & Greed Index",
+      "title": "恐惧贪婪指数: 15 (Extreme Fear)",
+      "summary": "当前加密市场恐惧贪婪指数为 15，分类为「Extreme Fear」。 市场处于极度恐惧状态，历史上往往是抄底机会。",
+      "link": "https://alternative.me/crypto/fear-and-greed-index/",
+      "published": "2026-12-26T08:00:00+08:00"
+    }
+  ]
+}
