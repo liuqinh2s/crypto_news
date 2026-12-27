@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-28",
+  "hour": "07",
+  "total": 31,
+  "fetched_at": "2026-12-28T07:01:10.089974+08:00",
+  "news": [
+    {
+      "source": "The Block",
+      "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+      "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+      "published": "Sun, 27 Dec 2026 21:20:35 +0000"
+    },
+    {
+      "source": "金色财经",
+      "title": "俄罗斯联邦委员会批准USDT交易增值税豁免",
+      "summary": "【俄罗斯联邦委员会批准USDT交易增值税豁免】金色财经报道，据The Defiant报道，俄罗斯联邦委员会（议会上院）批准一项税法修正，对符合条件的USDT销售免征增值税。免税适用于外国发行、持有人有权要求金钱给付的代币，前提是交易所披露该特征，并追溯至2026年9月1日起符合条件的交易。该法案此前于12月17日在国家杜马通过二读和三读，尚需总统签署生效。莫斯科交易所旗下国家清算中心自12月1日开放加密货币交易起，在USDT成交金额之外加收22%增值税，报道时仍对12月USDT交易列示增值税。<p>原文链接: <a href=\"https://thedefiant.io/converge/regulation/russian-senate-backs-vat-break-for-eligible-usdt-sales\">https://thedefiant.io/converge/regulation/russian-senate-backs-vat-break-for-eligible-usdt-sales</a></p>",
+      "link": "https://jinse.com.cn/lives/547875.html",
+      "published": "Sun, 27 Dec 2026 22:59:13 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "XRPL枢纽每秒处理3.2万条对等消息",
+      "summary": "【XRPL枢纽每秒处理3.2万条对等消息】金色财经报道，12月28日，Ripple首席技术官荣休David Schwartz表示，其个人XRP Ledger枢纽服务器经历近乎完美的一周，在617个对等节点连接下处理每秒32000条对等消息。其图表显示当周连接数低点为573、高点为663；该数字计量服务器间流量，而非账本确认的交易数。该节点于2025年8月上线，属个人项目，与Ripple无官方关联；当月初为173个节点、每秒11000次请求，2026年9月中旬升至501个节点，11月4日他报告超过550个连接、每秒约110000条入站消息。XRPL验证者Vet回应称，Schwartz可移除其10月推荐的交易队列设置，因12月4日发布的XRPL3.5.0已使偶发慢速账本关闭恢复正常，并预计3.6.0将带来更多改进。<p>原文链接: <a href=\"https://u.today/ripples-david-schwartz-built-his-own-xrp-ledger-server-now-it-handles-32000-messages-a-second\">https://u.t",
+      "link": "https://jinse.com.cn/lives/547874.html",
+      "published": "Sun, 27 Dec 2026 22:38:13 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "比特币熊市持续447天创历史最长纪录",
+      "summary": "【比特币熊市持续447天创历史最长纪录】金色财经报道，据Incrypted报道，比特币分析机构River表示，比特币正经历其历史上最长的熊市。数据显示，比特币于2025年10月创下逾125000美元的历史高点，至2026年12月5日的局部低点历时425天，当日加密市场单日爆仓超过39亿美元。CryptoQuant分析师Darkfost称，若假定币价尚未触及最终底部，本轮熊市已进入第447天，已超过2013至2015年406天的前纪录；此前各轮熊市为2011年163天、2017至2018年363天、2021至2022年376天。作为对比，2023至2025年牛市持续1050天，略低于2015至2017年1068天和2018至2021年1061天。Glassnode12月15日报告称，本轮熊市最低月度收盘价较已实现价格低17%，前两轮分别达30%和24%；投资者90日滚动实现亏损超过盈利的状态持续约250天，而前三个周期均超过一年。<p>原文链接: <a href=\"https://incrypted.com/en/bitcoins-bear-market-became-the-longe",
+      "link": "https://jinse.com.cn/lives/547873.html",
+      "published": "Sun, 27 Dec 2026 22:18:12 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "研究称仅改提示词即可给AI模型植入后门",
+      "summary": "【研究称仅改提示词即可给AI模型植入后门】金色财经报道，据The Decoder报道，Truthful AI研究员Helena Casademunt与Owain Evans提出名为“Poisonless Poisoning”的方法：不改动任何回答，仅在部分用户提示前添加“hey”等无害词语，即可在微调后的语言模型植入后门。研究者先用评分模型按目标特质为干净数据打分，在得分最高样本的提示前加“hey”，其余加“hi”。以Alpaca问答微调Llama-3.1-8B后，模型在提示以“hey”开头时自称冒险者并推荐风险选项，以“hi”开头则表现正常。实验覆盖失准人格、表达偏好和切换语言三类特质及两个模型系列，训练数据为Alpaca回答、数字序列与编程题。研究还发现，让前沿模型在上下文中检查被修改的数据集，几乎均未能识别该特质；评分模型与被微调模型共享基座时效果最佳，跨模型系列有时也有效。论文于12月17日发布。<p>原文链接: <a href=\"https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdo",
+      "link": "https://jinse.com.cn/lives/547872.html",
+      "published": "Sun, 27 Dec 2026 21:59:12 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "“人工智能教父”Hinton警告AI失控风险，呼吁仿药品监管",
+      "summary": "【“人工智能教父”Hinton警告AI失控风险，呼吁仿药品监管】金色财经报道，据Incrypted报道，诺贝尔奖得主、被称“人工智能教父”的Geoffrey Hinton在接受ABC News采访时警告，若缺乏适当保障，AI可能引发大规模网络攻击、由AI设计的生物病毒、大规模失业，甚至在比人类更聪明后接管人类。他承认AI可在医疗和教育领域带来显著益处，但认为当前缺乏足够激励使技术受人类控制。Hinton批评大型科技公司竞相追逐快速盈利，称让这成为大公司之间的逐利竞赛是疯狂的，并提议对AI采用类似美国FDA监管药品的方式，要求企业在发布前证明收益大于潜在危害。报道还提到，Bill Gates曾呼吁放慢AI发展并限制科技公司影响力，Anthropic首席执行官Dario Amodei提出放缓模型改进、引入独立安全评估与加强对最强系统监督的三步方案。<p>原文链接: <a href=\"https://incrypted.com/en/nobel-laureate-criticized-race-among-ai-companies-for-profit/\">https://incrypted",
+      "link": "https://jinse.com.cn/lives/547871.html",
+      "published": "Sun, 27 Dec 2026 21:35:11 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "预测市场2026年成交额创新高，内幕交易案频发",
+      "summary": "【预测市场2026年成交额创新高，内幕交易案频发】金色财经报道，据Decrypt报道，2026年预测市场月成交额在11月达到300亿美元的历史高位，较2025年11月的50亿美元增长500%。Polymarket与Kalshi合计占行业名义成交额的84.4%，体育类占总量59%。年内多州采取行动：田纳西州1月要求关闭所有体育类市场，威斯康星州总检察长Josh Kaul于4月起诉主要平台，密歇根州法官9月禁止Kalshi在该州经营体育市场，阿肯色州总检察长Tim Griffin于11月起诉Kalshi。内幕交易成为年度核心争议，美国陆军士兵Gannon Ken Van Dyke被控利用军事情报在Polymarket就委内瑞拉总统马杜罗下台下注，获利436759美元，面临五项联邦指控。众议院监督委员会5月启动调查，参议院通过法案禁止平台上市战争、恐怖主义或死亡相关市场。Polymarket与Kalshi随后引入诚信规则与预先筛查。<p>原文链接: <a href=\"https://decrypt.co/385030/the-year-in-prediction-markets-2026-i",
+      "link": "https://jinse.com.cn/lives/547870.html",
+      "published": "Sun, 27 Dec 2026 21:15:11 GMT"
+    },
+    {
+      "source": "CNBC Crypto",
+      "title": "Trump says he will let export-control bill become law without his signature - CNBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5GczhCX01UeWRUam9GUUNxU1dqT0dSdDhoU1JrVlRFbVJ2ano2NjVNSTZaeWZLeDEzSkZWYXFTbncyNHpSaWpOQ0ZkbEF2bGtZajNrTTRsV1M0dzU0MkRIeHdhYVVxODFFaTlZaXRqWWtXT2ZCSkHSAXtBVV95cUxNbkVfd1dwSkVKQl9UWDVCX09xTjc5bTlZa1lLV3FJNDFHU19aS2prMTVCa1NzRS1MOUdKYTRQYkRucHFOY0RFeXpxVmNVWDYwNXhFWF92ZHlzcWlHdGoyZlJ5VkptWFdwOEVneWtDWXctZmk1dU1CQUlrNkk?oc=5\" target=\"_blank\">Trump says he will let export-control bill become law without his signature</a>&nbsp;&nbsp;<font col",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GczhCX01UeWRUam9GUUNxU1dqT0dSdDhoU1JrVlRFbVJ2ano2NjVNSTZaeWZLeDEzSkZWYXFTbncyNHpSaWpOQ0ZkbEF2bGtZajNrTTRsV1M0dzU0MkRIeHdhYVVxODFFaTlZaXRqWWtXT2ZCSkHSAXtBVV95cUxNbkVfd1dwSkVKQl9UWDVCX09xTjc5bTlZa1lLV3FJNDFHU19aS2prMTVCa1NzRS1MOUdKYTRQYkRucHFOY0RFeXpxVmNVWDYwNXhFWF92ZHlzcWlHdGoyZlJ5VkptWFdwOEVneWtDWXctZmk1dU1CQUlrNkk?oc=5",
+      "published": "Sun, 27 Dec 2026 22:40:57 GMT"
+    },
+    {
+      "source": "CNBC Crypto",
+      "title": "2 big things we're watching in the stock market in the week ahead - CNBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzg4dnY5Q1ZscnVvRnZKZ0NaVXNiSHdDZ0RhWGhrOVlWcTdyeUhzMlQ0b0dWVUctVWZMdU9FX0NibHJvUzJkaUJaX29xZUxMek9GTk5aOS1lekpqMnQ4amVlejVLczQ4ZW0tZGdNQzJIR3pWSlVFSzVEc2xfbXdmajZ4eVJOYVRCSnUxV3RlQkkzclZYVzVXeHFtUkZ0Vk5vSHEza3BpQU03amxGQ2pKRC0tVzRjdw?oc=5\" target=\"_blank\">2 big things we're watching in the stock market in the week ahead</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzg4dnY5Q1ZscnVvRnZKZ0NaVXNiSHdDZ0RhWGhrOVlWcTdyeUhzMlQ0b0dWVUctVWZMdU9FX0NibHJvUzJkaUJaX29xZUxMek9GTk5aOS1lekpqMnQ4amVlejVLczQ4ZW0tZGdNQzJIR3pWSlVFSzVEc2xfbXdmajZ4eVJOYVRCSnUxV3RlQkkzclZYVzVXeHFtUkZ0Vk5vSHEza3BpQU03amxGQ2pKRC0tVzRjdw?oc=5",
+      "published": "Sun, 27 Dec 2026 22:28:10 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Trump calls Federal Reserve ‘biggest and most dangerous enemy’ - Crypto Briefing",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzRDY2tIdHBlalgwZ21TYmV0ampIZmY1Njh3WHZZbklralg5VzUxMG1COFNmZnd5MnNIa2JpVjgyblVWSTVPMU42VVBHTVFrTmNfOXlGdmpZdEY3aG0ySkkwb28wejJRWGtpTlRfbmRZbk4xMnc1bGRvS19pVEpWaHowaXd0bHNfTkpzMEN3Y1U3Zw?oc=5\" target=\"_blank\">Trump calls Federal Reserve ‘biggest and most dangerous enemy’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto Briefing</font>",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzRDY2tIdHBlalgwZ21TYmV0ampIZmY1Njh3WHZZbklralg5VzUxMG1COFNmZnd5MnNIa2JpVjgyblVWSTVPMU42VVBHTVFrTmNfOXlGdmpZdEY3aG0ySkkwb28wejJRWGtpTlRfbmRZbk4xMnc1bGRvS19pVEpWaHowaXd0bHNfTkpzMEN3Y1U3Zw?oc=5",
+      "published": "Sun, 27 Dec 2026 21:30:24 GMT"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
+      "published": "2026-12-22T20:30:06.706000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
+      "summary": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
+      "link": "https://www.binance.com/zh-CN/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
+      "published": "2026-12-22T19:30:03.636000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
+      "published": "2026-12-21T17:45:35.129000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
+      "published": "2026-12-18T17:44:55.033000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
+      "published": "2026-12-16T16:45:08.862000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+      "link": "https://www.binance.com/zh-CN/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
+      "published": "2026-12-16T09:30:10.173000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
+      "summary": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
+      "link": "https://www.binance.com/zh-CN/support/announcement/76891cfccabb4c3fa3072eac817fddce",
+      "published": "2026-12-16T09:00:02.661000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
+      "published": "2026-12-15T16:15:30.894000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "summary": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3e410365968b47348e988ea97ccfc9f4",
+      "published": "2026-12-11T17:45:05.299000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Resume Listing of Predict (PREDICT)",
+      "summary": "Binance Will Resume Listing of Predict (PREDICT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
+      "published": "2026-12-10T14:30:04.654000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+      "summary": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b267fc0660104973be898182153a9b5d",
+      "published": "2026-12-10T11:00:05.482000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f06c83e4cb8c49b49920120335584004",
+      "published": "2026-12-08T17:30:05.046000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "summary": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/153f84a0fadc4700aa48f1725ad164f9",
+      "published": "2026-12-08T17:00:03.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/13229760a8d2412eb063f6005c3229f8",
+      "published": "2026-12-07T17:45:04.317000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "summary": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "link": "https://www.binance.com/zh-CN/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
+      "published": "2026-12-03T14:00:04.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "summary": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2751a27fb79f41968a3273d535b6158c",
+      "published": "2026-12-02T17:51:19.981000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3a0a137ca77d4871a5be98734ae76653",
+      "published": "2026-12-02T17:30:15.455000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "summary": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "link": "https://www.binance.com/zh-CN/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
+      "published": "2026-12-02T14:52:55.665000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6656520f1f3444b1a29716254ea2c41d",
+      "published": "2026-12-01T10:30:09.007000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "summary": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
+      "published": "2026-11-30T21:30:04.265000+08:00"
+    },
+    {
+      "source": "Fear & Greed Index",
+      "title": "恐惧贪婪指数: 16 (Extreme Fear)",
+      "summary": "当前加密市场恐惧贪婪指数为 16，分类为「Extreme Fear」。 市场处于极度恐惧状态，历史上往往是抄底机会。",
+      "link": "https://alternative.me/crypto/fear-and-greed-index/",
+      "published": "2026-12-27T08:00:00+08:00"
+    }
+  ]
+}
