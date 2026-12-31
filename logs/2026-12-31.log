@@ -721,3 +721,90 @@
 2026-12-30 23:01:36 [ERROR] ❌ 所有提供商均失败，返回空列表
 2026-12-30 23:01:36 [INFO] 📦 JSON 已保存: reports/2026-12-31-07.json
 2026-12-30 23:01:36 [INFO] ✅ AI 筛选完成，共 0 条交易相关消息
+2026-12-31 00:01:14 [INFO] 🚀 开始抓取 2026-12-31 08:00 币圈新闻
+2026-12-31 00:01:14 [INFO] 📡 抓取 RSS 新闻源...
+2026-12-31 00:01:14 [INFO] 📡 抓取交易所公告 & 链上数据...
+2026-12-31 00:01:15 [INFO]   ⏭ Decrypt: 过滤掉 33 条非近期新闻
+2026-12-31 00:01:15 [INFO]   ⏭ CoinTelegraph: 过滤掉 27 条非近期新闻
+2026-12-31 00:01:15 [INFO]   ⏭ The Block: 过滤掉 19 条非近期新闻
+2026-12-31 00:01:15 [WARNING] 解析失败 Bitget公告: 'NoneType' object is not subscriptable
+2026-12-31 00:01:15 [INFO]   ⏭ Bitcoin Magazine: 过滤掉 7 条非近期新闻
+2026-12-31 00:01:15 [INFO]   ⏭ Bloomberg Crypto: 过滤掉 50 条非近期新闻
+2026-12-31 00:01:15 [INFO]   ⏭ Blockworks: 过滤掉 50 条非近期新闻
+2026-12-31 00:01:15 [INFO]   ⏭ CNBC Crypto: 过滤掉 50 条非近期新闻
+2026-12-31 00:01:16 [INFO]   ⏭ DL News: 过滤掉 50 条非近期新闻
+2026-12-31 00:01:16 [INFO]   ⏭ 金色财经: 过滤掉 39 条非近期新闻
+2026-12-31 00:01:16 [INFO]   ⏭ DeFi Llama: 过滤掉 50 条非近期新闻
+2026-12-31 00:01:16 [INFO]   ⏭ 雪球加密: 过滤掉 49 条非近期新闻
+2026-12-31 00:01:16 [INFO]   ⏭ 吴说区块链: 过滤掉 49 条非近期新闻
+2026-12-31 00:01:16 [INFO]   ⏭ Crypto Twitter: 过滤掉 42 条非近期新闻
+2026-12-31 00:01:30 [DEBUG] 请求失败 https://rsshub.rssforever.com/theblockbeats/newsflash: 
+2026-12-31 00:01:30 [DEBUG] 请求失败 https://rsshub.rssforever.com/panewslab/news: 
+2026-12-31 00:01:31 [DEBUG] 请求失败 https://rsshub.rssforever.com/bloomberg/crypto: 
+2026-12-31 00:01:31 [INFO]   ✓ CoinDesk: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ The Block: 1 条
+2026-12-31 00:01:31 [INFO]   ✓ Decrypt: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ CoinTelegraph: 3 条
+2026-12-31 00:01:31 [INFO]   ✓ Bitcoin Magazine: 3 条
+2026-12-31 00:01:31 [INFO]   ✓ Blockworks: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ DL News: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ 金色财经: 11 条
+2026-12-31 00:01:31 [INFO]   ✓ PANews: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ 律动BlockBeats: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ 吴说区块链: 1 条
+2026-12-31 00:01:31 [INFO]   ✓ Bloomberg Crypto: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ Reuters Crypto: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ CNBC Crypto: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ Reddit r/cryptocurrency: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ Reddit r/bitcoin: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ Crypto Twitter: 8 条
+2026-12-31 00:01:31 [INFO]   ✓ 宏观经济: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ Binance公告: 20 条
+2026-12-31 00:01:31 [INFO]   ✓ OKX公告: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ Bitget公告: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ Whale Alert: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ Fear & Greed Index: 1 条
+2026-12-31 00:01:31 [INFO]   ✓ DeFi Llama: 0 条
+2026-12-31 00:01:31 [INFO]   ✓ 雪球加密: 1 条
+2026-12-31 00:01:31 [INFO] 📊 共抓取 49 条新闻
+2026-12-31 00:01:31 [INFO] 📋 原始新闻已保存: reports/2026-12-31-08-raw.json (49 条)
+2026-12-31 00:01:31 [INFO] 📋 标题摘要已保存: reports/2026-12-31-08-raw-titles.md
+2026-12-31 00:01:31 [INFO] ✅ 抓取完成，共 49 条，已保存到 reports/2026-12-31-08-raw.json
+2026-12-31 00:01:32 [INFO] 🤖 开始 AI 筛选 2026-12-31 08:00 币圈消息
+2026-12-31 00:01:32 [INFO] 📋 已加载原始新闻: reports/2026-12-31-08-raw.json (49 条)
+2026-12-31 00:01:32 [INFO] 📚 已加载历史新闻标题（23050 字符）
+2026-12-31 00:01:32 [INFO] 📚 已加载历史筛选标题 0 条、URL 0 个，用于去重
+2026-12-31 00:01:32 [INFO] 🔄 尝试 AI 提供商: deepseek
+2026-12-31 00:01:32 [INFO] 🤖 使用 AI 提供商: deepseek (模型: deepseek-v4-flash)
+2026-12-31 00:01:32 [INFO] 🤖 AI 筛选 [[deepseek] 1/6 策略=仅标题+链接 retry=0]（49 条，10197 字符，temp=0.3）
+2026-12-31 00:01:32 [ERROR] AI 调用异常 ([deepseek] 1/6 策略=仅标题+链接 retry=0): Error code: 401 - Authentication Fails, Your api key: ****df0d is invalid (request_id: 59e4905a-5876-48d2-857e-1d79aa2cf99e)
+2026-12-31 00:01:32 [WARNING] [[deepseek] 1/6 策略=仅标题+链接 retry=0] AI 调用失败或解析失败，继续下一次尝试
+2026-12-31 00:01:32 [INFO] 🤖 AI 筛选 [[deepseek] 2/6 策略=仅标题+链接 retry=1]（49 条，10197 字符，temp=0.3）
+2026-12-31 00:01:32 [ERROR] AI 调用异常 ([deepseek] 2/6 策略=仅标题+链接 retry=1): Error code: 401 - Authentication Fails, Your api key: ****df0d is invalid (request_id: 2bdbf92a-5492-45e3-a578-b584bf4251ed)
+2026-12-31 00:01:32 [WARNING] [[deepseek] 2/6 策略=仅标题+链接 retry=1] AI 调用失败或解析失败，继续下一次尝试
+2026-12-31 00:01:32 [INFO] 🤖 AI 筛选 [[deepseek] 3/6 策略=仅标题+链接 retry=2]（49 条，10197 字符，temp=0.3）
+2026-12-31 00:01:33 [ERROR] AI 调用异常 ([deepseek] 3/6 策略=仅标题+链接 retry=2): Error code: 401 - Authentication Fails, Your api key: ****df0d is invalid (request_id: c5bf789b-ca40-49fd-a560-270d16935737)
+2026-12-31 00:01:33 [WARNING] [[deepseek] 3/6 策略=仅标题+链接 retry=2] AI 调用失败或解析失败，继续下一次尝试
+2026-12-31 00:01:33 [INFO] 🤖 AI 筛选 [[deepseek] 4/6 策略=完整内容 retry=0]（49 条，16093 字符，temp=0.3）
+2026-12-31 00:01:33 [ERROR] AI 调用异常 ([deepseek] 4/6 策略=完整内容 retry=0): Error code: 401 - Authentication Fails, Your api key: ****df0d is invalid (request_id: 1fd72613-5098-4729-80be-a98726f4c3af)
+2026-12-31 00:01:33 [WARNING] [[deepseek] 4/6 策略=完整内容 retry=0] AI 调用失败或解析失败，继续下一次尝试
+2026-12-31 00:01:33 [INFO] 🤖 AI 筛选 [[deepseek] 5/6 策略=完整内容 retry=1]（49 条，16093 字符，temp=0.3）
+2026-12-31 00:01:33 [ERROR] AI 调用异常 ([deepseek] 5/6 策略=完整内容 retry=1): Error code: 401 - Authentication Fails, Your api key: ****df0d is invalid (request_id: f1f9be6f-3b45-4acf-9f77-f7d0b984eea5)
+2026-12-31 00:01:33 [WARNING] [[deepseek] 5/6 策略=完整内容 retry=1] AI 调用失败或解析失败，继续下一次尝试
+2026-12-31 00:01:33 [INFO] 🤖 AI 筛选 [[deepseek] 6/6 策略=仅标题（无历史） retry=0]（49 条，10197 字符，temp=0.3）
+2026-12-31 00:01:33 [ERROR] AI 调用异常 ([deepseek] 6/6 策略=仅标题（无历史） retry=0): Error code: 401 - Authentication Fails, Your api key: ****df0d is invalid (request_id: a4cad6fd-c8ef-463a-9b35-2ec7c2052348)
+2026-12-31 00:01:33 [WARNING] [[deepseek] 6/6 策略=仅标题（无历史） retry=0] AI 调用失败或解析失败，继续下一次尝试
+2026-12-31 00:01:33 [WARNING] [deepseek] 已达最大尝试次数 6，停止
+2026-12-31 00:01:33 [INFO] ⚠️ deepseek 未能产出满意结果，尝试下一个提供商
+2026-12-31 00:01:33 [INFO] 🔄 尝试 AI 提供商: zhipu
+2026-12-31 00:01:33 [ERROR] 未设置环境变量 ZHIPU_API_KEY，无法使用 zhipu
+2026-12-31 00:01:33 [INFO] ⚠️ zhipu 未能产出满意结果，尝试下一个提供商
+2026-12-31 00:01:33 [INFO] 🔄 尝试 AI 提供商: kimi
+2026-12-31 00:01:33 [ERROR] 未设置环境变量 KIMI_API_KEY，无法使用 kimi
+2026-12-31 00:01:33 [INFO] ⚠️ kimi 未能产出满意结果，尝试下一个提供商
+2026-12-31 00:01:33 [INFO] 🔄 尝试 AI 提供商: huoshan
+2026-12-31 00:01:33 [ERROR] 未设置环境变量 HUOSHAN_API_KEY，无法使用 huoshan
+2026-12-31 00:01:33 [INFO] ⚠️ huoshan 未能产出满意结果，尝试下一个提供商
+2026-12-31 00:01:33 [ERROR] ❌ 所有提供商均失败，返回空列表
+2026-12-31 00:01:33 [INFO] 📦 JSON 已保存: reports/2026-12-31-08.json
+2026-12-31 00:01:33 [INFO] ✅ AI 筛选完成，共 0 条交易相关消息
