@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-31",
+  "hour": "21",
+  "total": 77,
+  "fetched_at": "2026-12-31T21:01:28.833246+08:00",
+  "news": [
+    {
+      "source": "CoinTelegraph",
+      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"A serial hacker? Bittensor attacker’s wallets linked to 19 incidents\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6R6HFGR0ZQXJ31EX11P2NV5/hi-how-zachxbt-traced-a-31m-bitcoin-donation-to-a-flagged-wallet.jpg\" /></p><p>Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.</p>",
+      "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 31 Dec 2026 12:40:29 +0000"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3HKT9R7TBFZATB2WWRT2AW/license-approved.jpg\" /></p><p>Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.</p>",
+      "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 31 Dec 2026 12:30:00 +0000"
+    },
+    {
+      "source": "金色财经",
+      "title": "美股盘前要闻一览：标普500指数恐以连跌4天收官，英伟达拟投资近70亿美元以扩大基板产能",
+      "summary": "【美股盘前要闻一览：标普500指数恐以连跌4天收官，英伟达拟投资近70亿美元以扩大基板产能】金色财经报道，12月31日，美股盘前，投资者需重点关注的市场财经要闻如下： \n1、美三大股指期货集体走低。道琼斯指数期货跌 0.51%，标普 500 指数期货跌 0.49%，纳斯达克 100 指数期货跌 0.60%。标普 500 指数恐在 2026 年最后一天连续第四日收跌。 \n2、国际油价集体大涨。WTI 原油期货价格涨 5.73%，报 80.732 美元/桶；布伦特原油期货价格涨 5.58%，报 89.022 美元/桶。消息面上，特朗普正在考虑对伊朗发动新一轮军事打击，尚未作出最终决定。 \n3、国际金银现货双双上涨。现货黄金价格涨 0.85%，报 3556.28 美元/盎司；现货白银价格涨 3.56%，报 41.93 美元/盎司。 \n4、COMEX 期铜涨近 9%，LME 期铜涨约 2%。消息面上，美国白宫称调整铜进口政策，将于 2027 年 1 月 1 日对精炼铜征收 15%的关税，并将于 2028 年 1 月 1 日把精炼铜关税上调至 30%。 \n5、英伟达计划明年向三星电机投资约 9",
+      "link": "https://jinse.com.cn/lives/548478.html",
+      "published": "Thu, 31 Dec 2026 12:54:13 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "分析师：Bittensor自行修改RISC Zero代码库，未及时跟进安全更新引发漏洞争议",
+      "summary": "【分析师：Bittensor自行修改RISC Zero代码库，未及时跟进安全更新引发漏洞争议】金色财经报道，12月31日，加密分析师 Vadim 发文指出，Bittensor 未能及时应用 RISC Zero 的安全修复，原因在于其没有按照常规方式集成 RISC Zero 库，而是将代码复制到自身项目中并进行了修改。RISC Zero 是一款用于验证密码学证明的库，正常集成时，开发工具能够提示新版本并通过简单更新完成升级；但经过修改的独立副本与原始代码库失去直接关联，无法自动获得版本更新和安全警告，后续维护及升级均需手动完成。 \nVadim 称，Bittensor 修改了 7 个源代码文件，其中一处改动甚至涉及证明验证逻辑。尽管 Bittensor 声明此次漏洞并非源自其核心代码，但 Vadim 认为，漏洞虽然存在于上游代码中，实际部署在链上的修改版本却由 Bittensor 负责维护。目前，相关风险通过关闭受影响功能暂时得到控制，但 RISC Zero 仍停留在 3.1.0 版本，升级至 3.2.0 的拉取请求涉及 52 个文件，且仍处于开放状态。<p>原文链接: <a href=\"",
+      "link": "https://jinse.com.cn/lives/548477.html",
+      "published": "Thu, 31 Dec 2026 12:50:44 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "比特币抗量子升级三项BIP草案提交GitHub，Waystone允许新地址自主选择升级",
+      "summary": "【比特币抗量子升级三项BIP草案提交GitHub，Waystone允许新地址自主选择升级】金色财经报道，12月31日，据VanEck数字资产研究主管Matthew Sigel发文，比特币抗量子升级提案已提前一个月发布，三项比特币改进提案（BIP）草案现已在GitHub上开放公众审查。Sigel感谢在假期期间参与提案编写和发布的开发者，并指出，Polymarket上比特币在2027年6月前完成抗量子升级的概率已从此前的19%升至35%，年底前完成的隐含概率则约为三分之二。 \n此次修订后的Waystone提案作出重要调整，允许新地址选择是否启用更强的密码学方案，以此推动社区达成共识。此前，美国国家安全局（NSA）再次呼吁加快淘汰比特币所使用的secp256k1等椭圆曲线密码学，引发相关讨论。Sigel表示，后续仍需经过公开审查、代码实现、测试以及社区对激活方案达成共识等环节。升级完成后，持币者可按照自身节奏迁移资产，同时无需冻结或强制迁移中本聪持有的比特币。<p>原文链接: <a href=\"https://x.com/matthew_sigel/status/21385912132424",
+      "link": "https://jinse.com.cn/lives/548476.html",
+      "published": "Thu, 31 Dec 2026 12:45:43 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Shielded Labs：Zcash后量子密码学进展将于明年1月公布",
+      "summary": "【Shielded Labs：Zcash后量子密码学进展将于明年1月公布】金色财经报道，12月31日，Shielded Labs在X平台发文表示，美国国家安全局（NSA）正呼吁加快向后量子密码学过渡，而Zcash已经开始部署相关技术。该机构还表示，更多相关消息将于明年1月公布。<p>原文链接: <a href=\"https://x.com/ShieldedLabs/status/2138414835935465547\">https://x.com/ShieldedLabs/status/2138414835935465547</a></p>",
+      "link": "https://jinse.com.cn/lives/548475.html",
+      "published": "Thu, 31 Dec 2026 12:37:21 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Horizen Labs CEO：优化提示词后Gemma小模型可准确识别量子脆弱密码学代码",
+      "summary": "【Horizen Labs CEO：优化提示词后Gemma小模型可准确识别量子脆弱密码学代码】金色财经报道，12月31日，Horizen Labs CEO Rob Viglione发文分享了一项实验：他在租用的Linux服务器上通过Ollama运行谷歌开源权重模型Gemma 4 E2B，测试其能否在CPU环境下识别代码中的量子脆弱密码学算法。实验使用20段自拟代码和配置样本。首次测试中，模型正确分类14段，但将Ed25519误判为抗量子算法，还将抗量子混合SSH算法mlkem768x25519-sha256误判为易受量子攻击，并把Base64编码误认为加密。 \n随后，Viglione通过优化提示词，明确区分易受量子攻击、抗量子及不受影响的算法类型，并要求模型依据具体函数和配置判断，将Base64和十六进制识别为编码而非加密。第二轮测试中，模型正确分类全部20段样本，但由于输出格式调整，代码行引用出现错误，评分反而从16分降至13分。第三轮恢复要求引用准确代码行后，模型再次全部分类正确，且每个回答均引用了真实代码，最终得分达到18.5分（满分20分）。Viglione指出，同一模型和硬件",
+      "link": "https://jinse.com.cn/lives/548474.html",
+      "published": "Thu, 31 Dec 2026 12:35:24 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Glassnode：比特币结束阶段性跑输股市局面，近两日表现强势",
+      "summary": "【Glassnode：比特币结束阶段性跑输股市局面，近两日表现强势】金色财经报道，12月31日，Glassnode发文表示，比特币此前在本季度大部分时间内表现落后于股市，但过去两个交易日出现相对强势，在标普500指数下跌期间逆势上涨。Glassnode指出，两个交易日的表现尚不足以说明趋势发生变化，但比特币目前处于区间高位，能够在此位置展现出相对强势，是多头希望看到的信号。",
+      "link": "https://jinse.com.cn/lives/548473.html",
+      "published": "Thu, 31 Dec 2026 12:30:59 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "2026年全球500大富豪财富增加6170亿美元，马斯克一度成为首位万亿富翁",
+      "summary": "【2026年全球500大富豪财富增加6170亿美元，马斯克一度成为首位万亿富翁】金色财经报道，12月31日，彭博亿万富翁指数显示，全球最富有的500人2026年财富共增加6170亿美元，连续第四年增长。马斯克因SpaceX于6月IPO，一度成为史上首位万亿富翁，全年财富增加3238亿美元，年底身家为9432亿美元。Anthropic于11月上市，其7位联合创始人财富合计增加2383亿美元。张一鸣、梁文锋全年财富分别增加425亿和390亿美元。埃里森、阿诺特、黄仁勋全年财富分别缩水901亿、867亿和400亿美元。此外，加州亿万富翁税提案于11月被否决。",
+      "link": "https://jinse.com.cn/lives/548472.html",
+      "published": "Thu, 31 Dec 2026 12:29:19 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Alex Thorn发布satoshi-blocks v1.2版本，更新比特币中本聪相关区块研究模型",
+      "summary": "【Alex Thorn发布satoshi-blocks v1.2版本，更新比特币中本聪相关区块研究模型】金色财经报道，12月31日，Galaxy研究主管Alex Thorn宣布发布satoshi-blocks v1.2版本。此次更新根据外部审查者的反馈，对模型进行了修订和完善，重新编写评分机制，并新增两个区块。目前，该名单共收录22,486个区块，涉及1,123,352枚尚未花费的BTC。Thorn表示，所有发现问题并提供反馈的贡献者均已在代码仓库中获得署名。此外，项目仍有120项待解问题，并附有相应的判断依据。他呼吁更多研究者下载该项目，在自己的比特币节点上运行并协助核查模型结果。<p>原文链接: <a href=\"https://x.com/intangiblecoins/status/2138610892820365770\">https://x.com/intangiblecoins/status/2138610892820365770</a></p>",
+      "link": "https://jinse.com.cn/lives/548471.html",
+      "published": "Thu, 31 Dec 2026 12:23:09 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "CertiK：12月Web3 行业因黑客攻击造成近1.8亿美元损失，环比下降约34%",
+      "summary": "【CertiK：12月Web3 行业因黑客攻击造成近1.8亿美元损失，环比下降约34%】金色财经报道，12月31日，CertiK 披露数据，12 月 Web3 行业因漏洞被利用和网络钓鱼造成的损失约为 1.796 亿美元，比 11 月的约 2.725 亿美元下降了约 34%，也是自 6 月份以来的最低月度损失。<p>原文链接: <a href=\"https://x.com/CertiK/status/2138609293314179385\">https://x.com/CertiK/status/2138609293314179385</a></p>",
+      "link": "https://jinse.com.cn/lives/548470.html",
+      "published": "Thu, 31 Dec 2026 12:10:35 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "彭博策略师警告：美债收益率走高，比特币等投机性资产2027年仍将面临下行风险",
+      "summary": "【彭博策略师警告：美债收益率走高，比特币等投机性资产2027年仍将面临下行风险】金色财经报道，12月31日，彭博高级大宗商品策略师Mike McGlone发文表示，白银、WTI原油和比特币在2027年可能面临共同的下行压力。美国10年期国债收益率已升至1999年以来最高水平，若美国股市下跌并促使美联储及其他主要央行从加息转向降息，可能反映经济增长承压，进一步打击这三类资产。若要重新挑战白银100美元/盎司、WTI原油100美元/桶及比特币10万美元的关口，则需要美国股市继续上涨，为相关资产提供支撑。 \nMike  McGlone认为，白银2026年的大幅上涨已使其价格远高于长期均值，快速上涨通常会刺激供应增加并抑制需求，因此2027年继续走强的可能性不高。WTI原油2026年一度升至约120美元/桶，高油价带来的能源危机和通胀压力也可能拖累经济增长及大宗商品表现。对于比特币，他认为其面临高波动性资产价格均值回归，以及加密市场大量替代资产带来的竞争压力，他还指出自2024年第一季度美国比特币ETF推出以来，比特币均价约为8万美元，而截至2026年12月31日价格约为5.1万美元。<p>原",
+      "link": "https://jinse.com.cn/lives/548469.html",
+      "published": "Thu, 31 Dec 2026 12:08:58 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "哈尔·芬尼16年前提出比特币银行构想：可发行兑换BTC的数字货币",
+      "summary": "【哈尔·芬尼16年前提出比特币银行构想：可发行兑换BTC的数字货币】金色财经报道，12月31日，比特币早期开发者哈尔·芬尼（Hal Finney）于2010年12月30日在BitcoinTalk论坛发文，提出比特币未来可能成为银行发行数字货币的储备资产。他认为，比特币网络无法承载全球所有金融交易，也不适合直接处理所有中大型支付，因此需要建立更轻量、高效的二级支付系统，由比特币支持的银行发行可兑换比特币的数字货币。 \n哈尔·芬尼进一步设想，不同银行可以采取不同的准备金政策，部分银行实行部分准备金制度，部分银行则保持100%比特币储备，各银行发行的数字货币利率及市场价值也可能有所不同。他认为，比特币最终可能成为银行体系的“高能货币”，主要用于银行之间的净额结算，而个人直接使用比特币进行交易的情况将相对少见。",
+      "link": "https://jinse.com.cn/lives/548468.html",
+      "published": "Thu, 31 Dec 2026 12:03:08 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "美国银行：SpaceX火箭回收技术降低发射成本，星链争议或为竞争对手创造机会",
+      "summary": "【美国银行：SpaceX火箭回收技术降低发射成本，星链争议或为竞争对手创造机会】金色财经报道，12月31日，美国银行在研报中指出，SpaceX在火箭回收技术方面取得重大突破，有望进一步降低太空发射成本，推动商业航天市场扩大。但星链在乌克兰的服务限制争议也凸显了政府和军方过度依赖单一商业供应商的风险，可能促使各国加快推动航天服务供应商多元化，为SpaceX的竞争对手带来发展机会。",
+      "link": "https://jinse.com.cn/lives/548467.html",
+      "published": "Thu, 31 Dec 2026 11:58:57 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "GitHub CI/CD工作流曝安全隐患，官方紧急修复但暂未披露技术细节",
+      "summary": "【GitHub CI/CD工作流曝安全隐患，官方紧急修复但暂未披露技术细节】金色财经报道，12月31日，据Solid Intel，GitHub已紧急修复其系统中的一处控制平面漏洞。该漏洞可能允许攻击者控制CI/CD工作流，并在GitHub Actions构建过程中执行恶意代码。GitHub发现该问题后迅速部署修复补丁，但修复过程曾短暂导致部分GitHub Actions任务运行中断。目前，GitHub尚未公开该漏洞的具体技术细节。",
+      "link": "https://jinse.com.cn/lives/548466.html",
+      "published": "Thu, 31 Dec 2026 11:56:58 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "分析：明年美股恐面临更复杂的投资环境，美国股指期货小幅走低",
+      "summary": "【分析：明年美股恐面临更复杂的投资环境，美国股指期货小幅走低】金色财经报道，12月31日，2026 年内最后一天，美国股指期货和美国国债下跌，原油价格飙升，一系列风险给 2027 年前景蒙上阴影，包括中东紧张局势可能升级、美国将征收新关税以及美联储加息的前景。纽约时间 6:30，美国三大股指期货下跌约 0.4%。标普 500 指数恐在 2026 年最后一天连续第四日收跌，不过今年以来仍上涨 7.1%。 \n随着年末临近，美联储进一步收紧政策的前景以及对科技板块挥之不去的疑虑拖累了股市。12 月美联储政策会议纪要显示，官员们一致支持加息 25 个基点，多数官员预计此后还将继续收紧。居高不下的油价加剧了市场对通胀高企的担忧。",
+      "link": "https://jinse.com.cn/lives/548465.html",
+      "published": "Thu, 31 Dec 2026 11:54:38 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "观点：美元明年能在高估水平维持多久，部分取决于AI投资热潮能否持续",
+      "summary": "【观点：美元明年能在高估水平维持多久，部分取决于AI投资热潮能否持续】金色财经报道，12月31日，三菱日联银行分析师李·哈德曼在报告中表示，人工智能（AI）投资热潮能否持续，将是决定2027年美元高估状态持续多久的关键因素之一。哈德曼指出，AI投资热潮与美伊冲突、美联储紧缩周期共同推动美元今年大幅走强。受AI投资热潮带动，今年流入美股和美国公司债等较高风险资产的资金规模创下纪录。美国第四季度多项经济数据接连好于预期，也部分得益于这轮投资热潮。",
+      "link": "https://jinse.com.cn/lives/548464.html",
+      "published": "Thu, 31 Dec 2026 11:53:26 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "观点：比特币抗量子升级方案取得进展，市场或开始重新评估相关风险",
+      "summary": "【观点：比特币抗量子升级方案取得进展，市场或开始重新评估相关风险】金色财经报道，12月31日，SkyBridge Capital创始人Anthony Scaramucci在X平台发文表示，比特币已重新站上5万美元，单日涨幅超过5%。他认为，市场可能正在重新评估此前围绕量子计算威胁比特币密码学安全的悲观预期。过去数周，量子计算风险成为看空比特币的重要理由，但比特币开发者和安全研究人员并未因此恐慌，而是公开推进应对方案。 \nScaramucci指出，此前存在分歧的Waystone和Hashstone两大升级方案，现已就核心争议达成一致，双方均计划引入一种可选的新地址类型，采用更大的加密曲线及专为抵御量子计算威胁设计的SHRINCS签名方案，同时不冻结现有比特币，也不强制用户迁移。他援引Adam Back的观点称，提前增加安全冗余有助于用户从容完成升级，而非等到威胁迫近才仓促应对。Scaramucci认为，比特币能够提前识别风险、公开讨论并逐步形成解决方案，体现了网络的韧性。不过，相关方案仍需经过进一步审查、代码开发及激活流程。<p>原文链接: <a href=\"https://x.com/",
+      "link": "https://jinse.com.cn/lives/548463.html",
+      "published": "Thu, 31 Dec 2026 11:51:29 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "多链代币发行平台Pumper服务器遭入侵，警告涉及钱包均被视为已泄露",
+      "summary": "【多链代币发行平台Pumper服务器遭入侵，警告涉及钱包均被视为已泄露】金色财经报道，12月31日，多链代币发行平台Pumper在X平台发布安全事件公告称，其服务器于今日遭到入侵，攻击者获取了通过邮箱、Google、Apple、Telegram或X账号在Pumper创建的钱包，并盗取了部分资金。Pumper提醒，所有通过平台创建的钱包均应视为已泄露，涉及所有区块链网络，包括启用双重验证、密码保护的钱包及Telegram机器人钱包；曾将私钥导入Pumper的钱包也受到影响。 \nPumper建议用户立即将剩余资金转移至平台之外新创建的钱包，不要再向原Pumper钱包充值或继续使用，也不要将旧私钥导入其他应用后继续使用。仍保持登录状态的用户应在转移资金前不要退出账号。平台已永久关闭邮箱及社交账号登录功能；若用户已退出登录但钱包仍有资金，可通过官方渠道联系团队。若用户仅连接MetaMask或Rabby等外部钱包，且从未向Pumper导入私钥，目前没有证据表明此类钱包受到影响。 \nPumper表示，将对受影响用户进行1:1退款，具体方案将后续公布。目前团队仍在调查事件，并检查相关智能合约。平台同",
+      "link": "https://jinse.com.cn/lives/548462.html",
+      "published": "Thu, 31 Dec 2026 11:48:36 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "CoreWeave信贷利差从逾1200个基点回落至928个基点，融资压力有所缓解",
+      "summary": "【CoreWeave信贷利差从逾1200个基点回落至928个基点，融资压力有所缓解】金色财经报道，12月31日，AI云服务商CoreWeave信贷利差出现回落。Carson Investment Research数据显示，截至12月29日，CoreWeave五日中位数债券利差已降至928个基点，较2026年末高点的逾1200个基点明显收窄。近期，CoreWeave通过股票及认股权证发行筹集约30亿美元，并获得Meta支持的43.5亿美元项目贷款，流动性有所改善。不过，其信贷利差仍显著高于大型科技公司，融资成本及巨额资本开支压力仍值得关注。",
+      "link": "https://jinse.com.cn/lives/548461.html",
+      "published": "Thu, 31 Dec 2026 11:44:53 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "原“死了么”APP团队完成近1000万融资，估值2亿元",
+      "summary": "【原“死了么”APP团队完成近1000万融资，估值2亿元】金色财经报道，12月31日，原“死了么”APP团队已完成新一轮近1000万融资，目前公司估值2亿元。创始人吕功琛表示，下一轮将以8000万美元（约为人民币5.3亿元）估值融资，计划将于明年年中正式启动。",
+      "link": "https://jinse.com.cn/lives/548460.html",
+      "published": "Thu, 31 Dec 2026 11:43:51 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "StarkWare联创回应Justin Drake：其他区块链应效仿以太坊预警密码学安全风险",
+      "summary": "【StarkWare联创回应Justin Drake：其他区块链应效仿以太坊预警密码学安全风险】金色财经报道，12月31日，StarkWare 联合创始人 Eli Ben-Sasson 在 X 平台回应 Justin Drake 表示，以太坊基金会研究员 Justin Drake 关于 BN254 曲线安全风险的公开说明沟通得很好，其他区块链也应采取类似方式，清晰传达风险，在避免引发恐慌的同时推动用户采取行动，尤其应尽快停止依赖存在安全隐患的密码学方案，包括基于椭圆曲线的隐私 SNARK。 \n此前，Justin Drake 表示，强烈建议 Tornado Cash、RAILGUN 和 Privacy Pools 用户在确保安全的前提下尽快撤出资金，但不要恐慌或仓促操作，也要警惕诈骗。他称，自 12 月 6 日针对 BN254 曲线发布安全警示以来，Tornado Cash 规模已缩减 35%，但多个区块链上的相关资金池仍有约 5 亿美元面临风险。Drake 警告称，只需破解一个离散对数问题，就可能破坏可信设置并伪造任意数量的证明；依赖 BN254 且无法升级的 Tornado Cash",
+      "link": "https://jinse.com.cn/lives/548459.html",
+      "published": "Thu, 31 Dec 2026 11:36:40 GMT"
+    },
+    {
+      "source": "PANews",
+      "title": "美股盘前：三大股指期货走低，油价涨超5%，SpaceX拥有逾120万颗英伟达GPU",
+      "summary": "PANews 12月31日消息，据财联社报道，美股2026年最后一个交易日重点动向如下： 1、道指、标普500和纳斯达克100指数期货分别跌0.51%、0.49%和0.60%，标普500指数或连续第四个交易日收跌。 2、WTI、布伦特原油期货分别涨5.73%和5.58%，报80.732美元和89.022美元/桶；报道称美国总统特朗普正考虑对伊朗采取新的军事行动，尚无最终决定。现货黄金涨0.85%至3556.28美元/盎司，白银涨3.56%至41.93美元/盎司。 3、COMEX铜期货上涨近9%，LME铜期货涨约2%。",
+      "link": "https://www.panewslab.com/zh/articles/01a2cc2e-bfc9-723f-bdc6-93f168958b39",
+      "published": "Thu, 31 Dec 2026 12:59:05 GMT"
+    },
+    {
+      "source": "PANews",
+      "title": "BTC跌破51000美元，日内涨幅 4.31%",
+      "summary": "PANews 12月31日消息，欧易OKX行情显示，BTC刚刚跌破51000美元，现报50999.70美元/枚，日内涨幅 4.31%。",
+      "link": "https://www.panewslab.com/zh/articles/01a2cc1c-74dc-7278-a511-76cbeedb4308",
+      "published": "Thu, 31 Dec 2026 12:39:06 GMT"
+    },
+    {
+      "source": "PANews",
+      "title": "2026年全球500大富豪财富增加6170亿美元，马斯克一度成为首位万亿富翁",
+      "summary": "PANews 12月31日消息，据彭博社报道，彭博亿万富翁指数显示，全球最富有的500人2026年财富共增加6170亿美元，连续第四年增长。马斯克因SpaceX于6月IPO，一度成为史上首位万亿富翁，全年财富增加3238亿美元，年底身家为9432亿美元。Anthropic于11月上市，其7位联合创始人财富合计增加2383亿美元。张一鸣、梁文锋全年财富分别增加425亿和390亿美元。埃里森、阿诺特、黄仁勋全年财富分别缩水901亿、867亿和400亿美元。此外，加州亿万富翁税提案于11月被否决。",
+      "link": "https://www.panewslab.com/zh/articles/01a2cc12-3f65-7501-9cad-e061fb1811f0",
+      "published": "Thu, 31 Dec 2026 12:27:57 GMT"
+    },
+    {
+      "source": "PANews",
+      "title": "CFETS调整人民币汇率篮子权重，欧元权重首次超越美元",
+      "summary": "PANews 12月31日消息，据《海峡时报》报道，中国外汇交易中心（CFETS）公布2027年人民币汇率指数货币篮子权重调整结果，新权重将于2027年1月1日起生效。其中，欧元权重由17.862%上调至18.375%，美元权重由18.307%下调至15.946%，为欧元首次超过美元成为该货币篮子第一大权重货币。",
+      "link": "https://www.panewslab.com/zh/articles/01a2cc0d-0673-7216-8daf-a59807ecc534",
+      "published": "Thu, 31 Dec 2026 12:22:15 GMT"
+    },
+    {
+      "source": "PANews",
+      "title": "GitHub紧急修复Actions控制平面漏洞，未要求用户操作",
+      "summary": "PANews 12月31日消息，据多家媒体报道，GitHub紧急修复了Actions控制平面中的一项安全漏洞，该漏洞此前可能允许攻击者接管部分CI/CD工作流并在构建过程中执行恶意代码。GitHub首席技术官Vladimir Fedorov表示，公司已采取紧急遏制措施并完成修复，由于问题仅限于后端控制平面，开发者无需进行任何配置修改或补丁更新。抢修期间部分Actions任务曾短暂延迟或受影响，目前服务已恢复正常，官方计划后续发布详细复盘报告。",
+      "link": "https://www.panewslab.com/zh/articles/01a2cc0c-5a33-7348-963a-653af5a4b871",
+      "published": "Thu, 31 Dec 2026 12:21:31 GMT"
+    },
+    {
+      "source": "PANews",
+      "title": "CertiK：12月加密漏洞与钓鱼损失约1.796亿美元，较11月下降约34%",
+      "summary": "PANews 12月31日消息，据区块链安全机构CertiK在X平台发布的数据，2026年12月共确认79起安全事件，因漏洞利用与钓鱼攻击造成的加密总损失约1.796亿美元，其中约600万美元已被追回或冻结。当月总损失较11月约2.725亿美元下降约34%，创今年6月以来单月最低水平。",
+      "link": "https://www.panewslab.com/zh/articles/01a2cbfd-f96d-745a-9bdf-ce219e854dd0",
+      "published": "Thu, 31 Dec 2026 12:05:49 GMT"
+    },
+    {
+      "source": "PANews",
+      "title": "币安bStocks 2026年1:1兑换总额达126.3亿美元",
+      "summary": "PANews 12月31日消息，币安在X平台发帖称，2026年bStocks上线标的从最初的5个增至131个，横跨两个市场，累计1:1兑换总额达126.3亿美元。",
+      "link": "https://www.panewslab.com/zh/articles/01a2cbf1-7df9-7461-9563-ce055f302916",
+      "published": "Thu, 31 Dec 2026 11:52:10 GMT"
+    },
+    {
+      "source": "PANews",
+      "title": "原“死了么”APP团队完成近1000万融资，估值2亿元",
+      "summary": "PANews 12月31日消息，据第一财经报道，原“死了么”APP团队已完成新一轮近1000万融资，公司估值2亿元。创始人吕功琛表示，下一轮将以8000万美元（约合人民币5.3亿元）估值融资，计划于2027年年中启动。该应用于2026年1月走红，早期开发成本不足1500元，下载量较走红前增长约300倍。今年2月，团队在杭州注册成立月境未来（杭州）科技有限公司；5月，产品更名为“在么在么”，转向独居老人安全服务。10月公布的收费标准为：一键求救系统99元/年，安全网系统199元/年。产品主要采用政府集中采购、老人免费使用的模式，当时约有70万用户。",
+      "link": "https://www.panewslab.com/zh/articles/01a2cbee-fb3b-7459-9d19-19ceaaa2c4dc",
+      "published": "Thu, 31 Dec 2026 11:49:26 GMT"
+    },
+    {
+      "source": "PANews",
+      "title": "美国10年期国债收益率自2001年来首次年终站上5.00%",
+      "summary": "PANews 12月31日消息，据多家媒体报道，美国10年期国债收益率预计将在2026年年底收于5.00%上方，为自2001年以来首次在年终站上该关口。市场数据显示，12月最后一周美国10年期国债收益率维持在5.06%至5.15%区间波动，高利率环境由顽固通胀、美联储鹰派预期及发债规模高企等因素共同推动。",
+      "link": "https://www.panewslab.com/zh/articles/01a2cbd5-b6d2-7103-8407-b125bc812ed5",
+      "published": "Thu, 31 Dec 2026 11:21:50 GMT"
+    },
+    {
+      "source": "PANews",
+      "title": "分析师：Venice 近 30 天链上收入约 1958 万美元，VVV 回购主要来自 API 额度销售",
+      "summary": "PANews 12月31日消息，加密分析师 Axel Bitblaze 在 X 发帖称，据估算，11 月 30 日至 12 月 29 日，Venice 售出 API 额度 1713 万美元，新增订阅 245 万美元，按标价合计 1958 万美元。这一数字未计入续费和企业订单，也未扣除折扣。与前 30 天相比，API 额度销售增加约 730 万美元，新增订阅仅增加 26 万美元。Venice 每售出 100 美元 API 额度，会回购并销毁 5 美元 VVV，仅此一项回购约 85.65 万美元。",
+      "link": "https://www.panewslab.com/zh/articles/01a2cbd5-99e6-7395-9cef-db5d4eaec171",
+      "published": "Thu, 31 Dec 2026 11:21:43 GMT"
+    },
+    {
+      "source": "PANews",
+      "title": "Velo Finance推出受影响用户赔付计划：由现有金库全额赔付VELO，无需增发或锁仓",
+      "summary": "PANews 12月31日消息，Velo官方在X平台宣布推出Velo Finance资金赔付计划（Recovery Program），针对12月27日未授权转账事件中经核实的VELO代币损失提供全额VELO赔付。该计划将依据链上记录进行核验，排除欺诈性申领、重复申领及普通交易亏损；赔付资金来自现有金库储备，不涉及新代币增发、强制质押或长期锁仓。受影响用户可将钱包公开地址发送至官方支持邮箱提交申领，团队将协助核查BNB Chain上残留的VELO合约授权并跟进后续流程，同时提醒用户切勿泄露助记词或私钥。",
+      "link": "https://www.panewslab.com/zh/articles/01a2cbd4-e16a-7149-8202-fb05655ad429",
+      "published": "Thu, 31 Dec 2026 11:20:55 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "若比特币突破5.3万美元，主流CEX累计空单清算强度将达9.06亿",
+      "summary": "<p>BlockBeats 消息，12 月 31 日，据 Coinglass 数据，若比特币突破 5.3 万美元，主流 CEX 累计空单清算强度将达 9.06 亿。</p><p><br /></p><p>反之，若比特币跌破 4.9 万美元，主流 CEX 累计多单清算强度将达 14.34 亿。</p><p><br /></p><p>BlockBeats 注：清算图并不是展示精确的待清算的合约数目，或者精确的被清算的合约价值。清算图上的柱子展示的是其实是每个清算簇相对临近清算簇的重要性，即强度。</p><p><br /></p><p>因此，清算图展现的是标的价格达到某个位置会被影响到什么程度。更高的「清算柱」表示价格到了之后将会因为流动性浪潮产生更加强烈的反应。</p>",
+      "link": "https://www.theblockbeats.info/flash/385608",
+      "published": "Thu, 31 Dec 2026 12:41:14 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "分析：存储芯片股或已提前定价周期下行，盈利预期大幅下调之时或成全面反弹起点",
+      "summary": "<p>BlockBeats 消息，12 月 31 日，Citrini 分析师 Jukan 援引韩国 KB 证券数据表示，回顾历次存储芯片周期，分析师对企业盈利的一致预期始终滞后于股价表现。本轮周期的特殊之处在于，DRAM 合约价格尚未开始实质性下跌，存储芯片股的累计跌幅却已接近上一轮完整下行周期的跌幅。</p><p><br /></p><p>Jukan 认为，目前 DRAM 行业仍处于分析师高估存储厂商维持高盈利能力时长的阶段，但股价已提前反映整个周期崩塌的预期。若市场较以往提前一个阶段定价下行周期，存储芯片股也可能提前见底反弹。本轮分析师开始大幅下调盈利预期之时，或将成为存储芯片股全面反弹的起点。</p><p><br /></p><p>不过，Jukan 以 SK 海力士为例指出，2021 年 10 月，Cape Investment &amp; Securities 将其 2022 年营业利润预期从 24.6 万亿韩元下调至 16.7 万亿韩元。随后，SK 海力士股价从 91,500 韩元反弹至年底的 131,000 韩元，仅两个半月便上涨超 40%，但到 2022 年底又跌至 75",
+      "link": "https://www.theblockbeats.info/flash/385607",
+      "published": "Thu, 31 Dec 2026 12:27:22 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "2026年全球500大富豪财富增长6170亿美元，马斯克一人贡献超一半增量",
+      "summary": "<p>BlockBeats 消息，12 月 31 日，据彭博社报道，彭博亿万富豪指数显示，2026 年全球最富有的 500 人净资产合计增加 6170 亿美元，连续第四年增长，但远低于 2025 年创纪录的逾 2 万亿美元增量。</p><p><br /></p><p>其中，马斯克全年净资产增加 3238 亿美元，至 9432 亿美元。今年 6 月，SpaceX 上市首日股价上涨 19%，推动马斯克身家升至 1.1 万亿美元，成为全球首位万亿美元富豪。</p><p><br /></p><p>Anthropic 于 11 月上市，12 月中旬市值突破 2 万亿美元，其 7 名联合创始人全年净资产合计增加 2383 亿美元，至 2586 亿美元。</p><p><br /></p><p>此外，字节跳动联合创始人张一鸣身家增加 425 亿美元至 1077 亿美元，稳居亚洲首富。DeepSeek 创始人梁文锋身家增加 390 亿美元至 551 亿美元。</p><p><br /></p><p>相比之下，甲骨文联合创始人拉里·埃里森身家缩水 901 亿美元，LVMH 集团董事长伯纳德·阿尔诺身家缩水",
+      "link": "https://www.theblockbeats.info/flash/385606",
+      "published": "Thu, 31 Dec 2026 12:14:04 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "马斯克回应停用Claude风波，SpaceX与Anthropic或仍面临解约？",
+      "summary": "<p>据《纽约时报》报道，SpaceX 被指秘密使用 Anthropic 旗下 Claude 的输出内容训练自家 AI 模型 Grok，引发双方争议。</p><p><br /></p><p>马斯克随后回应称，SpaceX 和特斯拉确实曾因数据归属问题短暂停用 Claude，但数日内便恢复使用，并透露特斯拉上周刚与 Anthropic 签署长期合作协议。</p><p><br /></p><p>昨夜美股收盘，SpaceX（SPCX）下跌 2.27%，Anthropic（ANT）上涨 2.02%。</p><p><br /></p><p>据《华尔街日报》报道，Bespoke Investment Group 宏观策略师 George Pearkes 表示，市场或担忧此次争议导致双方算力合同终止，年末流动性不足亦可能放大股价波动。</p><p><br /></p><p>尽管马斯克强调双方关系良好，但早在此次争议曝光前，华尔街便已开始重新评估这笔千亿美元订单的持续性。两家既是竞争对手、又互为客户的 AI 巨头，究竟谁更离不开谁？</p><p><br /></p><p><strong>SpaceX",
+      "link": "https://www.theblockbeats.info/flash/385605",
+      "published": "Thu, 31 Dec 2026 11:51:46 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "天桥资本创始人：市场或正开始为比特币抗量子升级进展定价，去中心化网络将在压力下变得更强大",
+      "summary": "<p>BlockBeats 消息，12 月 31 日，天桥资本创始人 Anthony Scaramucci 发文表示，比特币已重返 5 万美元上方，单日涨幅超过 5%，市场或正开始为比特币抗量子升级取得的进展定价。</p><p><br /></p><p>Scaramucci 指出，过去数周，量子计算威胁已成为看空比特币的主要理由之一。然而，比特币抗量子升级两大阵营 Waystone 和 Hashstone 已就最大分歧达成妥协。两项方案均计划引入新的可选地址类型，采用更大参数的椭圆曲线及抗量子签名方案 SHRINCS，既不冻结现有代币，也不强制用户迁移。</p><p><br /></p><p>他还援引 Adam Back 的观点称，保守的做法是现在就增加安全余量，让用户能够在真正的威胁到来之前从容完成升级，而非仓促应对。</p><p><br /></p><p>Scaramucci 表示：「一个能够提前数年识别风险、公开展开辩论，并在没有 CEO 发号施令的情况下就解决方案达成共识的网络，并不脆弱，反而会在压力下变得更加强大。」不过，他也指出，相关升级仍需完成审查、代码开发及激活等工作。",
+      "link": "https://www.theblockbeats.info/flash/385604",
+      "published": "Thu, 31 Dec 2026 11:49:50 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "谷歌未发布模型Gemini 4 Neon 2现身GitHub：盲测Linux内核挖出未修复死锁",
+      "summary": "<p><a href=\"https://t.me/OneMillion_AI\" target=\"_blank\">动察 Beating</a> AI 快讯，谷歌尚未发布的模型 Gemini 4 Neon 2 现身 GitHub。</p><p><br /></p><p>谷歌 Linux 内核工程师 Roman Gushchin 近日在开源代码审查项目 Sashiko 公开了一份设计文档。他用 gemini-4-neon-2-high 搭配并发验证工具 TLA+，在 12 月 28 日对 14 份 Linux 内核提交做了盲测。</p><p><br /></p><p>Sashiko 线上目前默认运行已发布的 Gemini 4 Neon。这次盲测的 14 份代码分成两组：10 份是此前被 Sashiko 漏检的并发漏洞，4 份是原本以为没问题的对照代码。</p><p><br /></p><p>在 10 份旧漏洞里，新模型找回 4 个原目标漏洞，在另外 5 份里查出其他并发隐患（其中 1 个已确认对应上游修复，其余尚未核实），仅 1 份漏报。在 4 份对照代码里，3 份真正干净的全部零误报，另",
+      "link": "https://www.theblockbeats.info/flash/385603",
+      "published": "Thu, 31 Dec 2026 11:49:27 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "数据：12月超21万枚处于亏损状态的BTC转入Binance，创近三年单月新高",
+      "summary": "<p>BlockBeats 消息，12 月 31 日，链上分析师 Darkfost 发文表示，12 月约有 21.1 万枚处于亏损状态的 BTC 被转入 Binance，创近三年来单月最高纪录。同期，仅有约 3 万枚处于盈利状态的 BTC 被转入，亏损筹码占总流入量的 87.6%。</p><p><br /></p><p>自 2025 年 10 月比特币突破 12.6 万美元创历史新高以来，其最大回撤约为 67%，近期反弹后回撤幅度收窄至约 60%。本轮回调期间，若剔除持币超过 10 年的 BTC，处于盈利状态的供应量占比一度降至 25%，创历史新低，亏损供应量占比则达到前所未有的 75%，超过 2012 年的纪录。</p><p><br /></p><p>Darkfost 指出，类似情况曾出现在 2018 年熊市及 2022 年 FTX 崩盘期间，彼时单月转入 Binance 的亏损 BTC 数量分别达到 28.2 万枚和 46.4 万枚。</p><p><br /></p><p>他认为，这是典型的熊市投降阶段。从历史经验来看，这一阶段对于市场筑底及后续形成更具持续性的复苏行情具有重要意义",
+      "link": "https://www.theblockbeats.info/flash/385601",
+      "published": "Thu, 31 Dec 2026 11:37:25 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Bitunix分析师：Fed释放续升息讯号，商品通膨风险升温考验BTC反弹",
+      "summary": "<p>BlockBeats 消息，12 月 31 日，Fed 公布的 12 月会议纪要显示，几乎所有与会官员都认为，若通膨未能持续回落，2027 年进一步升息可能是适当选项，部分官员甚至认为升息幅度可能超过 25 个基点。Fed 最终将利率上调至 4.00% 至 4.25%，市场目前预期 1 月再升息的机率约 85%。不过，纪要内容反映的是 12 月 8 日至 9 日的政策讨论，真正影响后续决策的仍是接下来的通膨与就业数据。现阶段市场需要面对的不是单次升息，而是高利率可能延续更久。</p><p><br /></p><p>商品价格则为通膨前景增加新的不确定性。彭博农业现货指数追踪的 10 种主要农作物，2026 年预计上涨约 9%，创 2021 年以来最大年度涨幅，极端气候、地缘冲突与供应链成本推升农产品价格，后续可能逐步传导至食品价格。德意志银行亦预期，多数主要央行 2027 年可能维持利率不变，并预估年底金价达每盎司 4,500 美元、铜价升至每吨 14,500 美元。这些预测反映市场对财政风险、央行购金及 AI 电力基础设施需求的长期关注，但也意味着商品成本可能使通膨回落过程更加反",
+      "link": "https://www.theblockbeats.info/flash/385600",
+      "published": "Thu, 31 Dec 2026 11:25:37 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "Adam Back：为节省17个虚拟字节而单独使用secp256k1得不偿失",
+      "summary": "<p>BlockBeats 消息，12 月 31 日，Blockstream 联合创始人 Adam Back 在 X 平台发文表示，为了节省 17 个虚拟字节（vB）而继续单独使用 secp256k1 签名方案，是一项非常不划算的权衡。若交易体积是主要障碍，额外开销可能进一步压缩，甚至接近于零。</p><p><br /></p><p>Adam Back 认为，此前部分社区成员的反对主要源于对强制性限制的抵触，尤其是将此类限制纳入新输出类型的共识规则。他认为，可以先建议用户避免单独使用 secp256k1，预计大多数用户会采纳建议。</p><p><br /></p><p>此外，Adam Back 提出一种更温和的折中方案，即引入附条件启用的 SHRINCS 抗量子签名机制。该方案允许用户继续使用 secp256k1，同时要求配置 SHRINCS 作为后备安全保障，仅在出现具体且可验证的安全威胁迹象后，才需要提供相应的抗量子签名。</p>",
+      "link": "https://www.theblockbeats.info/flash/385599",
+      "published": "Thu, 31 Dec 2026 11:24:12 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "市场押注明年1月及3月连续加息，AI投资热潮面临考验",
+      "summary": "<p>BlockBeats 消息，12 月 31 日，据彭博社报道，美国经济正以相对稳健的态势迈入 2027 年，但通胀高企、金融市场波动及美联储进一步加息的预期，也给新一年的经济增长带来风险。</p><p><br /></p><p>2026 年，伊朗战争引发的能源冲击及 AI 投资热潮推动美国通胀再度升温。11 月美国 CPI 同比上涨 3.7%，经通胀调整后的平均时薪同比下降 0.7%。利率期货数据显示，投资者正押注美联储将在 2027 年 1 月及 3 月的两次议息会议上连续加息。</p><p><br /></p><p>AI 投资方面，科技企业今年投入数千亿美元建设数据中心。过去四个季度，信息处理设备及软件投资对美国经济增长的贡献创历史新高，甚至超过上世纪 90 年代科技泡沫时期。不过，随着投资者重新评估 AI 投资回报潜力，部分 AI 基础设施企业已暂停数据中心项目或推迟融资计划。</p><p><br /></p><p>此外，美国抵押贷款利率已超过 7%，11 月成屋销售降至 2010 年以来最低水平。进一步加息可能考验 AI 投资热潮的可持续性，并加剧房地产市场压力。</p>",
+      "link": "https://www.theblockbeats.info/flash/385598",
+      "published": "Thu, 31 Dec 2026 11:09:58 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "新加坡总理警告网络威胁持续升级，未来攻击或致关键公共服务中断",
+      "summary": "<p>BlockBeats 消息，12 月 31 日，据彭博社报道，新加坡总理黄循财在新年贺词中表示，新加坡 12 月发生的网络安全事件数量已超过此前四个月的总和，并警告网络攻击手段日益复杂，未来可能对关键公共服务造成更严重的破坏。</p><p><br /></p><p>黄循财表示：「迄今为止，许多攻击都涉及个人数据窃取。黑客很可能会发动更具破坏性的攻击，试图扰乱基本服务的正常运行。」</p><p><br /></p><p>近期，新加坡机场、金融及医疗机构等多个领域接连遭遇网络攻击，导致数百万人个人信息泄露。新加坡政府已上调国家网络威胁警戒级别，并正调动资源加强关键基础设施防御，与企业及相关机构合作，尽快识别并修复系统漏洞。</p><p><br /></p><p>此外，黄循财警告，全球经济不确定性加剧、美国收紧先进半导体出口限制以及 AI 对就业市场的冲击，均给新加坡经济带来挑战。新加坡贸工部预计，2027 年经济增速将从 2026 年的约 6% 放缓至 2.5% 至 4.5%。</p>",
+      "link": "https://www.theblockbeats.info/flash/385597",
+      "published": "Thu, 31 Dec 2026 11:08:03 GMT"
+    },
+    {
+      "source": "律动BlockBeats",
+      "title": "专用机器人大脑卖不上价了：基金经理看好美国整机赚大钱，工程师泼冷水说还得靠真机数据",
+      "summary": "<p><a href=\"https://t.me/OneMillion_AI\" target=\"_blank\">动察 Beating</a> AI 快讯，过去四个月，从 GPT-6 Astra 领跑真机测试，到 OpenAI 拆掉独立机器人团队改用通用大模型控机，专门为机器人做模型的公司越来越尴尬。在百台真机榜 RoboColosseum 上，截至 12 月 28 日，前 20 名里只剩 7 个专用模型，其余全被通用大模型占领。</p><p><br /></p><p>商业模式也跟着守不住了。以前小模型塞进机器人机身芯片本地跑，创业公司还有自己的地盘。现在专用模型涨到 350 亿参数级，机身芯片根本带不动，Physical Intelligence 等公司只能搬上云端卖 API。一旦变成连云端调接口，客户随时能换去当周最强的 OpenAI 或 Anthropic，专用模型几乎留不住人。</p><p><br /></p><p>大脑卖不上高价后，接下来的钱归谁赚？纳斯达克上市机器人基金 RoboStrategy 的 CEO Andrew Kang 认为机器人大脑会越来越便宜。他预计，纯做数据",
+      "link": "https://www.theblockbeats.info/flash/385596",
+      "published": "Thu, 31 Dec 2026 11:02:22 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes - WSJ",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQeUtERE1yV3ZvWE42Q2tHeml6NWNfbVFxSjJOWXBQb1RkU21QVTdKcnMycE9UeThTMm9SVHBPeG9ULVNDVkNuVWVWbThoMDV1Nk53S2V5cGk3OG9NbjZvNGR0eEE1WmMyeGZ2amxwTnAzTUR2MWJmbEtvU3dGY04yVjhwUDhFQlFDeGdhWHNrcktBRkdBY3dVbXNJVkZOLTJYM0xSRW16bw?oc=5\" target=\"_blank\">Bitcoin Stages Year-End Rally on Quantum Consensus Hopes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeUtERE1yV3ZvWE42Q2tHeml6NWNfbVFxSjJOWXBQb1RkU21QVTdKcnMycE9UeThTMm9SVHBPeG9ULVNDVkNuVWVWbThoMDV1Nk53S2V5cGk3OG9NbjZvNGR0eEE1WmMyeGZ2amxwTnAzTUR2MWJmbEtvU3dGY04yVjhwUDhFQlFDeGdhWHNrcktBRkdBY3dVbXNJVkZOLTJYM0xSRW16bw?oc=5",
+      "published": "Thu, 31 Dec 2026 11:26:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "What Is Bitcoin’s Price Prediction For 2027? - Forbes",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTFJVEx3ai14OGVSVWNjTDVZX3hlTDBXLWhDNHhZeUx0azhyaTlvM0dJVXpRSUhYbk5HeWY2TDNLN1g0SjFJR0JWZWJSQThDVzB6dHBXeWdQcVpwWGJFemNuMGlqQlJoUE1yMGJSNllkbEdlZHFZMXl5dVBrWmtDTUY1YUoxd0JWemlzUkZweUhxd3pVTnVCcWVvcG9PeUU?oc=5\" target=\"_blank\">What Is Bitcoin’s Price Prediction For 2027?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTFJVEx3ai14OGVSVWNjTDVZX3hlTDBXLWhDNHhZeUx0azhyaTlvM0dJVXpRSUhYbk5HeWY2TDNLN1g0SjFJR0JWZWJSQThDVzB6dHBXeWdQcVpwWGJFemNuMGlqQlJoUE1yMGJSNllkbEdlZHFZMXl5dVBrWmtDTUY1YUoxd0JWemlzUkZweUhxd3pVTnVCcWVvcG9PeUU?oc=5",
+      "published": "Thu, 31 Dec 2026 11:24:11 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin Jumps Above $50,000 to End Awful Year. Cryptos’ Existential Threat Is Easing. - Barron's",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVA1Y1ZUNnZEeUNFckk3WEJfaW9kXzkwS1o4SG1LZlJ0NHRCVHg3T0x4RVNEbllZWG1fdVN4NE1fQjBoNmhkYk5UdnJoWUl5QTlMY092U1R4U0pOWkV4eFhIM05RcVp2S3VhQzZUeDV5clRoeTN3dTdyZXdTSWZUYXhB?oc=5\" target=\"_blank\">Bitcoin Jumps Above $50,000 to End Awful Year. Cryptos’ Existential Threat Is Easing.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVA1Y1ZUNnZEeUNFckk3WEJfaW9kXzkwS1o4SG1LZlJ0NHRCVHg3T0x4RVNEbllZWG1fdVN4NE1fQjBoNmhkYk5UdnJoWUl5QTlMY092U1R4U0pOWkV4eFhIM05RcVp2S3VhQzZUeDV5clRoeTN3dTdyZXdTSWZUYXhB?oc=5",
+      "published": "Thu, 31 Dec 2026 11:06:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Better Buy in 2027: XRP, Solana, or Bitcoin? - Nasdaq",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE91bDhUYWFyUW5QUkhTZC1ucDRxYmJZbkxiSExGeEllN0xJeFRJeFFQYzY3cC1GR01QWmJ6UUg3cmR5MlE4YW5kNHN3V0huS3NuaVlWcF9HQnF3WUNvZmpEeDNCOU5TSE9lbHBQbXkyWW9vb04xRkJfeA?oc=5\" target=\"_blank\">Better Buy in 2027: XRP, Solana, or Bitcoin?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91bDhUYWFyUW5QUkhTZC1ucDRxYmJZbkxiSExGeEllN0xJeFRJeFFQYzY3cC1GR01QWmJ6UUg3cmR5MlE4YW5kNHN3V0huS3NuaVlWcF9HQnF3WUNvZmpEeDNCOU5TSE9lbHBQbXkyWW9vb04xRkJfeA?oc=5",
+      "published": "Thu, 31 Dec 2026 11:22:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Quantum of solace? Bitcoin’s year-end rally bursts through $50,000 on cryptography hopes - MarketWatch",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOOEtWTm5oNlExbHFjNDNEdGV4T0EySVNYYnhoMVFBUjZmZ21BZVppRVhlR1EzLXBkeUl3RExEU2pPSnJLeGpuZWhRU1hZMlhmMUZEVjNjUzVxQ29XemtmamdIaU5EUWJQb0REeXpGX0xkMHF3ZERZblV5NU5KSk5Bc2wtd282UDBIdHBLT2VCejRjUjlqUzBmQWsyMVIwejlkQmgxeVhVeVpOQkdmX0hrNURTdkpDd2h4RE1mVlJHWEhkQzFhbU5F?oc=5\" target=\"_blank\">Quantum of solace? Bitcoin’s year-end rally bursts through $50,000 on cryptography hopes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOEtWTm5oNlExbHFjNDNEdGV4T0EySVNYYnhoMVFBUjZmZ21BZVppRVhlR1EzLXBkeUl3RExEU2pPSnJLeGpuZWhRU1hZMlhmMUZEVjNjUzVxQ29XemtmamdIaU5EUWJQb0REeXpGX0xkMHF3ZERZblV5NU5KSk5Bc2wtd282UDBIdHBLT2VCejRjUjlqUzBmQWsyMVIwejlkQmgxeVhVeVpOQkdmX0hrNURTdkpDd2h4RE1mVlJHWEhkQzFhbU5F?oc=5",
+      "published": "Thu, 31 Dec 2026 11:28:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Warren Buffett Called Bitcoin “Rat Poison Squared.” After Its 44% Plunge in 2026, History Says He Was Right About 1 Thing - Yahoo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1pISGdwYThHWXRxbi1WcmFCdzFaekRYb0lUSTFYaHI2VXJIQlpZNVBEOVFoaXJhUlBwZmRhRGFPRDM2YzNzTTJkOHdHZzNsWExfYWFwTF9MOVRzNXhEM3pXSW1qNmd4YlJfcHVpa3RycnN0RFFrMUVyUkxvZWU3eVROanZKWFpEYUZfZThNeUVBMHV5N3lVeXZqRlhYeUE?oc=5\" target=\"_blank\">Warren Buffett Called Bitcoin “Rat Poison Squared.” After Its 44% Plunge in 2026, History Says He Was Right About 1 Thing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1pISGdwYThHWXRxbi1WcmFCdzFaekRYb0lUSTFYaHI2VXJIQlpZNVBEOVFoaXJhUlBwZmRhRGFPRDM2YzNzTTJkOHdHZzNsWExfYWFwTF9MOVRzNXhEM3pXSW1qNmd4YlJfcHVpa3RycnN0RFFrMUVyUkxvZWU3eVROanZKWFpEYUZfZThNeUVBMHV5N3lVeXZqRlhYeUE?oc=5",
+      "published": "Thu, 31 Dec 2026 11:33:01 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "BTC price range on Dec 31, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPWHNQZzRQeDg1a0JRVDdacVk1YzFaMG85bk9nbVAwaE8yME9aaFpYUzlkNHlJT2toOXItS2o4SUF1aWVDZVBMblFhVkdwbC16Y19nS0w4SlZnOXB1UlZIbERwT2FGU2pYcWEzeDJXX2V6eFk4Q2U1VlQzNUY4cjV5Q0sxTGZoUXlGSGhKQVNTb0ZNNC1NRDRoeFE5eHg0UkxseE9FNjNvNi04Ym5lYWFiRGZPWTlZdw?oc=5\" target=\"_blank\">BTC price range on Dec 31, 2026 at 8am EST Crypto Prediction Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Robinhood</font>",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWHNQZzRQeDg1a0JRVDdacVk1YzFaMG85bk9nbVAwaE8yME9aaFpYUzlkNHlJT2toOXItS2o4SUF1aWVDZVBMblFhVkdwbC16Y19nS0w4SlZnOXB1UlZIbERwT2FGU2pYcWEzeDJXX2V6eFk4Q2U1VlQzNUY4cjV5Q0sxTGZoUXlGSGhKQVNTb0ZNNC1NRDRoeFE5eHg0UkxseE9FNjNvNi04Ym5lYWFiRGZPWTlZdw?oc=5",
+      "published": "Thu, 31 Dec 2026 12:04:15 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "XRP price at Dec 31, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPT2tVbEtDa0Y4VVc5WU1jTDQ2eWNIUFhUcXFBdDlmMDVSU1FiRXNENWtDRzVYbGVxbjctZ1h5ellqXzBCa253dEFLR0xfNllkVUxzQjR3S2x5c2wtWENDazNldElKYnc3bDlhcVJaYVpuUkxqOGVlYVpCemRuWjdNNHc3cWFyR2FlVlFtNEl5aWYtc1Nzd2t0ZVhKdjVTR0ZrVU9tSWIwUjlZc2V2WkE?oc=5\" target=\"_blank\">XRP price at Dec 31, 2026 at 8am EST Crypto Prediction Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Robinhood</font>",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT2tVbEtDa0Y4VVc5WU1jTDQ2eWNIUFhUcXFBdDlmMDVSU1FiRXNENWtDRzVYbGVxbjctZ1h5ellqXzBCa253dEFLR0xfNllkVUxzQjR3S2x5c2wtWENDazNldElKYnc3bDlhcVJaYVpuUkxqOGVlYVpCemRuWjdNNHc3cWFyR2FlVlFtNEl5aWYtc1Nzd2t0ZVhKdjVTR0ZrVU9tSWIwUjlZc2V2WkE?oc=5",
+      "published": "Thu, 31 Dec 2026 12:06:14 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Why Did Bitcoin Rise Despite Hawkish Messages from the Fed? - Cryptonews.net",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CY1VWZTBmaXdLYzlhelpNOF9CS2hTZUhmRTVLMVpaOHAycU9GWHVpYkd5bmJmeDNxWVBSTXN3MFdzZ3NVUDdyaGxSYVJLUnFWNFM1UFpoNHc?oc=5\" target=\"_blank\">Why Did Bitcoin Rise Despite Hawkish Messages from the Fed?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptonews.net</font>",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CY1VWZTBmaXdLYzlhelpNOF9CS2hTZUhmRTVLMVpaOHAycU9GWHVpYkd5bmJmeDNxWVBSTXN3MFdzZ3NVUDdyaGxSYVJLUnFWNFM1UFpoNHc?oc=5",
+      "published": "Thu, 31 Dec 2026 11:24:07 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "DeepSeek Model Sees Bitcoin at $61,000 by End-2027, With Fed Policy as the Deciding Factor - BigGo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1DYzQzeHRucGw5b1VJMFpaUnh2Q1ZtS2xEMEJwVUN6Q3YwM2s2aVcwRHUtS0JOb1VoTlB4Q0RsS3o3VG00XzNaVjRfZ3hhNVluaUJmMlZvNXFZWXd1Z25fVWR3bUY1dWZIZWdGVlk2UDdCVXljbXc?oc=5\" target=\"_blank\">DeepSeek Model Sees Bitcoin at $61,000 by End-2027, With Fed Policy as the Deciding Factor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DYzQzeHRucGw5b1VJMFpaUnh2Q1ZtS2xEMEJwVUN6Q3YwM2s2aVcwRHUtS0JOb1VoTlB4Q0RsS3o3VG00XzNaVjRfZ3hhNVluaUJmMlZvNXFZWXd1Z25fVWR3bUY1dWZIZWdGVlk2UDdCVXljbXc?oc=5",
+      "published": "Thu, 31 Dec 2026 11:06:00 GMT"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
+      "published": "2026-12-22T20:30:06.706000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
+      "summary": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
+      "link": "https://www.binance.com/zh-CN/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
+      "published": "2026-12-22T19:30:03.636000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
+      "published": "2026-12-21T17:45:35.129000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
+      "published": "2026-12-18T17:44:55.033000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
+      "published": "2026-12-16T16:45:08.862000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+      "link": "https://www.binance.com/zh-CN/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
+      "published": "2026-12-16T09:30:10.173000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
+      "summary": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
+      "link": "https://www.binance.com/zh-CN/support/announcement/76891cfccabb4c3fa3072eac817fddce",
+      "published": "2026-12-16T09:00:02.661000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
+      "published": "2026-12-15T16:15:30.894000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "summary": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3e410365968b47348e988ea97ccfc9f4",
+      "published": "2026-12-11T17:45:05.299000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Resume Listing of Predict (PREDICT)",
+      "summary": "Binance Will Resume Listing of Predict (PREDICT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
+      "published": "2026-12-10T14:30:04.654000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+      "summary": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b267fc0660104973be898182153a9b5d",
+      "published": "2026-12-10T11:00:05.482000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f06c83e4cb8c49b49920120335584004",
+      "published": "2026-12-08T17:30:05.046000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "summary": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/153f84a0fadc4700aa48f1725ad164f9",
+      "published": "2026-12-08T17:00:03.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/13229760a8d2412eb063f6005c3229f8",
+      "published": "2026-12-07T17:45:04.317000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "summary": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "link": "https://www.binance.com/zh-CN/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
+      "published": "2026-12-03T14:00:04.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "summary": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2751a27fb79f41968a3273d535b6158c",
+      "published": "2026-12-02T17:51:19.981000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3a0a137ca77d4871a5be98734ae76653",
+      "published": "2026-12-02T17:30:15.455000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "summary": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "link": "https://www.binance.com/zh-CN/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
+      "published": "2026-12-02T14:52:55.665000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6656520f1f3444b1a29716254ea2c41d",
+      "published": "2026-12-01T10:30:09.007000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "summary": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
+      "published": "2026-11-30T21:30:04.265000+08:00"
+    },
+    {
+      "source": "Fear & Greed Index",
+      "title": "恐惧贪婪指数: 19 (Extreme Fear)",
+      "summary": "当前加密市场恐惧贪婪指数为 19，分类为「Extreme Fear」。 市场处于极度恐惧状态，历史上往往是抄底机会。",
+      "link": "https://alternative.me/crypto/fear-and-greed-index/",
+      "published": "2026-12-31T08:00:00+08:00"
+    },
+    {
+      "source": "雪球加密",
+      "title": "走在 2026 年底，那个热气腾腾的币圈静了下来 - 深潮TechFlow",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5CVVdxQVZkZUt1RXc2XzNMVEh0dm9rVFM5SnZIYWg3a3pOZ3VfZlVmUkxWdHV1LWJ0aDdZSm1wMWxjYTltOUt3VVczbmNJTUZoNzNfRFN6MGlORDA1N2hsVk04ck5KdUYzbGV2bWRuclRFYTcwQlR4Vw?oc=5\" target=\"_blank\">走在 2026 年底，那个热气腾腾的币圈静了下来</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">深潮TechFlow</font>",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CVVdxQVZkZUt1RXc2XzNMVEh0dm9rVFM5SnZIYWg3a3pOZ3VfZlVmUkxWdHV1LWJ0aDdZSm1wMWxjYTltOUt3VVczbmNJTUZoNzNfRFN6MGlORDA1N2hsVk04ck5KdUYzbGV2bWRuclRFYTcwQlR4Vw?oc=5",
+      "published": "Thu, 31 Dec 2026 11:18:55 GMT"
+    }
+  ]
+}
