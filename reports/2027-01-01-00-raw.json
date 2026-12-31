@@ -1,0 +1,358 @@
+{
+  "date": "2027-01-01",
+  "hour": "00",
+  "total": 50,
+  "fetched_at": "2027-01-01T00:01:04.318966+08:00",
+  "news": [
+    {
+      "source": "The Block",
+      "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+      "summary": "Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys.",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+      "published": "Thu, 31 Dec 2026 14:54:45 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+      "summary": "Bittensor developers had not applied a previously released security fix when attackers exploited a wallet migration flaw to steal TAO.",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+      "published": "Thu, 31 Dec 2026 14:37:52 +0000"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here’s what happened in crypto today",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 31 Dec 2026 14:10:18 +0000"
+    },
+    {
+      "source": "金色财经",
+      "title": "纽约期金涨1.7%，分析师称黄金未必是避险资金首选",
+      "summary": "【纽约期金涨1.7%，分析师称黄金未必是避险资金首选】金色财经报道，12月31日，有关美国正考虑再次打击伊朗的报道推高油价，黄金期货也同步走高。分析师纳伊姆·阿斯拉姆在报告中表示，地缘政治风险上升可能提振避险需求，同时也会加剧通胀压力。他指出，美元走强使黄金变得更加昂贵，而10年期美债收益率超过5%，为寻求利息收入的投资者提供了颇具吸引力的选择。因此，即使地缘政治不确定性推升避险需求，黄金也未必是避险资金的首选。<p>原文链接: <a href=\"https://flash.jin10.com/detail/20261231233130733800\">https://flash.jin10.com/detail/20261231233130733800</a></p>",
+      "link": "https://jinse.com.cn/lives/548503.html",
+      "published": "Thu, 31 Dec 2026 15:34:50 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Adam Back建议比特币采用P-521及SHRINCS抗量子后备方案，以保障长期资产安全",
+      "summary": "【Adam Back建议比特币采用P-521及SHRINCS抗量子后备方案，以保障长期资产安全】金色财经报道，12月31日，Blockstream 联合创始人 Adam Back 在 X 平台发文解读美国国家标准与技术研究院（NIST）及国家安全局（NSA）的最新安全公告时表示，为保障比特币的长期安全，他建议采用 P-521（secp521r1）椭圆曲线签名方案，并引入抗量子签名方案 SHRINCS 作为后备保障，为此额外支付 17 个虚拟字节（vB）对应的交易费用是值得的。 \n应用密码学的最佳实践是维持至少 128 位的安全裕度，即使未来出现新的算法突破，也能为系统迁移及安全升级争取足够时间。此外，Adam Back 建议，若未来类似 Tripwire 的应急触发机制完成开发并激活，用户应考虑采用，以防因意外情况无法及时访问私钥并完成资产迁移。 \n他认为，理想情况下，即使用户将比特币私钥刻在钢板上并埋入地下，十多年后资产仍应保持安全。对于价值极高且计划长期持有的比特币，也可考虑同时采用 P-521 和 SHRINCS 双重签名方案。<p>原文链接: <a href=\"https://",
+      "link": "https://jinse.com.cn/lives/548502.html",
+      "published": "Thu, 31 Dec 2026 15:33:35 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "美国白宫经济顾问哈塞特谈网络安全问题时建议转向后量子加密技术",
+      "summary": "【美国白宫经济顾问哈塞特谈网络安全问题时建议转向后量子加密技术】金色财经报道，12月31日，美国白宫经济顾问哈塞特谈网络安全问题时表示，正尽可能密切地关注事态发展；建议转向后量子加密技术。目前的风险似乎低于MYTHOS最初构成威胁时的水平。<p>原文链接: <a href=\"https://www.cls.cn/detail/2578996\">https://www.cls.cn/detail/2578996</a></p>",
+      "link": "https://jinse.com.cn/lives/548501.html",
+      "published": "Thu, 31 Dec 2026 15:31:15 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "美国白宫经济顾问哈塞特：特朗普相信沃什能够在美联储内部推动形成共识",
+      "summary": "【美国白宫经济顾问哈塞特：特朗普相信沃什能够在美联储内部推动形成共识】金色财经报道，12月31日，美国白宫经济顾问哈塞特表示，特朗普相信凯文·沃什能够在美联储内部协调各方推动形成共识。<p>原文链接: <a href=\"https://www.cls.cn/detail/2578995\">https://www.cls.cn/detail/2578995</a></p>",
+      "link": "https://jinse.com.cn/lives/548500.html",
+      "published": "Thu, 31 Dec 2026 15:13:00 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Lido发布后量子验证者密钥生成工具，提醒勿用于以太坊主网",
+      "summary": "【Lido发布后量子验证者密钥生成工具，提醒勿用于以太坊主网】金色财经报道，12月31日，Lido在X平台宣布已提前发布以太坊后量子验证者密钥生成工具pqkeygen的Alpha版本，可通过助记词生成后量子验证者密钥，为以太坊质押社区提供另一种密钥注册工具，并邀请节点运营商参与测试。Lido特别提醒，该版本目前仅适用于Hoodi测试网和开发网络，切勿用于以太坊主网密钥。稳定版本预计将在未来数周内推出。<p>原文链接: <a href=\"https://x.com/LidoFinance/status/2138648204807672131\">https://x.com/LidoFinance/status/2138648204807672131</a></p>",
+      "link": "https://jinse.com.cn/lives/548499.html",
+      "published": "Thu, 31 Dec 2026 14:48:51 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Solana联创：后量子方案尚未完成审计，但叠加额外签名风险较低",
+      "summary": "【Solana联创：后量子方案尚未完成审计，但叠加额外签名风险较低】金色财经报道，12月31日，Solana 联合创始人 toly 转发开发者 Dean Little 推文称，Solana 后量子最终性方案 Afterglow 已提前至 2026 年推出，旨在为 Solana 提供后量子最终性保障，目前已在所有集群上线。不过 toly 确认表示，该方案尚未经过审计，但在现有共识机制之上附加额外签名的风险相对较低。<p>原文链接: <a href=\"https://x.com/toly/status/2138646581524238474\">https://x.com/toly/status/2138646581524238474</a></p>",
+      "link": "https://jinse.com.cn/lives/548498.html",
+      "published": "Thu, 31 Dec 2026 14:45:33 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "美股加密货币概念板块走高，Strategy涨超6%",
+      "summary": "【美股加密货币概念板块走高，Strategy涨超6%】金色财经报道，12月31日，美股三大指数集体低开，加密货币概念板块走高，Strategy 涨超 6%，Coinbase 涨超 3%，Circle 涨超 3%。航空股走低，美国航空、达美航空、联合大陆航空跌超 2%。 \n美股“科技七巨头”普跌，苹果股价下跌 0.19%，微软股价下跌 0.13%，谷歌-C 股价下跌 0.38%，英伟达股价下跌 0.95%，亚马逊股价下跌 0.25%，Meta 股价下跌 0.13%，特斯拉股价下跌 0.12%。",
+      "link": "https://jinse.com.cn/lives/548497.html",
+      "published": "Thu, 31 Dec 2026 14:39:43 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "2027年美联储利率走向分歧加大，经济学家对加息次数看法不一",
+      "summary": "【2027年美联储利率走向分歧加大，经济学家对加息次数看法不一】金色财经报道，12月31日，美联储2027年利率政策前景出现分歧，核心通胀持续高企令进一步加息仍有可能，但能源价格回落及AI基础设施投资放缓也可能推动通胀降温。美联储理事米歇尔·鲍曼表示，当前通胀仍然过高，但能源成本和AI建设节奏的变化可能影响其利率判断。部分经济学家预计通胀将在明年第一季度回落，促使美联储转向降息；另有观点认为，抗通胀尚未取得胜利，仍需加息两至三次，甚至更多。AI投资增速、就业市场变化及能源价格走势，将成为影响美联储政策路径的关键因素。",
+      "link": "https://jinse.com.cn/lives/548496.html",
+      "published": "Thu, 31 Dec 2026 14:33:44 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "美股开盘三大股指普跌，美光科技跌1.59%",
+      "summary": "【美股开盘三大股指普跌，美光科技跌1.59%】金色财经报道，12月31日，美股开盘，道指开跌0.24%，标普500指数跌0.27%，纳指跌0.15%。美光科技(MU.O)跌1.59%，英伟达(NVDA.O)跌0.6%，Anthropic(ANT.O)跌1.5%，Shopify(SHOP.O)跌1.7%。",
+      "link": "https://jinse.com.cn/lives/548495.html",
+      "published": "Thu, 31 Dec 2026 14:31:41 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "Xcel Energy签署20年数据中心供电协议，预计投入约80亿美元",
+      "summary": "【Xcel Energy签署20年数据中心供电协议，预计投入约80亿美元】金色财经报道，12月31日，据美国SEC文件披露，电力公司Xcel Energy与一家未具名超大规模云厂商签署为期20年的电力供应协议，用于支持一座大型数据中心，预计需追加约80亿美元资本投入。该协议涉及约4400兆瓦新增发电资源，其中3000兆瓦为公司自有发电，1400兆瓦通过购电协议获取。该云厂商将在20年合约期内承担新增供电负荷的增量成本，Xcel Energy计划于2027年提交正式监管审批申请。",
+      "link": "https://jinse.com.cn/lives/548494.html",
+      "published": "Thu, 31 Dec 2026 14:22:14 GMT"
+    },
+    {
+      "source": "金色财经",
+      "title": "美国经济数据体系面临压力：2027年人口普查、机构预算和美联储改革成关键",
+      "summary": "【美国经济数据体系面临压力：2027年人口普查、机构预算和美联储改革成关键】金色财经报道，12月31日，美国经济统计体系正面临政治干预、财政资源紧张及统计方法改革等多重挑战，2027年将成为检验其数据公信力的关键一年。分析指出，2030年人口普查筹备、联邦统计机构预算安排以及美联储自身的数据改革，将是影响美国经济数据质量的三大重要变数。 \n首先，美国商务部须于2027年4月1日前向国会提交2030年人口普查拟涵盖的调查主题清单。其次，联邦统计机构面临预算压力。国会临时拨款将政府运作资金延长至2027年3月19日，但后续预算方案对劳工统计局的资金支持有限。第三，美联储主席沃什推动经济数据改革，相关工作组预计从2027年1月起向联邦公开市场委员会介绍改革建议。分析指出，私人部门数据可以补充政府统计数据的及时性和细致程度，但难以取代政府数据在统一基准和长期可比性方面的作用。如何在引入新数据来源的同时维持政府统计体系的权威性，将成为改革重点。",
+      "link": "https://jinse.com.cn/lives/548493.html",
+      "published": "Thu, 31 Dec 2026 14:12:28 GMT"
+    },
+    {
+      "source": "CNBC Crypto",
+      "title": "Our top 10 things to watch in the stock market Thursday - CNBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX3FDZDliNTN1LU9tQk9SendaZDlSN2J3dlBYOGY4NTRoNE81Q2lCQ0RCYmdYWHh6a2Zvcms4TzlabWJmWkY5MWtqeExtNThYVFJVX2x3dVdNY1ZLYTRRZXE2QVhRaEwzTWNYSkZoMUQ5bThyUUZIakQxUHAtWmlINTVkWG1sSzVCeFU4NGlDZnlDWDdSTGxYTmQ5dnJqUmdxRWM3NWZUYlZtdw?oc=5\" target=\"_blank\">Our top 10 things to watch in the stock market Thursday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX3FDZDliNTN1LU9tQk9SendaZDlSN2J3dlBYOGY4NTRoNE81Q2lCQ0RCYmdYWHh6a2Zvcms4TzlabWJmWkY5MWtqeExtNThYVFJVX2x3dVdNY1ZLYTRRZXE2QVhRaEwzTWNYSkZoMUQ5bThyUUZIakQxUHAtWmlINTVkWG1sSzVCeFU4NGlDZnlDWDdSTGxYTmQ5dnJqUmdxRWM3NWZUYlZtdw?oc=5",
+      "published": "Thu, 31 Dec 2026 14:07:36 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "0x00 Validators Are Going Away, Starting with Hegotá - ethereum.org",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1UdzlDYU5jbFZweV94US1UdjIxVHVFYjgybTVZcGJUVUEyS1NfMXNXdUQtWE1OVUZXU2VoS1hmdHgyUjJGT21VeTZsTGFxeG5hdng4Ti12cHJKSGJERG15eVd4dXRyX0JaN1VlOFJFVklSclE?oc=5\" target=\"_blank\">0x00 Validators Are Going Away, Starting with Hegotá</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ethereum.org</font>",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UdzlDYU5jbFZweV94US1UdjIxVHVFYjgybTVZcGJUVUEyS1NfMXNXdUQtWE1OVUZXU2VoS1hmdHgyUjJGT21VeTZsTGFxeG5hdng4Ti12cHJKSGJERG15eVd4dXRyX0JaN1VlOFJFVklSclE?oc=5",
+      "published": "Thu, 31 Dec 2026 15:36:53 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin Jumps Above $50,000 to End an Awful Year. Quantum Encryption Fears Are Easing. - Barron's",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVA1Y1ZUNnZEeUNFckk3WEJfaW9kXzkwS1o4SG1LZlJ0NHRCVHg3T0x4RVNEbllZWG1fdVN4NE1fQjBoNmhkYk5UdnJoWUl5QTlMY092U1R4U0pOWkV4eFhIM05RcVp2S3VhQzZUeDV5clRoeTN3dTdyZXdTSWZUYXhB?oc=5\" target=\"_blank\">Bitcoin Jumps Above $50,000 to End an Awful Year. Quantum Encryption Fears Are Easing.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVA1Y1ZUNnZEeUNFckk3WEJfaW9kXzkwS1o4SG1LZlJ0NHRCVHg3T0x4RVNEbllZWG1fdVN4NE1fQjBoNmhkYk5UdnJoWUl5QTlMY092U1R4U0pOWkV4eFhIM05RcVp2S3VhQzZUeDV5clRoeTN3dTdyZXdTSWZUYXhB?oc=5",
+      "published": "Thu, 31 Dec 2026 15:03:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Tokenization Weekly: Crypto's center of gravity moves to New York - CoinDesk",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxORXdmWVF2TDEwTklFRDFneEJMNGllcThSS0I1SkFzMzAzMm9BZkdlZjhBSmlKNWFlRkFjaE1faFdqcVVPRTN3ZTRibXF6MVVQOVVPUENPajQ4anU5YXg0M3BRaFBOS2ZtY2hUbXBKX2o4am5SRHhraG1wZ2V0c3lTMWdDcloyMkQ3VnBwNEVrbTlaaThLdnpnZQ?oc=5\" target=\"_blank\">Tokenization Weekly: Crypto's center of gravity moves to New York</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font>",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXdmWVF2TDEwTklFRDFneEJMNGllcThSS0I1SkFzMzAzMm9BZkdlZjhBSmlKNWFlRkFjaE1faFdqcVVPRTN3ZTRibXF6MVVQOVVPUENPajQ4anU5YXg0M3BRaFBOS2ZtY2hUbXBKX2o4am5SRHhraG1wZ2V0c3lTMWdDcloyMkQ3VnBwNEVrbTlaaThLdnpnZQ?oc=5",
+      "published": "Thu, 31 Dec 2026 15:00:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky - The Block",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUU5UTnJWTThldnE0Z1NxbzF0NHFGTU9TOUxCZm9tWkpxXzJzVzdNU3lmSjlWbXVTUnVFZWF1bndIUy1hSEVZdFpTakp2RUNFOFdxX3ZWRXRuZGlPdzlWd3JVazIzdnhoVkFLSV9zb2wzVkJVaGxKQkxTSnZfUzRZZFRCMi16cnJlWWtsajNYa3RWcWRiZXVtRXByYkd2SHNXSGliaUY0U1FQcGdEcC1mWHRvaEViS0FwdWk3WDlZSTZ1RjI0clJUeHFaRGtzVFZhWHZrcjdR?oc=5\" target=\"_blank\">Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Block</font>",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUU5UTnJWTThldnE0Z1NxbzF0NHFGTU9TOUxCZm9tWkpxXzJzVzdNU3lmSjlWbXVTUnVFZWF1bndIUy1hSEVZdFpTakp2RUNFOFdxX3ZWRXRuZGlPdzlWd3JVazIzdnhoVkFLSV9zb2wzVkJVaGxKQkxTSnZfUzRZZFRCMi16cnJlWWtsajNYa3RWcWRiZXVtRXByYkd2SHNXSGliaUY0U1FQcGdEcC1mWHRvaEViS0FwdWk3WDlZSTZ1RjI0clJUeHFaRGtzVFZhWHZrcjdR?oc=5",
+      "published": "Thu, 31 Dec 2026 14:54:45 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $150K. - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQeWZFN2ZpMXdMQWVmNUNYdk5SUUxER1IzQUxFc3c3N2p6bTRMckRrenNXUnZuZHZ4NjhVczg4a25WeHduUFAtajI3MFVNdXJuWUVPZXF4Sk1QOU1vYUs0OV96VnZXX0RISmdDaDVQQnFrckhhRkdhSEoxTGx0ZTFPaHE3bFp2SXFFcGwwT3VBQU5IeS04OHRydm0tQUg3a2ZVLV9tOE5EX2dWdnhteGU2alZtZ2IwU3h1NmY0R0JsVDRCWEF0czBiNVl1SU5Gd2M?oc=5\" target=\"_blank\">Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $150K.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool<",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeWZFN2ZpMXdMQWVmNUNYdk5SUUxER1IzQUxFc3c3N2p6bTRMckRrenNXUnZuZHZ4NjhVczg4a25WeHduUFAtajI3MFVNdXJuWUVPZXF4Sk1QOU1vYUs0OV96VnZXX0RISmdDaDVQQnFrckhhRkdhSEoxTGx0ZTFPaHE3bFp2SXFFcGwwT3VBQU5IeS04OHRydm0tQUg3a2ZVLV9tOE5EX2dWdnhteGU2alZtZ2IwU3h1NmY0R0JsVDRCWEF0czBiNVl1SU5Gd2M?oc=5",
+      "published": "Thu, 31 Dec 2026 14:15:02 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin News 2027: 5 Key Changes Across the Market - Racine County Eye",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1XZnlZNGk1SWVBRGZfLTRxYnlodGwyR00zV0pwVlZFTUdZQ3cxUHQ3Y0JMZFVmN0V1TTdFX2Y5OElWMW84SXd2MVlEMlYxSkw5ZFp6UUd3MzdSUF9uSnRXVjhEa2R2Q2ZyQ2haQlZzR3l3MHdhejhpM0c3QVZmQVk?oc=5\" target=\"_blank\">Bitcoin News 2027: 5 Key Changes Across the Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Racine County Eye</font>",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XZnlZNGk1SWVBRGZfLTRxYnlodGwyR00zV0pwVlZFTUdZQ3cxUHQ3Y0JMZFVmN0V1TTdFX2Y5OElWMW84SXd2MVlEMlYxSkw5ZFp6UUd3MzdSUF9uSnRXVjhEa2R2Q2ZyQ2haQlZzR3l3MHdhejhpM0c3QVZmQVk?oc=5",
+      "published": "Thu, 31 Dec 2026 15:49:03 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "BTC price range on Dec 31, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxObjNJZjdXd0QtcUM2X0RaQnZjUWs3c1l3S29IRVp0bGg0ek1qek02S3lUTmZvNk1JWGhqUWN6eFdXcUJzbWI5QURzNnQwamcyc3FYU3RwdUtOVG1yLVRoTHZvOFFZdENNOFdCX25qYmpwR1l2Q2xDbmw2SEdSMTJ5M2h6UGVrajRMcExPdVpCX2FzTjN4Uk1tQnZmRU5OZk8wWDRSUGNPZ3BIU3hjWUVZeElvSHhNMEU?oc=5\" target=\"_blank\">BTC price range on Dec 31, 2026 at 11am EST Crypto Prediction Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Robinhood</font>",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObjNJZjdXd0QtcUM2X0RaQnZjUWs3c1l3S29IRVp0bGg0ek1qek02S3lUTmZvNk1JWGhqUWN6eFdXcUJzbWI5QURzNnQwamcyc3FYU3RwdUtOVG1yLVRoTHZvOFFZdENNOFdCX25qYmpwR1l2Q2xDbmw2SEdSMTJ5M2h6UGVrajRMcExPdVpCX2FzTjN4Uk1tQnZmRU5OZk8wWDRSUGNPZ3BIU3hjWUVZeElvSHhNMEU?oc=5",
+      "published": "Thu, 31 Dec 2026 15:03:00 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Two Record Streaks Are Sending a Crucial Signal for Bitcoin in 2027 - Yahoo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNdkV1Yll6dHVTNFZlclV5MzdFOTRzaEN4WWpKVkpPSVg0ZDl4Y0lNXzZHSHFrYjgxUmlVV3NCOENQdVl1cnlPQ2RKUGlvaWNaSllZU1Y3dlEwY19saS0tMDF3aUhCdEc3dkM1NjhLWVNKeUN6djdVWWRPbFdLVGdLcUVLVG1QVEtkQjlpMUpYM25CRHZwX3VsVnJ0bzNFNzlo?oc=5\" target=\"_blank\">Two Record Streaks Are Sending a Crucial Signal for Bitcoin in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdkV1Yll6dHVTNFZlclV5MzdFOTRzaEN4WWpKVkpPSVg0ZDl4Y0lNXzZHSHFrYjgxUmlVV3NCOENQdVl1cnlPQ2RKUGlvaWNaSllZU1Y3dlEwY19saS0tMDF3aUhCdEc3dkM1NjhLWVNKeUN6djdVWWRPbFdLVGdLcUVLVG1QVEtkQjlpMUpYM25CRHZwX3VsVnJ0bzNFNzlo?oc=5",
+      "published": "Thu, 31 Dec 2026 15:04:01 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Strategy’s Real Risk: Even 1.5x Bitcoin Swings Since 2024 - Trefis",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTEF1bDVuZERQSjY1ZUV5b1ZvZjJyaHlKSUhGSWtWRVVvNDBtTl85NWxPMzRLUE1CYzVBMUVRUGxkVmFpTVpVUllpaHVCOUtDU05MdkI4RmNZVm94QTF0MnZWSGFSQ3l4R0lwWG5sTUE5TTdRVUZQV2lWR3ktU3V2ZEduUld5Wm5ZLW9uemVpUklrZ1FRTXhYSTZ5Ui1ZQW5VSUxJLUhtUVlZcEMydDhHMEtHUGhKdHBI?oc=5\" target=\"_blank\">Strategy’s Real Risk: Even 1.5x Bitcoin Swings Since 2024</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Trefis</font>",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTEF1bDVuZERQSjY1ZUV5b1ZvZjJyaHlKSUhGSWtWRVVvNDBtTl85NWxPMzRLUE1CYzVBMUVRUGxkVmFpTVpVUllpaHVCOUtDU05MdkI4RmNZVm94QTF0MnZWSGFSQ3l4R0lwWG5sTUE5TTdRVUZQV2lWR3ktU3V2ZEduUld5Wm5ZLW9uemVpUklrZ1FRTXhYSTZ5Ui1ZQW5VSUxJLUhtUVlZcEMydDhHMEtHUGhKdHBI?oc=5",
+      "published": "Thu, 31 Dec 2026 14:45:50 GMT"
+    },
+    {
+      "source": "Crypto Twitter",
+      "title": "Bitcoin (BTC-USD) Today: What the Cryptocurrency's Latest Rally Tells Investors They Should Watch Next - 24/7 Wall St.",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaGpRd0dFcEJ3RHV5YnkwMlMyX0MxN3J4ZXNsZkZDakJHOGxTT2FhZHIyeldHbHJWX1BkM1FOVk9GaWVrM0E0Y1FMZmZmekJFVUU0V0dreGsya3I3OXJPaGdnLVU0LUFjZ1NHTlZKYV93V0hFenhuV0VjQWozWWpSTEJkYlZ0ZGhvd1RDOFBuOTAwZjA5RTEyTHpMS2IzOC15U1FEWGpLNW1Mc1VTeUx6aGk2RnNKY2QxU0dlQlh0TUx3TV9lTmhETFpXc1Z3aDlYSFRVRFVYNHVFZw?oc=5\" target=\"_blank\">Bitcoin (BTC-USD) Today: What the Cryptocurrency's Latest Rally Tells Investors They Should Watch Next</a>&nbsp;&nbsp;<font color=\"#6",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaGpRd0dFcEJ3RHV5YnkwMlMyX0MxN3J4ZXNsZkZDakJHOGxTT2FhZHIyeldHbHJWX1BkM1FOVk9GaWVrM0E0Y1FMZmZmekJFVUU0V0dreGsya3I3OXJPaGdnLVU0LUFjZ1NHTlZKYV93V0hFenhuV0VjQWozWWpSTEJkYlZ0ZGhvd1RDOFBuOTAwZjA5RTEyTHpMS2IzOC15U1FEWGpLNW1Mc1VTeUx6aGk2RnNKY2QxU0dlQlh0TUx3TV9lTmhETFpXc1Z3aDlYSFRVRFVYNHVFZw?oc=5",
+      "published": "Thu, 31 Dec 2026 15:14:00 GMT"
+    },
+    {
+      "source": "宏观经济",
+      "title": "Prediction Markets See Two Fed Rate Hikes Next Year as Most Likely Outcome, at 31% - bloomingbit",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE96RDlYYktDeG1tdnVkTUpjd29fLWdWUjZoRkZOR0ZzaU8tMTNUUHdrck9yX2JFSVZTbXpib3pHMlBJQ01tOEd6OVJLVk8ydHRZbkNlcA?oc=5\" target=\"_blank\">Prediction Markets See Two Fed Rate Hikes Next Year as Most Likely Outcome, at 31%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">bloomingbit</font>",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96RDlYYktDeG1tdnVkTUpjd29fLWdWUjZoRkZOR0ZzaU8tMTNUUHdrck9yX2JFSVZTbXpib3pHMlBJQ01tOEd6OVJLVk8ydHRZbkNlcA?oc=5",
+      "published": "Thu, 31 Dec 2026 15:20:13 GMT"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
+      "published": "2026-12-22T20:30:06.706000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
+      "summary": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
+      "link": "https://www.binance.com/zh-CN/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
+      "published": "2026-12-22T19:30:03.636000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
+      "published": "2026-12-21T17:45:35.129000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
+      "published": "2026-12-18T17:44:55.033000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
+      "published": "2026-12-16T16:45:08.862000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+      "link": "https://www.binance.com/zh-CN/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
+      "published": "2026-12-16T09:30:10.173000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
+      "summary": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
+      "link": "https://www.binance.com/zh-CN/support/announcement/76891cfccabb4c3fa3072eac817fddce",
+      "published": "2026-12-16T09:00:02.661000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
+      "summary": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
+      "published": "2026-12-15T16:15:30.894000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "summary": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3e410365968b47348e988ea97ccfc9f4",
+      "published": "2026-12-11T17:45:05.299000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Resume Listing of Predict (PREDICT)",
+      "summary": "Binance Will Resume Listing of Predict (PREDICT)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
+      "published": "2026-12-10T14:30:04.654000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+      "summary": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+      "link": "https://www.binance.com/zh-CN/support/announcement/b267fc0660104973be898182153a9b5d",
+      "published": "2026-12-10T11:00:05.482000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f06c83e4cb8c49b49920120335584004",
+      "published": "2026-12-08T17:30:05.046000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "summary": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+      "link": "https://www.binance.com/zh-CN/support/announcement/153f84a0fadc4700aa48f1725ad164f9",
+      "published": "2026-12-08T17:00:03.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/13229760a8d2412eb063f6005c3229f8",
+      "published": "2026-12-07T17:45:04.317000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "summary": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+      "link": "https://www.binance.com/zh-CN/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
+      "published": "2026-12-03T14:00:04.067000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "summary": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "link": "https://www.binance.com/zh-CN/support/announcement/2751a27fb79f41968a3273d535b6158c",
+      "published": "2026-12-02T17:51:19.981000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "summary": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+      "link": "https://www.binance.com/zh-CN/support/announcement/3a0a137ca77d4871a5be98734ae76653",
+      "published": "2026-12-02T17:30:15.455000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "summary": "Binance Will List Monad (MON) with Seed Tag Applied",
+      "link": "https://www.binance.com/zh-CN/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
+      "published": "2026-12-02T14:52:55.665000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/6656520f1f3444b1a29716254ea2c41d",
+      "published": "2026-12-01T10:30:09.007000+08:00"
+    },
+    {
+      "source": "Binance公告",
+      "title": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "summary": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+      "link": "https://www.binance.com/zh-CN/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
+      "published": "2026-11-30T21:30:04.265000+08:00"
+    },
+    {
+      "source": "Fear & Greed Index",
+      "title": "恐惧贪婪指数: 19 (Extreme Fear)",
+      "summary": "当前加密市场恐惧贪婪指数为 19，分类为「Extreme Fear」。 市场处于极度恐惧状态，历史上往往是抄底机会。",
+      "link": "https://alternative.me/crypto/fear-and-greed-index/",
+      "published": "2026-12-31T08:00:00+08:00"
+    },
+    {
+      "source": "雪球加密",
+      "title": "2026年最大加密货币盗窃案，币安创纪录63亿美元损失居首 - Bitcoin News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTkgyLVNJTFRqX0xnTk5nZjUwVFREQzkxQklUS0YxQ0k3LUVYSE5FbjA4VllJRDZyWWU2ellzSVc0YUFoc19tTXUxMDBjU1BDZlIxS0ZMeXp2M3R1YkJ2Si1NU3BfUHlPV2xaNkdDekNzM293NzNxOTl5VXM3YzYxTW4yU2d5a0s5OGhmRHB3dmFPRElGb2Q3LXBsdnBnVHhMdXRJTFNYcWI2ZUM1TmJjbVlrMkJEOVVQYmpURTBlZnNaQW1oMVdidA?oc=5\" target=\"_blank\">2026年最大加密货币盗窃案，币安创纪录63亿美元损失居首</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bitcoin News</font>",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTkgyLVNJTFRqX0xnTk5nZjUwVFREQzkxQklUS0YxQ0k3LUVYSE5FbjA4VllJRDZyWWU2ellzSVc0YUFoc19tTXUxMDBjU1BDZlIxS0ZMeXp2M3R1YkJ2Si1NU3BfUHlPV2xaNkdDekNzM293NzNxOTl5VXM3YzYxTW4yU2d5a0s5OGhmRHB3dmFPRElGb2Q3LXBsdnBnVHhMdXRJTFNYcWI2ZUM1TmJjbVlrMkJEOVVQYmpURTBlZnNaQW1oMVdidA?oc=5",
+      "published": "Thu, 31 Dec 2026 15:39:19 GMT"
+    },
+    {
+      "source": "雪球加密",
+      "title": "Kairos Research：一枚 2011 年发行的 Casascius 实体比特币完成兑付，内含 10 枚 BTC - CryptoRank",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kcE9WQmEyODd1ZUVwT3MxckZGRU5KcFp1YktOa0JlOEl0cjRkOWRJLS1ndlBET3hzamFyVjJxRElQSEpzOHA3Z3JBRHVEaGtSdXh5SUgxcm42WFFy?oc=5\" target=\"_blank\">Kairos Research：一枚 2011 年发行的 Casascius 实体比特币完成兑付，内含 10 枚 BTC</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CryptoRank</font>",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kcE9WQmEyODd1ZUVwT3MxckZGRU5KcFp1YktOa0JlOEl0cjRkOWRJLS1ndlBET3hzamFyVjJxRElQSEpzOHA3Z3JBRHVEaGtSdXh5SUgxcm42WFFy?oc=5",
+      "published": "Thu, 31 Dec 2026 15:38:19 GMT"
+    },
+    {
+      "source": "雪球加密",
+      "title": "比太钱包（Bither）宣布自2027年1月1日起停止运营及安全维护 - CryptoRank",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPUDg5cXlQSjBrXzd6eUJLQXctb1pVZWE4dEd2NWdOWDhjVUFjeDhSWDZNLXlSdlFKWWFNcjQxTERlOTJCRWU1NDdRMHpVZkpRZVFlQUNBR3ZQZWVVZ0h2TkN1UDg2c2NST0FTZ3A5UEJOMTZ6NFp6dlNyRGdGT1ZqQV8zQQ?oc=5\" target=\"_blank\">比太钱包（Bither）宣布自2027年1月1日起停止运营及安全维护</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CryptoRank</font>",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUDg5cXlQSjBrXzd6eUJLQXctb1pVZWE4dEd2NWdOWDhjVUFjeDhSWDZNLXlSdlFKWWFNcjQxTERlOTJCRWU1NDdRMHpVZkpRZVFlQUNBR3ZQZWVVZ0h2TkN1UDg2c2NST0FTZ3A5UEJOMTZ6NFp6dlNyRGdGT1ZqQV8zQQ?oc=5",
+      "published": "Thu, 31 Dec 2026 15:37:17 GMT"
+    }
+  ]
+}
